@@ -1,0 +1,310 @@
+{
+  "mcq": [
+    {
+      "id": "e3-x-m01",
+      "topic": "3.1",
+      "q": "SSI ka employment aur regional development mein kya role hai?",
+      "options": [
+        "Employment create karna aur regional balance laana",
+        "Sirf export band karna",
+        "Sirf bank chalana",
+        "Sirf tax lena"
+      ],
+      "answer": 0,
+      "explanation": "Slide: SSIs contribute to employment generation, regional development and overall growth."
+    },
+    {
+      "id": "e3-x-m02",
+      "topic": "3.2",
+      "q": "Purani (current) classification mein micro enterprise ka turnover limit kya tha?",
+      "options": [
+        "Rs 5 crore",
+        "Rs 10 crore",
+        "Rs 50 crore",
+        "Rs 250 crore"
+      ],
+      "answer": 0,
+      "explanation": "Old table: micro enterprises have turnover up to Rs 5 crore and investment up to Rs 1 crore."
+    },
+    {
+      "id": "e3-x-m03",
+      "topic": "3.2",
+      "q": "Revised classification mein small enterprise ka investment limit kya hai?",
+      "options": [
+        "Rs 25 crore",
+        "Rs 10 crore",
+        "Rs 50 crore",
+        "Rs 2.5 crore"
+      ],
+      "answer": 0,
+      "explanation": "Revised table: small enterprises have investment up to Rs 25 crore and turnover up to Rs 100 crore."
+    },
+    {
+      "id": "e3-x-m04",
+      "topic": "3.2",
+      "q": "MSME classification kis basis par hoti hai (slide ke hisaab se)?",
+      "options": [
+        "Plant aur machinery mein investment, aur annual turnover",
+        "Employees ki umar",
+        "Products ka colour",
+        "Founder ki degree"
+      ],
+      "answer": 0,
+      "explanation": "Classification is based on investment in plant and machinery and on annual turnover."
+    },
+    {
+      "id": "e3-x-m05",
+      "topic": "3.3",
+      "q": "Export-oriented industries ke examples kya hain?",
+      "options": [
+        "Handicrafts, leather products, textiles",
+        "Ice cream vendors",
+        "Local tea stall",
+        "Bus services only"
+      ],
+      "answer": 0,
+      "explanation": "Export-oriented SSIs manufacture goods mainly for international markets, such as handicrafts and leather products."
+    },
+    {
+      "id": "e3-x-m06",
+      "topic": "3.3",
+      "q": "Manufacturing industries kya karti hain?",
+      "options": [
+        "Raw materials ko finished products mein badalti hain",
+        "Sirf repair karti hain",
+        "Sirf sales karti hain",
+        "Sirf loans deti hain"
+      ],
+      "answer": 0,
+      "explanation": "Slide: manufacturing SSIs transform raw materials into finished products."
+    },
+    {
+      "id": "e3-x-m07",
+      "topic": "3.4",
+      "q": "SSI generally 'limited production capacity' kyun rakhti hain?",
+      "options": [
+        "Chhote scale aur kam capital ki wajah se",
+        "Government ne mana kiya hai",
+        "Wo export nahi karti",
+        "Unhe internet nahi milta"
+      ],
+      "answer": 0,
+      "explanation": "Small scale and low capital limit how much they can produce."
+    },
+    {
+      "id": "e3-x-m08",
+      "topic": "3.4",
+      "q": "SSI ki 'flexibility' ka matlab kya hai?",
+      "options": [
+        "Badalte business environment ke saath adjust karna",
+        "Sirf kam kaam karna",
+        "Sirf machine chalana",
+        "Sirf sarkari scheme lena"
+      ],
+      "answer": 0,
+      "explanation": "Slide: SSIs are flexible and adaptable to a changing business environment, unlike large industries."
+    },
+    {
+      "id": "e3-x-m09",
+      "topic": "3.5",
+      "q": "Traditional craft ka example kaun sa hai?",
+      "options": [
+        "Pottery aur basket making",
+        "Nuclear reactor",
+        "Satellite making",
+        "Airline services"
+      ],
+      "answer": 0,
+      "explanation": "Pottery and basket making are traditional cottage crafts listed on the slides."
+    },
+    {
+      "id": "e3-x-m10",
+      "topic": "3.6",
+      "q": "Slide ke hisaab se MSME ka GVA share (2022-23) kitna tha?",
+      "options": [
+        "30.1%",
+        "27.3%",
+        "45.73%",
+        "79%"
+      ],
+      "answer": 0,
+      "explanation": "The GVA share was 27.3% (2020-21), 29.6% (2021-22) and 30.1% (2022-23). 45.73% is the share of exports in 2023-24."
+    },
+    {
+      "id": "e3-x-m11",
+      "topic": "3.7",
+      "q": "Slide ke hisaab se Maharashtra, Tamil Nadu aur UP ki MSME registration mein share lagbhag kitni hai?",
+      "options": [
+        "Lagbhag 32%",
+        "Lagbhag 80%",
+        "Lagbhag 5%",
+        "Lagbhag 99.9%"
+      ],
+      "answer": 0,
+      "explanation": "Together these three states account for nearly 32% of the total registrations."
+    },
+    {
+      "id": "e3-x-m12",
+      "topic": "3.7",
+      "q": "US mein small businesses ne 25 saal mein lagbhag kitne million jobs add kiye (slide)?",
+      "options": [
+        "12.9 million",
+        "400 million",
+        "1.5 million",
+        "43.5 million"
+      ],
+      "answer": 0,
+      "explanation": "Small businesses added 12.9 million jobs over the last 25 years. 400 million is the worldwide number of small businesses."
+    },
+    {
+      "id": "e3-x-m13",
+      "topic": "3.8",
+      "q": "SSI challenge 'Skilled manpower' ka matlab kya hai?",
+      "options": [
+        "Trained aur skilled workers ki kami",
+        "Bahut zyada ghanta",
+        "Zyada electricity",
+        "Free raw material"
+      ],
+      "answer": 0,
+      "explanation": "Skilled manpower shortage means not enough trained workers for the job."
+    },
+    {
+      "id": "e3-x-m14",
+      "topic": "3.9",
+      "q": "Slide ke hisaab se small scale sector kitne % industrial units ko cover karta hai?",
+      "options": [
+        "About 95%",
+        "About 5%",
+        "About 50%",
+        "About 10%"
+      ],
+      "answer": 0,
+      "explanation": "The slide says the sector accounts for about 95% of industrial units in the country."
+    },
+    {
+      "id": "e3-x-m15",
+      "topic": "3.10",
+      "q": "PM Vishwakarma scheme kis cheez ke liye hai (slide ke hisaab se)?",
+      "options": [
+        "Artisans aur craftspeople ke products aur services ki quality aur reach badhana",
+        "Sirf railway tickets",
+        "Sirf film production",
+        "Sirf exports band karna"
+      ],
+      "answer": 0,
+      "explanation": "Slide: PM Vishwakarma aims to enhance the quality and reach of products and services by artisans and craftspeople."
+    },
+    {
+      "id": "e3-x-m16",
+      "topic": "3.11",
+      "q": "SFURTI ka objective kya hai?",
+      "options": [
+        "Traditional artisans ko collectives ya clusters mein organise karna",
+        "Bade banks ko support karna",
+        "Sirf exports band karna",
+        "Sirf stock trading"
+      ],
+      "answer": 0,
+      "explanation": "SFURTI organises traditional artisans into collectives or clusters for product development and value addition."
+    },
+    {
+      "id": "e3-x-m17",
+      "topic": "3.11",
+      "q": "Udyam Registration Portal kab launch hua (slide ke hisaab se)?",
+      "options": [
+        "1 July 2020",
+        "1 July 1990",
+        "26 January 2010",
+        "15 August 2000"
+      ],
+      "answer": 0,
+      "explanation": "The Udyam Registration Portal was launched on 1 July 2020."
+    },
+    {
+      "id": "e3-x-m18",
+      "topic": "3.12",
+      "q": "Revised credit guarantee cover ke hisaab se micro aur small enterprises ke liye coverage kitna badha?",
+      "options": [
+        "Rs 5 crore se Rs 10 crore",
+        "Rs 1 crore se Rs 2 crore",
+        "Rs 50 crore se Rs 100 crore",
+        "Rs 100 crore se Rs 500 crore"
+      ],
+      "answer": 0,
+      "explanation": "The guarantee cover for micro and small enterprises was increased from Rs 5 crore to Rs 10 crore."
+    }
+  ],
+  "short": [
+    {
+      "id": "e3-x-s01",
+      "topic": "3.1",
+      "q": "SSI ka manufacturing sector mein contribution kitna bataya gaya hai?",
+      "answer": "Nearly 35% of the gross value of output in the manufacturing sector.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s02",
+      "topic": "3.2",
+      "q": "Old aur revised classification mein micro enterprise ki investment limit compare karo.",
+      "answer": "Old: Rs 1 crore. Revised (2025): Rs 2.5 crore.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s03",
+      "topic": "3.4",
+      "q": "SSI ki 'better utilisation of resources' ka matlab explain karo.",
+      "answer": "They use local and readily available resources fully, so natural resources are used well and wastage is minimal.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s04",
+      "topic": "3.5",
+      "q": "Textiles aur handicrafts ko MSME sectors kyun maana gaya?",
+      "answer": "Textiles is one of the largest sectors (handlooms, knitting, garments). Handicrafts are artisan products that often cater to export markets.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s05",
+      "topic": "3.7",
+      "q": "Global small business data ke koi do points likho (slide ke hisaab se).",
+      "answer": "About 400 million small businesses worldwide; US small companies create about 1.5 million jobs every year; 43.5% of US GDP comes from small businesses (any two).",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s06",
+      "topic": "3.9",
+      "q": "India mein SSI ka GDP aur exports mein approx contribution kya bataya gaya hai?",
+      "answer": "Around 30% of GDP and around 48% of exports.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s07",
+      "topic": "3.10",
+      "q": "PLI scheme ka poora naam aur area kya hai (slide)?",
+      "answer": "Production Linked Incentive (PLI) Scheme for Telecom and Networking Products.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s08",
+      "topic": "3.11",
+      "q": "PMEGP aur SFURTI mein ek-ek difference likho.",
+      "answer": "PMEGP gives a credit-linked subsidy to set up micro-enterprises and create jobs. SFURTI organises traditional artisans into clusters for product development and value addition.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s09",
+      "topic": "3.12",
+      "q": "Fund of Funds kitne ka hai aur kiske liye hai?",
+      "answer": "Rs 10,000 crore, to expand support for startups.",
+      "marks": 2
+    },
+    {
+      "id": "e3-x-s10",
+      "topic": "3.12",
+      "q": "Focus Product Scheme ka focus sector kaun sa hai aur expected results kya hain?",
+      "answer": "Footwear and leather sector; expected to create 22 lakh jobs and generate Rs 4 lakh crore turnover (slide).",
+      "marks": 2
+    }
+  ]
+}

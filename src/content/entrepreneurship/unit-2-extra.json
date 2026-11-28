@@ -1,0 +1,310 @@
+{
+  "mcq": [
+    {
+      "id": "e2-x-m01",
+      "topic": "2.1",
+      "q": "New venture ke 'growth and harvesting' stage ka matlab kya hai?",
+      "options": [
+        "Business ko scale karna aur results ya returns lena",
+        "Idea sochna",
+        "Loan application bharna",
+        "Office ki painting karna"
+      ],
+      "answer": 0,
+      "explanation": "The last stage is about scaling the business and harvesting the returns it generates."
+    },
+    {
+      "id": "e2-x-m02",
+      "topic": "2.1",
+      "q": "Aristotle ke quote 'Well begun is half done' ka matlab kya hai?",
+      "options": [
+        "Shuruaat achhi ho to kaam aadha ho jaata hai",
+        "Kaam kabhi khatam nahi hota",
+        "Sirf end important hai",
+        "Sab kuch bhaag jao"
+      ],
+      "answer": 0,
+      "explanation": "A good start (proper idea and feasibility work) gets the venture halfway done."
+    },
+    {
+      "id": "e2-x-m03",
+      "topic": "2.2",
+      "q": "Trend spotting ka matlab kya hai?",
+      "options": [
+        "Market mein ubhar rahe patterns aur trends ko pehchanna",
+        "Trend ko ignore karna",
+        "Sirf purane products bechna",
+        "Competitor ki copy karna"
+      ],
+      "answer": 0,
+      "explanation": "Trend spotting means noticing emerging patterns in the market that can become opportunities."
+    },
+    {
+      "id": "e2-x-m04",
+      "topic": "2.2",
+      "q": "Customer research aur market analysis se kya milta hai?",
+      "options": [
+        "Market gaps aur customer needs",
+        "Tax refund",
+        "Hotel booking",
+        "Free advertisements"
+      ],
+      "answer": 0,
+      "explanation": "Customer research and market analysis reveal gaps and unmet needs, which are the basis of opportunities."
+    },
+    {
+      "id": "e2-x-m05",
+      "topic": "2.3",
+      "q": "Distribution channels ko business idea ka source kyun maana gaya?",
+      "options": [
+        "Distributors market ki needs aur gaps ke baare mein jaante hain",
+        "Wo sirf transport karte hain",
+        "Ye sirf bank hai",
+        "Ye sirf law hai"
+      ],
+      "answer": 0,
+      "explanation": "Distributors are close to customers and see what sells, what doesn't, and what is missing."
+    },
+    {
+      "id": "e2-x-m06",
+      "topic": "2.3",
+      "q": "Research & Development ko business idea ka source kab maana jaata hai?",
+      "options": [
+        "Jab naya technology ya product develop karne se naya idea aata hai",
+        "Jab bill pay karna ho",
+        "Jab staff chutti le",
+        "Jab office band ho"
+      ],
+      "answer": 0,
+      "explanation": "R&D work often produces new products or technologies, which become business ideas."
+    },
+    {
+      "id": "e2-x-m07",
+      "topic": "2.4",
+      "q": "External environment mein kaun si cheez aati hai?",
+      "options": [
+        "Business ke bahar ke factors jo operations ko prabhavit karte hain",
+        "Sirf company ka balance sheet",
+        "Sirf employees ki salary",
+        "Sirf office furniture"
+      ],
+      "answer": 0,
+      "explanation": "External environment is all the outside elements that affect the business."
+    },
+    {
+      "id": "e2-x-m08",
+      "topic": "2.4",
+      "q": "Socio-cultural factor ka example kaun sa hai?",
+      "options": [
+        "Society ke values, lifestyle aur literacy level",
+        "Income tax rate",
+        "Electricity cost",
+        "Stock price"
+      ],
+      "answer": 0,
+      "explanation": "Socio-cultural factors include values, lifestyle, culture, literacy, and the role of women in society."
+    },
+    {
+      "id": "e2-x-m09",
+      "topic": "2.4",
+      "q": "Technological factor ka example slide mein kya diya gaya hai?",
+      "options": [
+        "AI, cryptocurrency aur cyber security",
+        "Tax slab",
+        "Gold price",
+        "Monsoon"
+      ],
+      "answer": 0,
+      "explanation": "The slide gives AI, the rise of cryptocurrency and cyber security concerns as technological factors."
+    },
+    {
+      "id": "e2-x-m10",
+      "topic": "2.5",
+      "q": "Feasibility study ka 'market demand' part kya check karta hai?",
+      "options": [
+        "Product ki market mein demand hai ya nahi, aur wo bikega ya nahi",
+        "Founder ka favourite colour",
+        "Office ka rang",
+        "Staff ka dress code"
+      ],
+      "answer": 0,
+      "explanation": "Market demand checks whether customers want the product and whether it can be sold."
+    },
+    {
+      "id": "e2-x-m11",
+      "topic": "2.5",
+      "q": "Business plan kis stage ke baad banaya jaata hai?",
+      "options": [
+        "Idea generation aur feasibility analysis ke baad",
+        "Growth ke baad",
+        "Harvesting ke baad",
+        "Execution ke pehle koi stage nahi"
+      ],
+      "answer": 0,
+      "explanation": "The order is idea generation, feasibility analysis, business planning. The plan is written after the feasibility check."
+    },
+    {
+      "id": "e2-x-m12",
+      "topic": "2.6",
+      "q": "Business plan presentation ke liye slide ke hisaab se kya zaroori hai?",
+      "options": [
+        "Audience ko dhyan mein rakhna aur goals clearly batana",
+        "Sirf music lagana",
+        "Sirf rang bharna",
+        "Sirf bada font"
+      ],
+      "answer": 0,
+      "explanation": "An effective presentation considers the audience and conveys the company's goals successfully."
+    },
+    {
+      "id": "e2-x-m13",
+      "topic": "2.6",
+      "q": "Business plan kin logon ko attract karta hai?",
+      "options": [
+        "Investors aur lenders",
+        "Sirf customers",
+        "Sirf sarkari adhikari",
+        "Sirf students"
+      ],
+      "answer": 0,
+      "explanation": "The slide says a business plan helps attract investors and lenders by showing their financial needs and profit potential."
+    },
+    {
+      "id": "e2-x-m14",
+      "topic": "2.7",
+      "q": "NSIC kis ministry ke under aata hai (slide ke hisaab se)?",
+      "options": [
+        "Ministry of MSME",
+        "Ministry of Railways",
+        "Ministry of Health",
+        "Ministry of Sports"
+      ],
+      "answer": 0,
+      "explanation": "The slide says NSIC was founded in 1955 under the Ministry of Micro, Small and Medium Enterprises."
+    },
+    {
+      "id": "e2-x-m15",
+      "topic": "2.7",
+      "q": "NPC kab bana aur kis ministry ke under tha (slide ke hisaab se)?",
+      "options": [
+        "1958, Ministry of Commerce and Industry",
+        "1990, Ministry of Finance",
+        "1978, Ministry of Health",
+        "1982, Ministry of Sports"
+      ],
+      "answer": 0,
+      "explanation": "NPC was founded in 1958 under the Ministry of Commerce and Industry."
+    },
+    {
+      "id": "e2-x-m16",
+      "topic": "2.8",
+      "q": "SIDCs kis Act ke under incorporate hue (slide ke hisaab se)?",
+      "options": [
+        "Companies Act, 1956",
+        "Income Tax Act, 1961",
+        "Factories Act, 1948",
+        "Shops Act, 1950"
+      ],
+      "answer": 0,
+      "explanation": "SIDCs were incorporated under the Companies Act, 1956, as wholly owned companies."
+    },
+    {
+      "id": "e2-x-m17",
+      "topic": "2.9",
+      "q": "Government of India ki definition ke hisaab se women entrepreneur ki enterprise mein kitna minimum financial interest hona chahiye?",
+      "options": [
+        "51% capital",
+        "25% capital",
+        "10% capital",
+        "100% capital"
+      ],
+      "answer": 0,
+      "explanation": "The definition needs a minimum financial interest of 51% of the capital, and at least 51% of employment to women."
+    },
+    {
+      "id": "e2-x-m18",
+      "topic": "2.9",
+      "q": "Women entrepreneurship ke 'traditional 3Ps' kya the (slide ke hisaab se)?",
+      "options": [
+        "Pickle, Powder, Papad",
+        "Pen, Paper, Print",
+        "Pizza, Pasta, Paneer",
+        "Pen, Plant, Petrol"
+      ],
+      "answer": 0,
+      "explanation": "The 3Ps are pickle, powder and papad. The modern 3Es are engineering, electrical and electronics."
+    }
+  ],
+  "short": [
+    {
+      "id": "e2-x-s01",
+      "topic": "2.9",
+      "q": "Women entrepreneur ki definition (Schumpeter) likho.",
+      "answer": "Women who innovate, initiate or adopt a business activity.",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s02",
+      "topic": "2.9",
+      "q": "Government of India ke according women entrepreneur kise kaha jaata hai?",
+      "answer": "An enterprise owned and controlled by a woman, with a minimum of 51% of the capital and giving at least 51% of the employment generated to women.",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s03",
+      "topic": "2.9",
+      "q": "Women entrepreneurs ke traditional se modern sectors ka shift kaise dikhaya gaya hai?",
+      "answer": "From traditional areas (food, pickles, papad, tailoring, hosiery) to modern areas (engineering, electrical, electronics, beauty parlours, jewellery, handicrafts, chemicals): the 3Ps became the 3Es.",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s04",
+      "topic": "2.9",
+      "q": "Women ke entrepreneur banne ke koi chaar reasons likho.",
+      "answer": "Economic independence, own enterprise, identity in society, excellence, self-confidence, risk-taking ability, equal status, greater freedom and mobility (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s05",
+      "topic": "2.7",
+      "q": "NSTEDB ki sthapna kab hui aur ye kis department ke under hai?",
+      "answer": "Formed in 1982 under the Department of Science and Technology (DST), Government of India.",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s06",
+      "topic": "2.7",
+      "q": "NRDC ka main kaam kya hai?",
+      "answer": "Technology transfer: moving technologies from national R&D institutions to industry, and commercializing them.",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s07",
+      "topic": "2.8",
+      "q": "SIDBI ki financial assistance kin routes se channelize hoti hai?",
+      "answer": "Direct and indirect routes. Indirect assistance goes through state level institutions, rural and commercial banks, and SIDBI refinances the primary lending institutions.",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s08",
+      "topic": "2.8",
+      "q": "State Directorate of Industries (SDIs) ke koi do functions likho.",
+      "answer": "Registration of small scale units; financial assistance; distribution of scarce raw materials; essentiality certificates; industrial estates and cooperatives; industrial infrastructure (any two).",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s09",
+      "topic": "2.6",
+      "q": "Business plan ke contents mein se koi chaar sections likho (slide mein sirf heading hai, teacher se confirm karna).",
+      "answer": "Executive summary, company description, market analysis, products or services, marketing plan, financial projections (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e2-x-s10",
+      "topic": "2.5",
+      "q": "Feasibility study ke five key components kaun se hain (text ke hisaab se)?",
+      "answer": "Technical requirements, financial costs and benefits, legal considerations, operational capabilities, and market demand.",
+      "marks": 2
+    }
+  ]
+}

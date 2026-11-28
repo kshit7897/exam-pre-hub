@@ -1,0 +1,336 @@
+{
+  "mcq": [
+    {
+      "id": "e1-x-m01",
+      "topic": "1.1",
+      "q": "Glider ke according entrepreneurship ka core description kya hai?",
+      "options": [
+        "Duniya ko lagatar naya banana aur aggressive actions lena",
+        "Sirf paisa kamana",
+        "Sarkari naukri lena",
+        "Ek hi jagah kaam karna"
+      ],
+      "answer": 0,
+      "explanation": "Glider (The Spirit of the Enterprise): 'It is making the World forever NEW. It is taking AGGRESSIVE actions.'"
+    },
+    {
+      "id": "e1-x-m02",
+      "topic": "1.1",
+      "q": "Economist ki nazar mein entrepreneur kya karta hai?",
+      "options": [
+        "Resources, labour aur materials ko aise combine karta hai ki value badh jaaye, aur naya order laata hai",
+        "Sirf loan leta hai",
+        "Sirf mazdoor rakhta hai",
+        "Sirf taxes bharta hai"
+      ],
+      "answer": 0,
+      "explanation": "Economist view: brings resources, labour, materials and other assets into combinations that make their value greater, and introduces changes, innovations and a new order."
+    },
+    {
+      "id": "e1-x-m03",
+      "topic": "1.1",
+      "q": "Psychologist ke according entrepreneur ko kya drive karta hai?",
+      "options": [
+        "Kuch paana, experiment karna, accomplish karna, ya doosron ke authority se bachna",
+        "Sirf dhan",
+        "Sirf neend",
+        "Sirf competition"
+      ],
+      "answer": 0,
+      "explanation": "Psychologist view: the need to obtain something, to experiment, to accomplish, or to escape the authority of others."
+    },
+    {
+      "id": "e1-x-m04",
+      "topic": "1.1",
+      "q": "Entrepreneurship definition mein 'long-term gains' ke liye kya invest kiya jaata hai?",
+      "options": [
+        "Resources",
+        "Politics",
+        "Holidays",
+        "Sirf advertisements"
+      ],
+      "answer": 0,
+      "explanation": "The definition says resources are invested to exploit opportunities for long-term gains."
+    },
+    {
+      "id": "e1-x-m05",
+      "topic": "1.2",
+      "q": "Entrepreneurship definitions mein 'initiative taking' ka matlab kya hai?",
+      "options": [
+        "Pehal karke kaam shuru karna",
+        "Kisi ke order ka wait karna",
+        "Sirf rules follow karna",
+        "Sirf budget banana"
+      ],
+      "answer": 0,
+      "explanation": "Initiative taking means starting the work on your own, without waiting to be told."
+    },
+    {
+      "id": "e1-x-m06",
+      "topic": "1.2",
+      "q": "Entrepreneur ko 'vision-driven individual' kaise define kiya gaya hai?",
+      "options": [
+        "Jo bina risk ke business chalaaye",
+        "Jo significant personal aur financial risk lekar business start ya expand kare",
+        "Jo sirf naukri chahe",
+        "Jo sirf loan dilaye"
+      ],
+      "answer": 1,
+      "explanation": "Slide: a vision-driven individual who assumes significant personal and financial risk to start or expand a business."
+    },
+    {
+      "id": "e1-x-m07",
+      "topic": "1.3",
+      "q": "Operator, Organizer aur Implementer kis kaam se related competencies hain?",
+      "options": [
+        "Execution aur operations se",
+        "Sirf marketing se",
+        "Sirf law se",
+        "Sirf research se"
+      ],
+      "answer": 0,
+      "explanation": "These three are the execution side of the triangle. Originator is the vision side."
+    },
+    {
+      "id": "e1-x-m08",
+      "topic": "1.4",
+      "q": "Traditional entrepreneurship ka example kaun sa hai?",
+      "options": [
+        "Family ya community ki purani parampara wala business",
+        "Online app",
+        "Electric car company",
+        "Space startup"
+      ],
+      "answer": 0,
+      "explanation": "Traditional entrepreneurship continues the old family or community style of business."
+    },
+    {
+      "id": "e1-x-m09",
+      "topic": "1.4",
+      "q": "Green entrepreneurship ka focus kya hai?",
+      "options": [
+        "Eco-friendly ya environment-friendly business",
+        "Sirf exports",
+        "Sirf education",
+        "Sirf sports"
+      ],
+      "answer": 0,
+      "explanation": "Green entrepreneurship builds businesses around environmental care."
+    },
+    {
+      "id": "e1-x-m10",
+      "topic": "1.4",
+      "q": "Non-profit entrepreneurship mein mukhya uddeshya kya hota hai?",
+      "options": [
+        "Social mission, aur surplus ko mission mein reinvest karna",
+        "Maximum dividend dena",
+        "Sirf share bechna",
+        "Hostile takeover"
+      ],
+      "answer": 0,
+      "explanation": "Non-profit ventures are mission-driven. Surplus is reinvested in the mission, not paid out as profit."
+    },
+    {
+      "id": "e1-x-m11",
+      "topic": "1.4",
+      "q": "Imitative entrepreneurship mein entrepreneur kya karta hai?",
+      "options": [
+        "Doosre ke existing idea ko copy karke thoda modify karta hai",
+        "Bilkul naya product create karta hai",
+        "Sirf research karta hai",
+        "Sirf sarkar ke liye kaam karta hai"
+      ],
+      "answer": 0,
+      "explanation": "Imitative entrepreneurs copy an existing idea and make small changes to it."
+    },
+    {
+      "id": "e1-x-m12",
+      "topic": "1.5",
+      "q": "Chart mein 'Businessmen' wali line ka trend kaisa tha?",
+      "options": [
+        "Lagbhag girta hua ya flat",
+        "Lagatar bahut tez badhta hua",
+        "Zero ho gaya",
+        "Ek saal mein 100 guna"
+      ],
+      "answer": 0,
+      "explanation": "The businessmen line starts near 22 million and falls to about 12 million."
+    },
+    {
+      "id": "e1-x-m13",
+      "topic": "1.5",
+      "q": "Introduction slide ke hisaab se entrepreneurship ki jadein kaha tak jaati hain?",
+      "options": [
+        "Ancient civilizations tak (trade, innovation, risk-taking)",
+        "Sirf 2000 ke baad",
+        "Sirf internet ke baad",
+        "Sirf 1991 ke baad"
+      ],
+      "answer": 0,
+      "explanation": "The slide says the roots of entrepreneurship go back to ancient civilizations."
+    },
+    {
+      "id": "e1-x-m14",
+      "topic": "1.6",
+      "q": "Skills pie chart mein 'Managing people' ka percentage kitna tha?",
+      "options": [
+        "6%",
+        "22%",
+        "25%",
+        "32%"
+      ],
+      "answer": 1,
+      "explanation": "Managing people is 22%. Leadership skills is 25%, and work/life balance is 32%."
+    },
+    {
+      "id": "e1-x-m15",
+      "topic": "1.7",
+      "q": "Deepinder Goyal kis company ke founder hain (slide ke hisaab se)?",
+      "options": [
+        "Zomato",
+        "Paytm",
+        "Swiggy",
+        "Flipkart"
+      ],
+      "answer": 0,
+      "explanation": "Deepinder Goyal is the founder of Zomato."
+    },
+    {
+      "id": "e1-x-m16",
+      "topic": "1.7",
+      "q": "OYO ke baare mein slide kya batata hai?",
+      "options": [
+        "Valuation Indian Hotels (Taj) se zyada hai",
+        "Ye ek bank hai",
+        "Ye ek school hai",
+        "Ye ek airline hai"
+      ],
+      "answer": 0,
+      "explanation": "Slide: OYO is valued higher than Indian Hotels (Taj), which runs the Taj group."
+    },
+    {
+      "id": "e1-x-m17",
+      "topic": "1.9",
+      "q": "Family business ki definition (Leach 1990) mein kitne percent voting shares ek family ke paas hone chahiye?",
+      "options": [
+        "More than 30%",
+        "More than 50%",
+        "More than 75%",
+        "More than 90%"
+      ],
+      "answer": 1,
+      "explanation": "Leach et al. (1990): more than 50 percent of the voting shares are controlled by one family."
+    },
+    {
+      "id": "e1-x-m18",
+      "topic": "1.9",
+      "q": "Family business ke Venn diagram mein 'Family owner-employees' kya hote hain?",
+      "options": [
+        "Family members jo owner bhi hain aur company mein kaam bhi karte hain",
+        "Sirf bahar ke investors",
+        "Sirf customers",
+        "Sirf government officers"
+      ],
+      "answer": 0,
+      "explanation": "Family owner-employees own a share of the business and work in it, usually in a top managerial position."
+    },
+    {
+      "id": "e1-x-m19",
+      "topic": "1.10",
+      "q": "Family business ki challenges mein se kaun si ek slide mein di gayi hai?",
+      "options": [
+        "Sibling rivalry",
+        "Maximum GST refund",
+        "Free office space",
+        "Daily holiday"
+      ],
+      "answer": 0,
+      "explanation": "Sibling rivalry is in the challenges list. The others are not."
+    },
+    {
+      "id": "e1-x-m20",
+      "topic": "1.11",
+      "q": "Slide ke hisaab se world ka sabse purana family business kaun sa hai?",
+      "options": [
+        "Hoshi Ryokan",
+        "Walmart",
+        "Ford",
+        "Tata Steel"
+      ],
+      "answer": 0,
+      "explanation": "Hoshi Ryokan, a hotel run by the same family for 46 generations, is called the world's oldest family business on the slide."
+    }
+  ],
+  "short": [
+    {
+      "id": "e1-x-s01",
+      "topic": "1.9",
+      "q": "Family business ki definition (Ward 1987) likho.",
+      "answer": "A business that will be passed on to the family's next generation to manage and control.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s02",
+      "topic": "1.9",
+      "q": "Family business ki koi teen qualities likho (slide ke hisaab se).",
+      "answer": "A single family owns the majority of ownership; the family controls the voting system; it has power in strategic decision making; multiple generations are involved; the same family draws the senior management (any three).",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s03",
+      "topic": "1.9",
+      "q": "Family business ke structure ke Venn diagram ke teen circles kaun se hain?",
+      "answer": "Ownership, Family and Business.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s04",
+      "topic": "1.10",
+      "q": "Family business ki koi chaar challenges likho.",
+      "answer": "Lack of succession planning, sibling rivalry, internal conflict, biased decision making, limited talent, lack of professionalism, too much emotional attachment (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s05",
+      "topic": "1.10",
+      "q": "Family business ka ek advantage aur ek disadvantage likho (slide mein text nahi hai, teacher se confirm karna).",
+      "answer": "Advantage: long-term vision aur trust, quick decisions. Disadvantage: family conflicts ya succession problems.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s06",
+      "topic": "1.11",
+      "q": "Hoshi Ryokan ko 'world's oldest family business' kyun kaha gaya?",
+      "answer": "It is a hotel owned and operated by the same family, and it has existed for 46 generations.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s07",
+      "topic": "1.11",
+      "q": "Tata Group ki sthapna kab aur kisne ki?",
+      "answer": "In 1868, by Jamsetji Nusserwanji Tata.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s08",
+      "topic": "1.11",
+      "q": "Reliance Industries ki shuruaat kis business se hui (slide ke hisaab se)?",
+      "answer": "A small textile manufacturing unit, founded in 1966 by Dhirubhai H. Ambani.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s09",
+      "topic": "1.3",
+      "q": "Complete entrepreneur ke three competencies ko ek-ek line mein explain karo.",
+      "answer": "Originator: the vision and innovation side of the venture. Operator and Organizer: running and organizing the business day to day. Implementer: putting plans into action.",
+      "marks": 2
+    },
+    {
+      "id": "e1-x-s10",
+      "topic": "1.6",
+      "q": "Entrepreneurs ki skill-gap ke koi do points likho.",
+      "answer": "Marketing skills, e-commerce, building a network, work/life balance, sales skills, managing finances (any two).",
+      "marks": 2
+    }
+  ]
+}

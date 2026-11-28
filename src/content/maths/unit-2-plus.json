@@ -1,0 +1,36 @@
+{
+  "mcq": [
+    {"id": "m2-p-m01", "topic": "2.1", "q": "Inmein se kaun sa proposition hai?", "options": ["What time is it?", "Read this carefully", "2 + 3 = 5", "x + y = z"], "answer": 2, "explanation": "2 + 3 = 5 is a declarative statement that is true. The others are a question, a command and an open sentence."},
+    {"id": "m2-p-m02", "topic": "2.2", "q": "p = T, q = F ho to p ∧ q kya hoga?", "options": ["T", "F", "Depends", "Undefined"], "answer": 1, "explanation": "AND is true only when both are true; here q is false."},
+    {"id": "m2-p-m03", "topic": "2.2", "q": "p = F, q = F ho to p ∨ q kya hoga?", "options": ["T", "F", "Depends", "Undefined"], "answer": 1, "explanation": "OR is false only when both are false."},
+    {"id": "m2-p-m04", "topic": "2.2", "q": "p = T, q = T ho to p ↔ q kya hoga?", "options": ["T", "F", "Depends", "Undefined"], "answer": 0, "explanation": "Biconditional is true when both have the same truth value."},
+    {"id": "m2-p-m05", "topic": "2.2", "q": "p = F, q = F ho to p → q kya hoga?", "options": ["T", "F", "Depends", "Undefined"], "answer": 0, "explanation": "A conditional is false only when p is true and q is false. Here p is false, so the result is T."},
+    {"id": "m2-p-m06", "topic": "2.2", "q": "p = T, q = F ho to p → q kya hoga?", "options": ["T", "F", "Depends", "Undefined"], "answer": 1, "explanation": "This is the only case in which the conditional is false."},
+    {"id": "m2-p-m07", "topic": "2.3", "q": "p → q ka converse kaun sa hai?", "options": ["~p → ~q", "q → p", "~q → ~p", "p ↔ q"], "answer": 1, "explanation": "Converse swaps the hypothesis and conclusion: q → p."},
+    {"id": "m2-p-m08", "topic": "2.3", "q": "p → q ka contrapositive kaun sa hai?", "options": ["q → p", "~p → ~q", "~q → ~p", "~p ∨ q"], "answer": 2, "explanation": "Contrapositive: ~q → ~p."},
+    {"id": "m2-p-m09", "topic": "2.3", "q": "Conditional aur uska kaun sa form hamesha same truth value rakhta hai?", "options": ["Converse", "Inverse", "Contrapositive", "Koi nahi"], "answer": 2, "explanation": "A conditional and its contrapositive always have the same truth value."},
+    {"id": "m2-p-m10", "topic": "2.4", "q": "Precedence mein sabse upar kaun sa operator hai?", "options": ["∧", "∨", "~", "→"], "answer": 2, "explanation": "NOT (~) has the highest precedence after brackets."},
+    {"id": "m2-p-m11", "topic": "2.4", "q": "Tautology kaun si statement hai?", "options": ["p ∧ ~p", "p ∨ ~p", "p ∧ q", "p → ~p"], "answer": 1, "explanation": "p ∨ ~p is always true, so it is a tautology."},
+    {"id": "m2-p-m12", "topic": "2.4", "q": "Contradiction kaun si statement hai?", "options": ["p ∨ ~p", "p ∧ ~p", "p ↔ p", "p → p"], "answer": 1, "explanation": "p ∧ ~p is always false."},
+    {"id": "m2-p-m13", "topic": "2.5", "q": "3 variables wali truth table mein kitni rows hongi?", "options": ["6", "8", "9", "4"], "answer": 1, "explanation": "2^3 = 8 rows."},
+    {"id": "m2-p-m14", "topic": "2.5", "q": "4 variables wali truth table mein kitni rows hongi?", "options": ["8", "12", "16", "4"], "answer": 2, "explanation": "2^4 = 16 rows."},
+    {"id": "m2-p-m15", "topic": "2.6", "q": "p → q ≡ ~p ∨ q hai ya nahi?", "options": ["Haan, equivalent hai", "Nahi, equivalent nahi hai", "Sirf p = T par", "Sirf p = F par"], "answer": 0, "explanation": "Both give the same truth table, so they are logically equivalent."},
+    {"id": "m2-p-m16", "topic": "2.6", "q": "p ↔ q ka equivalent form kaun sa hai?", "options": ["(p → q) ∧ (q → p)", "(p → q) ∨ (q → p)", "p ∧ q", "p ∨ q"], "answer": 0, "explanation": "A biconditional means the conditional holds in both directions."},
+    {"id": "m2-p-m17", "topic": "2.7", "q": "~(p ∧ q) ke equivalent kaun sa hai (De Morgan)?", "options": ["~p ∧ ~q", "~p ∨ ~q", "p ∨ q", "~p → q"], "answer": 1, "explanation": "De Morgan: ~(p ∧ q) ≡ ~p ∨ ~q."},
+    {"id": "m2-p-m18", "topic": "2.7", "q": "Double negation law: ~(~p) ≡ ?", "options": ["p", "~p", "T", "F"], "answer": 0, "explanation": "Negating twice gives the original statement."},
+    {"id": "m2-p-m19", "topic": "2.7", "q": "p ∧ (q ∨ r) ka distributive equivalent kaun sa hai?", "options": ["(p ∧ q) ∨ (p ∧ r)", "(p ∧ q) ∧ (p ∧ r)", "p ∨ q ∨ r", "(p ∨ q) ∧ r"], "answer": 0, "explanation": "AND distributes over OR: p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)."},
+    {"id": "m2-p-m20", "topic": "2.1", "q": "Truth value true ko kis symbol se likhte hain?", "options": ["F", "T", "p", "~"], "answer": 1, "explanation": "True is written as T or 1; false as F or 0."}
+  ],
+  "short": [
+    {"id": "m2-p-s01", "topic": "2.1", "q": "Proposition kise kehte hain? Example do.", "answer": "A declarative sentence that is either true or false, not both. Example: 'Delhi is in India' (true).", "marks": 2},
+    {"id": "m2-p-s02", "topic": "2.3", "q": "'If it rains, the ground is wet.' ka converse, inverse aur contrapositive likho.", "answer": "Converse: If the ground is wet, it rains. Inverse: If it does not rain, the ground is not wet. Contrapositive: If the ground is not wet, it does not rain.", "marks": 2},
+    {"id": "m2-p-s03", "topic": "2.4", "q": "Tautology aur contradiction ka ek-ek example likho.", "answer": "Tautology: p ∨ ~p (always true). Contradiction: p ∧ ~p (always false).", "marks": 2},
+    {"id": "m2-p-s04", "topic": "2.5", "q": "p → q ki truth table likho.", "answer": "p=T,q=T → T; p=T,q=F → F; p=F,q=T → T; p=F,q=F → T.", "marks": 2},
+    {"id": "m2-p-s05", "topic": "2.4", "q": "Operator precedence ka order likho.", "answer": "Brackets, ~ (NOT), ∧ (AND), ∨ (OR), → (if then), ↔ (if and only if).", "marks": 2},
+    {"id": "m2-p-s06", "topic": "2.6", "q": "Logical equivalence kise kehte hain?", "answer": "Two statements are logically equivalent when their truth tables have identical final columns, i.e. A ↔ B is a tautology.", "marks": 2},
+    {"id": "m2-p-s07", "topic": "2.3", "q": "Kya p → q aur q → p equivalent hain? Reason do.", "answer": "No. For p=T, q=F: p → q is false, but q → p is true, so they have different truth values.", "marks": 2},
+    {"id": "m2-p-s08", "topic": "2.7", "q": "De Morgan ke laws propositions ke liye likho.", "answer": "~(p ∨ q) ≡ ~p ∧ ~q and ~(p ∧ q) ≡ ~p ∨ ~q.", "marks": 2},
+    {"id": "m2-p-s09", "topic": "2.5", "q": "4 variables ki truth table mein kitni rows hongi? Ye kaise nikala?", "answer": "16 rows, because each variable has 2 values and 2^4 = 16 combinations.", "marks": 2},
+    {"id": "m2-p-s10", "topic": "2.2", "q": "Biconditional kab true hota hai?", "answer": "When p and q have the same truth value (both true or both false).", "marks": 2}
+  ]
+}

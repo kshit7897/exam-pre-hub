@@ -1,0 +1,36 @@
+{
+  "mcq": [
+    {"id": "m1-p-m01", "topic": "1.1", "q": "A = {x | x ∈ N, x < 5} ka sahi roster form kaun sa hai?", "options": ["{1, 2, 3, 4}", "{0, 1, 2, 3, 4}", "{1, 2, 3, 4, 5}", "{5, 6}"], "answer": 0, "explanation": "N starts at 1, so the members below 5 are 1, 2, 3, 4."},
+    {"id": "m1-p-m02", "topic": "1.1", "q": "Rational number ka example kaun sa hai?", "options": ["√2", "π", "-5/2", "e"], "answer": 2, "explanation": "-5/2 is a ratio of integers (p/q, q ≠ 0). √2 and π are irrational."},
+    {"id": "m1-p-m03", "topic": "1.2", "q": "Listing method se A = {x | x ∈ Z, -2 < x < 2} kaise likhenge?", "options": ["{-1, 0, 1}", "{-2, -1, 0, 1, 2}", "{0, 1}", "{-1, 1}"], "answer": 0, "explanation": "Integers strictly between -2 and 2 are -1, 0 and 1."},
+    {"id": "m1-p-m04", "topic": "1.3", "q": "{0} ek kaun sa set hai?", "options": ["Null set", "Singleton set", "Infinite set", "Universal set"], "answer": 1, "explanation": "{0} has exactly one element, so it is a singleton set."},
+    {"id": "m1-p-m05", "topic": "1.3", "q": "A = {a, b, c, d} ke kitne subsets hote hain?", "options": ["4", "8", "16", "12"], "answer": 2, "explanation": "A set with n elements has 2^n subsets: 2^4 = 16."},
+    {"id": "m1-p-m06", "topic": "1.3", "q": "Agar A ⊆ B aur B ⊆ A ho, to kya hota hai?", "options": ["A aur B equal hain", "A null set hai", "B universal set hai", "Dono disjoint hain"], "answer": 0, "explanation": "A ⊆ B and B ⊆ A means every element is in both, so A = B."},
+    {"id": "m1-p-m07", "topic": "1.4", "q": "Disjoint sets ke Venn diagram mein circles ka kya hota hai?", "options": ["Dono poore overlap karte hain", "Circles overlap nahi karte", "Ek circle ke andar dusra", "Circles ke bahar koi area nahi"], "answer": 1, "explanation": "Disjoint sets have no common element, so their circles do not overlap."},
+    {"id": "m1-p-m08", "topic": "1.5", "q": "A = {1, 2}, B = {3, 4} (disjoint) ke liye A Δ B kya hai?", "options": ["{1, 2}", "{1, 2, 3, 4}", "{3, 4}", "φ"], "answer": 1, "explanation": "For disjoint sets, A Δ B = A ∪ B = {1, 2, 3, 4}."},
+    {"id": "m1-p-m09", "topic": "1.5", "q": "A = {1, 2, 3}, B = {2, 3, 4} ke liye A - B kya hai?", "options": ["{1}", "{4}", "{2, 3}", "{1, 2, 3, 4}"], "answer": 0, "explanation": "A - B keeps elements of A not in B, so it is {1}."},
+    {"id": "m1-p-m10", "topic": "1.5", "q": "U = {1, 2, 3, 4, 5, 6}, A = {1, 3, 5} ke liye A' kya hai?", "options": ["{1, 3, 5}", "{2, 4, 6}", "{1, 2, 3, 4, 5, 6}", "φ"], "answer": 1, "explanation": "A' has the elements of U not in A: {2, 4, 6}."},
+    {"id": "m1-p-m11", "topic": "1.6", "q": "(A ∪ B)' ke barabar kya hai (De Morgan)?", "options": ["A' ∩ B'", "A' ∪ B'", "A ∩ B", "A ∪ B"], "answer": 0, "explanation": "De Morgan's law: (A ∪ B)' = A' ∩ B'."},
+    {"id": "m1-p-m12", "topic": "1.6", "q": "A ∩ φ ka value kya hai?", "options": ["A", "φ", "U", "A'"], "answer": 1, "explanation": "The intersection with the null set is always the null set."},
+    {"id": "m1-p-m13", "topic": "1.6", "q": "A ∪ U ka value kya hai?", "options": ["A", "φ", "U", "A'"], "answer": 2, "explanation": "A is a subset of U, so the union with U is U."},
+    {"id": "m1-p-m14", "topic": "1.6", "q": "Agar A ⊆ B ho, to A ∩ B kya hoga?", "options": ["B", "A", "φ", "U"], "answer": 1, "explanation": "If A ⊆ B, the common elements are all of A, so A ∩ B = A."},
+    {"id": "m1-p-m15", "topic": "1.7", "q": "Agar n(A) = 3 ho, to n(P(A)) kitna hoga?", "options": ["6", "8", "9", "3"], "answer": 1, "explanation": "n(P(A)) = 2^n = 2^3 = 8."},
+    {"id": "m1-p-m16", "topic": "1.7", "q": "A = {1, 2} aur B = {3} ka A × B kitne pairs ka hoga?", "options": ["1", "2", "3", "6"], "answer": 1, "explanation": "n(A × B) = n(A) × n(B) = 2 × 1 = 2."},
+    {"id": "m1-p-m17", "topic": "1.7", "q": "A = {a}, B = {1, 2} ke liye A × B mein kaun sa pair hai?", "options": ["(1, a)", "(a, 1)", "(a, a)", "(1, 2)"], "answer": 1, "explanation": "Cartesian product takes first element from A and second from B: (a, 1), (a, 2)."},
+    {"id": "m1-p-m18", "topic": "1.4", "q": "Universal set U ko Venn diagram mein kis shape se dikhate hain?", "options": ["Circle", "Rectangle", "Triangle", "Line"], "answer": 1, "explanation": "The universal set is the rectangle; every other set is drawn as a circle inside it."},
+    {"id": "m1-p-m19", "topic": "1.3", "q": "Infinite set ka example kaun sa hai?", "options": ["{1, 2, 3}", "N (natural numbers)", "{a, e, i, o, u}", "{2}"], "answer": 1, "explanation": "N has elements that cannot be counted, so it is infinite."},
+    {"id": "m1-p-m20", "topic": "1.5", "q": "Symmetric difference A Δ B ka formula kaun sa hai?", "options": ["(A ∪ B) - (A ∩ B)", "A ∩ B", "A ∪ B", "A - B only"], "answer": 0, "explanation": "A Δ B = (A ∪ B) - (A ∩ B): elements in exactly one of the sets."}
+  ],
+  "short": [
+    {"id": "m1-p-s01", "topic": "1.7", "q": "Power set kya hai? Ek example ke saath likho.", "answer": "The power set P(A) is the set of all subsets of A, including φ and A. Example: A = {1, 2} gives P(A) = {φ, {1}, {2}, {1, 2}}.", "marks": 2},
+    {"id": "m1-p-s02", "topic": "1.6", "q": "De Morgan ke dono laws likho.", "answer": "(A ∪ B)' = A' ∩ B' and (A ∩ B)' = A' ∪ B'.", "marks": 2},
+    {"id": "m1-p-s03", "topic": "1.7", "q": "A = {1, 2, 3} aur B = {x, y} ke liye n(A × B) kya hoga aur kyun?", "answer": "n(A × B) = 3 × 2 = 6, because each element of A pairs with each element of B.", "marks": 2},
+    {"id": "m1-p-s04", "topic": "1.3", "q": "Disjoint sets ki definition likho.", "answer": "Two sets A and B are disjoint if A ∩ B = φ, that is, they have no common element.", "marks": 2},
+    {"id": "m1-p-s05", "topic": "1.5", "q": "A = {1, 2, 3, 4}, B = {3, 4, 5} ke liye A ∪ B aur A ∩ B likho.", "answer": "A ∪ B = {1, 2, 3, 4, 5}; A ∩ B = {3, 4}.", "marks": 2},
+    {"id": "m1-p-s06", "topic": "1.5", "q": "A = {1, 2, 3}, B = {2, 3, 4} ka symmetric difference likho.", "answer": "A Δ B = {1, 4}, the elements in exactly one of the two sets.", "marks": 2},
+    {"id": "m1-p-s07", "topic": "1.6", "q": "Agar A ⊆ B ho, to A ∪ B kya hoga? Reason likho.", "answer": "A ∪ B = B, because every element of A is already in B.", "marks": 2},
+    {"id": "m1-p-s08", "topic": "1.3", "q": "Null set {φ} kyun null set nahi hai?", "answer": "{φ} has one element, the empty set φ, so it is not empty and is not a null set.", "marks": 2},
+    {"id": "m1-p-s09", "topic": "1.3", "q": "Set A = {a, b, c, d} ke proper subsets ka count likho.", "answer": "A has 2^4 = 16 subsets; excluding A itself gives 15 proper subsets.", "marks": 2},
+    {"id": "m1-p-s10", "topic": "1.6", "q": "Complement laws ka ek example likho.", "answer": "A ∪ A' = U and A ∩ A' = φ, for example with U = {1, 2, 3} and A = {1}.", "marks": 2}
+  ]
+}

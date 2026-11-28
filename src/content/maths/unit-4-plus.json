@@ -1,0 +1,36 @@
+{
+  "mcq": [
+    {"id": "m4-p-m01", "topic": "4.1", "q": "A = {1, 2}, B = {3} ke liye n(A × B) kya hai?", "options": ["1", "2", "3", "6"], "answer": 1, "explanation": "n(A) × n(B) = 2 × 1 = 2 pairs."},
+    {"id": "m4-p-m02", "topic": "4.2", "q": "R = {(1, 2), (3, 4)} ka domain kya hai?", "options": ["{1, 3}", "{2, 4}", "{1, 2, 3, 4}", "{1, 4}"], "answer": 0, "explanation": "Domain is the set of first elements: {1, 3}."},
+    {"id": "m4-p-m03", "topic": "4.2", "q": "Same R = {(1, 2), (3, 4)} ka range kya hai?", "options": ["{1, 3}", "{2, 4}", "{1, 2, 3, 4}", "{2, 3}"], "answer": 1, "explanation": "Range is the set of second elements: {2, 4}."},
+    {"id": "m4-p-m04", "topic": "4.5", "q": "{1, 2, 3} par a = b relation kaisa hai?", "options": ["Reflexive", "Irreflexive", "Neither", "Empty"], "answer": 0, "explanation": "Every (a, a) is in the relation, so it is reflexive."},
+    {"id": "m4-p-m05", "topic": "4.6", "q": "R = {(1, 2)} on {1, 2} symmetric hai?", "options": ["Haan", "Nahi, (2,1) missing hai", "Haan, kyunki ek pair hai", "Sirf reflexive hai"], "answer": 1, "explanation": "Symmetry needs (2, 1) as well; it is missing."},
+    {"id": "m4-p-m06", "topic": "4.6", "q": "R = {(1, 2), (2, 1)} on {1, 2} anti-symmetric hai?", "options": ["Haan", "Nahi, kyunki 1 ≠ 2 par dono pairs hain", "Haan, kyunki dono reflexive hain", "Sirf symmetric hai"], "answer": 1, "explanation": "Anti-symmetry fails: (1,2) and (2,1) both in R with 1 ≠ 2."},
+    {"id": "m4-p-m07", "topic": "4.7", "q": "R = {(1, 2), (2, 3)} transitive hai?", "options": ["Haan", "Nahi, (1, 3) missing hai", "Haan, kyunki chain hai", "Sirf reflexive"], "answer": 1, "explanation": "(1,2) and (2,3) are in R but (1,3) is not, so it is not transitive."},
+    {"id": "m4-p-m08", "topic": "4.4", "q": "2 elements wale set par kitne relations possible hain?", "options": ["4", "8", "16", "2"], "answer": 2, "explanation": "|A × A| = 4, so the number of relations is 2^4 = 16."},
+    {"id": "m4-p-m09", "topic": "4.9", "q": "x ≤ y par {1, 2, 3, 4, 5} kaun sa relation hai?", "options": ["Equivalence", "POSET", "Only symmetric", "Not reflexive"], "answer": 1, "explanation": "x ≤ y is reflexive, anti-symmetric and transitive, so it is a partial order (POSET)."},
+    {"id": "m4-p-m10", "topic": "4.8", "q": "{1, 2, 3} par 'x + y even' relation kaisa hai?", "options": ["Equivalence relation", "Not reflexive", "Not transitive", "Only symmetric"], "answer": 0, "explanation": "It is reflexive (2x is even), symmetric and transitive, so it is an equivalence relation."},
+    {"id": "m4-p-m11", "topic": "4.8", "q": "Equivalence relation ke liye kaun si teen properties chahiye?", "options": ["Reflexive, symmetric, transitive", "Reflexive, anti-symmetric, transitive", "Symmetric, anti-symmetric, transitive", "Only reflexive"], "answer": 0, "explanation": "Equivalence = reflexive + symmetric + transitive."},
+    {"id": "m4-p-m12", "topic": "4.10", "q": "Z par kaun sa function nahi hai?", "options": ["f(x) = x + 1", "f(x) = x²", "f(x) = 1/x", "f(x) = 2x"], "answer": 2, "explanation": "1/x is undefined at x = 0, so every element of Z does not have an image."},
+    {"id": "m4-p-m13", "topic": "4.10", "q": "f(x) = 2x on N ek function hai?", "options": ["Haan, har x ka ek hi image hai", "Nahi", "Sirf odd x ke liye", "Sirf x = 0 ke liye"], "answer": 0, "explanation": "Each x gives exactly one image 2x, which lies in N."},
+    {"id": "m4-p-m14", "topic": "4.11", "q": "f(x) = x + 2, g(x) = x² ho to (g ∘ f)(x) kya hoga?", "options": ["(x + 2)²", "x² + 2", "x² + 4", "x + 4"], "answer": 0, "explanation": "(g ∘ f)(x) = g(f(x)) = (x + 2)²."},
+    {"id": "m4-p-m15", "topic": "4.11", "q": "f(x) = x + 2, g(x) = x² ho to (f ∘ g)(x) kya hoga?", "options": ["(x + 2)²", "x² + 2", "x² + 4", "x + 4"], "answer": 1, "explanation": "(f ∘ g)(x) = f(g(x)) = x² + 2."},
+    {"id": "m4-p-m16", "topic": "4.11", "q": "f(x) = 2x, g(x) = x + 1 ho to (f ∘ g)(2) kya hai?", "options": ["6", "4", "5", "3"], "answer": 0, "explanation": "g(2) = 3, then f(3) = 6."},
+    {"id": "m4-p-m17", "topic": "4.11", "q": "f(x) = x + 1, g(x) = 2x ho to (g ∘ f)(1) kya hai?", "options": ["3", "4", "2", "5"], "answer": 1, "explanation": "f(1) = 2, then g(2) = 4."},
+    {"id": "m4-p-m18", "topic": "4.4", "q": "A = {1, 2, 3} ke liye |A × A| kya hai?", "options": ["6", "9", "3", "27"], "answer": 1, "explanation": "3 × 3 = 9 ordered pairs."},
+    {"id": "m4-p-m19", "topic": "4.3", "q": "R = {(1, 1), (1, 2)} ka matrix representation (rows 1, 2; columns 1, 2) mein (2,1) entry kya hai?", "options": ["0", "1", "2", "-1"], "answer": 0, "explanation": "(2,1) is not in R, so the entry is 0."},
+    {"id": "m4-p-m20", "topic": "4.2", "q": "R = {(1, 2), (2, 3), (3, 4)} ka domain kya hai?", "options": ["{1, 2, 3}", "{2, 3, 4}", "{1, 2, 3, 4}", "{1, 4}"], "answer": 0, "explanation": "First elements are 1, 2 and 3."}
+  ],
+  "short": [
+    {"id": "m4-p-s01", "topic": "4.1", "q": "A se B tak ka relation kya hota hai? Example do.", "answer": "A relation R from A to B is a subset of A × B. Example: A = {1, 2}, B = {3, 4}, R = {(1, 3), (2, 4)}.", "marks": 2},
+    {"id": "m4-p-s02", "topic": "4.2", "q": "R = {(2, 5), (3, 5), (4, 6)} ka domain aur range likho.", "answer": "Domain = {2, 3, 4}; range = {5, 6}.", "marks": 2},
+    {"id": "m4-p-s03", "topic": "4.6", "q": "R = {(1, 2), (2, 1), (3, 3)} symmetric hai ya nahi? Reason do.", "answer": "Yes. Every pair (a, b) has (b, a) too: (1,2)&(2,1), and (3,3) is its own reverse.", "marks": 2},
+    {"id": "m4-p-s04", "topic": "4.7", "q": "R = {(1, 2), (2, 3)} transitive kyun nahi hai?", "answer": "Because (1,2) and (2,3) are in R, but (1,3) is not in R.", "marks": 2},
+    {"id": "m4-p-s05", "topic": "4.8", "q": "Equivalence relation ki definition likho.", "answer": "A relation that is reflexive, symmetric and transitive.", "marks": 2},
+    {"id": "m4-p-s06", "topic": "4.9", "q": "Partial order (POSET) ki definition aur ek example likho.", "answer": "Reflexive, anti-symmetric and transitive. Example: x ≤ y on {1, 2, 3}.", "marks": 2},
+    {"id": "m4-p-s07", "topic": "4.10", "q": "Function kya hota hai? Domain aur co-domain batao.", "answer": "A function f: A → B assigns every x in A exactly one image in B. A is the domain, B is the co-domain.", "marks": 2},
+    {"id": "m4-p-s08", "topic": "4.10", "q": "Kya f(x) = 2x + 1 on N ek function hai? Reason do.", "answer": "Yes. For each natural x, 2x + 1 is a unique natural number.", "marks": 2},
+    {"id": "m4-p-s09", "topic": "4.11", "q": "f(x) = x + 1 aur g(x) = x² ho to (g ∘ f)(x) nikalo.", "answer": "(g ∘ f)(x) = g(x + 1) = (x + 1)².", "marks": 2},
+    {"id": "m4-p-s10", "topic": "4.4", "q": "3 elements wale set par kitne relations possible hain? Formula bhi likho.", "answer": "|A × A| = 9, so the number of relations is 2^9 = 512.", "marks": 2}
+  ]
+}

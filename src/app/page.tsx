@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronRight, Cpu, Sigma } from "lucide-react";
+import { Briefcase, ChevronRight, Cpu, Sigma } from "lucide-react";
 import { countQuestions, subjects } from "@/lib/subjects";
 import { colorAt } from "@/lib/unitStyle";
 import { FadeUp, Stagger, StaggerItem } from "@/components/Motion";
@@ -7,7 +7,7 @@ import Dashboard, { type DashSubject } from "@/components/Dashboard";
 import SubjectArt from "@/components/SubjectArt";
 
 // Icon for each subject (set in src/lib/subjects.ts).
-const SUBJECT_ICON = { cpu: Cpu, sigma: Sigma };
+const SUBJECT_ICON = { cpu: Cpu, sigma: Sigma, briefcase: Briefcase };
 
 // Data for the dashboard charts (question ids and colours per unit).
 const dash: DashSubject[] = subjects.map((s, si) => ({

@@ -76,8 +76,8 @@ export type Subject = {
   id: string;
   name: string;
   subtitle: string;
-  icon: "cpu" | "sigma"; // icon shown on the subject card and hero
-  art: "circuit" | "math"; // decorative background art for the subject card and hero
+  icon: "cpu" | "sigma" | "briefcase"; // icon shown on the subject card and hero
+  art: "circuit" | "math" | "biz"; // decorative background art for the subject card and hero
   units: Unit[];
 };
 

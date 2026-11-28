@@ -1,0 +1,323 @@
+{
+  "mcq": [
+    {
+      "id": "e4-x-m01",
+      "topic": "4.1",
+      "q": "Small business ke legal forms mein kaun se shamil ho sakte hain?",
+      "options": [
+        "Sole proprietorship, partnership, corporation",
+        "Sirf government department",
+        "Sirf charity",
+        "Sirf trust"
+      ],
+      "answer": 0,
+      "explanation": "Slide: a small business can take many legal forms, from sole proprietorship or partnership to a corporation."
+    },
+    {
+      "id": "e4-x-m02",
+      "topic": "4.2",
+      "q": "Small business management mein 'controlling' ka matlab kya hai?",
+      "options": [
+        "Performance check karna aur plan ke hisaab se sudhar karna",
+        "Sirf order dena",
+        "Sirf rent dena",
+        "Sirf chai banana"
+      ],
+      "answer": 0,
+      "explanation": "Controlling means checking results against the plan and correcting the course."
+    },
+    {
+      "id": "e4-x-m03",
+      "topic": "4.2",
+      "q": "Business law and ethics ka role small business mein kya hai?",
+      "options": [
+        "Legal aur ethical rules samajhkar compliance rakhna",
+        "Sirf cartoon banana",
+        "Sirf photographs lena",
+        "Sirf music bajana"
+      ],
+      "answer": 0,
+      "explanation": "Business law and ethics is one of the subjects that helps the owner follow legal and ethical rules."
+    },
+    {
+      "id": "e4-x-m04",
+      "topic": "4.3",
+      "q": "'Embrace technology and automation' ka matlab kya hai?",
+      "options": [
+        "Technology aur automation ko apnana",
+        "Technology se door rehna",
+        "Sirf paper ka use karna",
+        "Sirf manual kaam karna"
+      ],
+      "answer": 0,
+      "explanation": "Embracing technology and automation means adopting tools that make work faster and more efficient."
+    },
+    {
+      "id": "e4-x-m05",
+      "topic": "4.4",
+      "q": "Operations ka mukhya kaam kya hai (slide)?",
+      "options": [
+        "Inputs (factors of production) ko goods aur services mein convert karna",
+        "Sirf staff ko pay karna",
+        "Sirf marketing karna",
+        "Sirf law dekhna"
+      ],
+      "answer": 0,
+      "explanation": "Operations is where inputs or factors of production are converted into outputs, which are goods and services."
+    },
+    {
+      "id": "e4-x-m06",
+      "topic": "4.4",
+      "q": "Profit-based company mein operations ka mission aam taur par kis cheez se express hota hai?",
+      "options": [
+        "Profits, growth aur competitiveness",
+        "Sirf dance",
+        "Sirf music",
+        "Sirf holidays"
+      ],
+      "answer": 0,
+      "explanation": "In private-sector companies, the operations mission is usually expressed in terms of profits, growth and competitiveness."
+    },
+    {
+      "id": "e4-x-m07",
+      "topic": "4.5",
+      "q": "Marketing ka function kya hai (slide)?",
+      "options": [
+        "Customer needs identify, create aur satisfy karna",
+        "Sirf bill banana",
+        "Sirf kachra saaf karna",
+        "Sirf tax file karna"
+      ],
+      "answer": 0,
+      "explanation": "Marketing helps to identify, create and satisfy customer needs and wants."
+    },
+    {
+      "id": "e4-x-m08",
+      "topic": "4.5",
+      "q": "Customer service aur social media kis functional area mein aate hain (slide)?",
+      "options": [
+        "Marketing/Sales functional area ke andar",
+        "Finance ka part",
+        "Law ka part",
+        "Operations mein kabhi nahi"
+      ],
+      "answer": 0,
+      "explanation": "The slide lists customer service, communications and social media under the Marketing/Sales functional area."
+    },
+    {
+      "id": "e4-x-m09",
+      "topic": "4.6",
+      "q": "Finance mein 'cash flow management' ka matlab kya hai?",
+      "options": [
+        "Paise ki aamad aur kharch ko control karna",
+        "Sirf coins ginna",
+        "Sirf bank ka naam yaad rakhna",
+        "Sirf bill print karna"
+      ],
+      "answer": 0,
+      "explanation": "Cash flow management means controlling the money coming in and going out of the business."
+    },
+    {
+      "id": "e4-x-m10",
+      "topic": "4.7",
+      "q": "HR managers 'succession plans' kyun banate hain?",
+      "options": [
+        "Advancement aur replacement ke liye",
+        "Sirf photos ke liye",
+        "Sirf chai ke liye",
+        "Sirf sales target ke liye"
+      ],
+      "answer": 0,
+      "explanation": "Succession plans prepare people for advancement and for replacement when a role becomes vacant."
+    },
+    {
+      "id": "e4-x-m11",
+      "topic": "4.8",
+      "q": "IT function ka kaam kya hai (slide)?",
+      "options": [
+        "Information aur data needs ko obtain, analyse aur protect karna",
+        "Sirf printers repair karna",
+        "Sirf coffee machine chalana",
+        "Sirf office rent dena"
+      ],
+      "answer": 0,
+      "explanation": "The IT function aims to understand the information and data needs of the company in terms of obtaining, analysing and protecting information."
+    },
+    {
+      "id": "e4-x-m12",
+      "topic": "4.8",
+      "q": "'Outsourcing technology needs' kab cost-effective ho sakta hai?",
+      "options": [
+        "Kuch situations mein",
+        "Hamesha nahi",
+        "Kabhi nahi",
+        "Sirf government mein"
+      ],
+      "answer": 0,
+      "explanation": "The slide says outsourcing can be cost-effective in certain situations."
+    },
+    {
+      "id": "e4-x-m13",
+      "topic": "4.9",
+      "q": "'Balancing growth and quality' challenge ka core sawal kya hai?",
+      "options": [
+        "Quality par focus karein ya growth par, aur dono ko balance kaise karein",
+        "Office ka rang kaisa ho",
+        "Kitne coffee cups chahiye",
+        "Kaun si app download karein"
+      ],
+      "answer": 0,
+      "explanation": "Slide: whether to focus on quality or growth, since growth often comes with growing pains."
+    },
+    {
+      "id": "e4-x-m14",
+      "topic": "4.10",
+      "q": "Revenue-based financing mein entrepreneur investors ko kya deta hai?",
+      "options": [
+        "Expected future income ya revenue ka ek specific percentage",
+        "Apni company ke 51% shares",
+        "Apna ghar",
+        "Bank ka password"
+      ],
+      "answer": 0,
+      "explanation": "In RBF, instead of seeking equity, the entrepreneur gives investors a specific percentage of future revenue."
+    },
+    {
+      "id": "e4-x-m15",
+      "topic": "4.10",
+      "q": "Bootstrapping ka matlab kya hai?",
+      "options": [
+        "Self-financing: apne hi paise se business chalana",
+        "Bank se bada loan lena",
+        "Stock market mein IPO laana",
+        "Government ka grant lena"
+      ],
+      "answer": 0,
+      "explanation": "Bootstrapping means funding the business from the founder's own resources (self-financing)."
+    },
+    {
+      "id": "e4-x-m16",
+      "topic": "4.11",
+      "q": "Digital marketing ke core components mein kaun se shamil hain?",
+      "options": [
+        "Social media marketing, SEO, email marketing, PPC, content marketing",
+        "Newspaper ads aur billboards",
+        "Sirf door-to-door sales",
+        "Sirf radio jingles"
+      ],
+      "answer": 0,
+      "explanation": "These five are listed on the slide as core components of digital marketing."
+    },
+    {
+      "id": "e4-x-m17",
+      "topic": "4.12",
+      "q": "UVP (Unique Value Proposition) kya hai?",
+      "options": [
+        "Wo cheez jo business ko competitors se alag karti hai",
+        "Sirf company ka logo",
+        "Sirf rent ka amount",
+        "Sirf employees ki ginti"
+      ],
+      "answer": 0,
+      "explanation": "The UVP highlights what makes your products or services unique and why customers should choose you."
+    },
+    {
+      "id": "e4-x-m18",
+      "topic": "4.13",
+      "q": "Technology ka 'cost savings' mein role kya hai (slide)?",
+      "options": [
+        "Manual labour kam karna aur social media ya email jaise sasté marketing tareeke",
+        "Sirf hardware ki cost badhana",
+        "Sirf naye office banana",
+        "Sirf paid ads hi karna"
+      ],
+      "answer": 0,
+      "explanation": "Automation reduces labour costs, and online marketing is a cost-effective alternative to traditional methods."
+    },
+    {
+      "id": "e4-x-m19",
+      "topic": "4.14",
+      "q": "Cybersecurity business ke liye kyun zaroori hai?",
+      "options": [
+        "Data aur operations ko digital threats se protect karne ke liye",
+        "Sirf website sundar banane ke liye",
+        "Sirf music ke liye",
+        "Sirf naam badalne ke liye"
+      ],
+      "answer": 0,
+      "explanation": "Cybersecurity protects both the business's data and its operations from digital threats."
+    }
+  ],
+  "short": [
+    {
+      "id": "e4-x-s01",
+      "topic": "4.12",
+      "q": "Marketing planning ke steps mein se koi chaar likho.",
+      "answer": "Define goals; define target audience; determine UVP; select channels and allocate budgets; personalization and segmentation; embrace AI; social media strategy (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s02",
+      "topic": "4.11",
+      "q": "Traditional marketing aur digital marketing ka ek-ek difference likho.",
+      "answer": "Traditional: offline methods like print ads, TV and radio, billboards and direct mail. Digital: online methods like social media, SEO, email, PPC and content marketing.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s03",
+      "topic": "4.13",
+      "q": "Technology ke growth mein koi do benefits likho.",
+      "answer": "Efficiency and productivity (project management and accounting software), better communication (Slack, Teams, Zoom), competitive advantage, improved customer experience, cost savings, data and analytics (any two).",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s04",
+      "topic": "4.13",
+      "q": "CRM software kya karta hai?",
+      "answer": "It tracks and manages customer interactions and preferences, which allows more personalized and efficient service.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s05",
+      "topic": "4.13",
+      "q": "Historical context table ke hisaab se 1990s aur 2010s ke technological milestones kya the?",
+      "answer": "1990s: the internet boom, which improved communication and access to global markets. 2010s: cloud computing, which gave scalable data storage and cost-effective solutions.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s06",
+      "topic": "4.14",
+      "q": "Technology platforms ke three types kaun se hain (Venn diagram ke hisaab se)?",
+      "answer": "Digital tools, Artificial Intelligence, and Online stores.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s07",
+      "topic": "4.14",
+      "q": "Technology ke economic impact ke points likho.",
+      "answer": "Profit growth, digital economy, enhanced customer experience, data privacy.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s08",
+      "topic": "4.14",
+      "q": "Technology adopt karne ki teen challenges kaun si hain (slide ke hisaab se)?",
+      "answer": "Staff training, data migration, change management.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s09",
+      "topic": "4.14",
+      "q": "Business ke liye cybersecurity kya hai?",
+      "answer": "A proactive approach to protect the business's data and operations in the digital world, not just reacting to threats.",
+      "marks": 2
+    },
+    {
+      "id": "e4-x-s10",
+      "topic": "4.14",
+      "q": "Technology ke 'other benefits' mein se chaar points likho.",
+      "answer": "Business security, monitoring of employees, reliable storage, financial savings.",
+      "marks": 2
+    }
+  ]
+}

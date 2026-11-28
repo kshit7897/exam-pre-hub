@@ -25,8 +25,42 @@ import mathsExtra3 from "@/content/maths/unit-3-extra.json";
 import mathsExtra4 from "@/content/maths/unit-4-extra.json";
 import mathsSummaries from "@/content/maths/summaries.json";
 import mathsHints from "@/content/maths/hints.json";
+import entDiagramData from "@/content/entrepreneurship/diagrams.json";
+import entStudyData from "@/content/entrepreneurship/study.json";
+import entUnit1 from "@/content/entrepreneurship/unit-1.json";
+import entUnit2 from "@/content/entrepreneurship/unit-2.json";
+import entUnit3 from "@/content/entrepreneurship/unit-3.json";
+import entUnit4 from "@/content/entrepreneurship/unit-4.json";
+import entExtra1 from "@/content/entrepreneurship/unit-1-extra.json";
+import entExtra2 from "@/content/entrepreneurship/unit-2-extra.json";
+import entExtra3 from "@/content/entrepreneurship/unit-3-extra.json";
+import entExtra4 from "@/content/entrepreneurship/unit-4-extra.json";
+import entSummaries from "@/content/entrepreneurship/summaries.json";
+import entHints from "@/content/entrepreneurship/hints.json";
+import entHintsMore from "@/content/entrepreneurship/hints-more.json";
+import entMore1 from "@/content/entrepreneurship/unit-1-more.json";
+import entMore2 from "@/content/entrepreneurship/unit-2-more.json";
+import entMore3 from "@/content/entrepreneurship/unit-3-more.json";
+import entMore4 from "@/content/entrepreneurship/unit-4-more.json";
+
+import mathsPlus1 from "@/content/maths/unit-1-plus.json";
+import mathsPlus2 from "@/content/maths/unit-2-plus.json";
+import mathsPlus3 from "@/content/maths/unit-3-plus.json";
+import mathsPlus4 from "@/content/maths/unit-4-plus.json";
+import mathsHintsPlus from "@/content/maths/hints-plus.json";
+import entPlus1 from "@/content/entrepreneurship/unit-1-plus.json";
+import entPlus2 from "@/content/entrepreneurship/unit-2-plus.json";
+import entPlus3 from "@/content/entrepreneurship/unit-3-plus.json";
+import entPlus4 from "@/content/entrepreneurship/unit-4-plus.json";
+import entHintsPlus from "@/content/entrepreneurship/hints-plus.json";
 
 type Extra = { mcq: MCQ[]; short: ShortQ[] };
+
+// Adds extra question files to a unit's base extra (e.g. '-more' and '-plus' files).
+const mergeExtra = (a: Extra, ...more: { mcq: unknown[]; short: unknown[] }[]): Extra => ({
+  mcq: [a.mcq, ...more.map((m) => m.mcq as MCQ[])].flat(),
+  short: [a.short, ...more.map((m) => m.short as ShortQ[])].flat(),
+});
 
 // Per-subject content and importance settings. Each subject keeps its own content folder.
 type SubjectConfig = {
@@ -99,7 +133,7 @@ const aocConfig: SubjectConfig = {
 
 const mathsConfig: SubjectConfig = {
   summaries: mathsSummaries as Record<string, string[]>,
-  hints: mathsHints as Record<string, string>,
+  hints: { ...(mathsHints as Record<string, string>), ...(mathsHintsPlus as Record<string, string>) },
   diagrams: mathsDiagramData as Diagram[],
   study: mathsStudyData as Record<string, DiagramStudy>,
   hotTopics: new Set<string>(),
@@ -113,6 +147,30 @@ const mathsConfig: SubjectConfig = {
     const MEDIUM = ["1.3", "1.4", "1.7", "2.2", "2.3", "3.2", "3.3", "4.1", "4.2", "4.3", "4.4", "4.9", "4.11"];
     if (HIGH.includes(topic)) return "high";
     if (MEDIUM.includes(topic)) return "medium";
+    return kind === "short" ? "medium" : undefined;
+  },
+};
+
+// Entrepreneurship has no past-paper data, so importance is by topic (my judgment from the syllabus slides):
+// definitions, classification, stages, PEST, feasibility, business plan, family business and small business
+// management basics are 'high'; the rest are 'medium'. Every short question gets a tag (2 marks each).
+const ENT_HIGH = ["1.1", "1.2", "1.4", "1.8", "1.9", "1.10", "2.1", "2.4", "2.5", "2.6", "2.9", "3.2", "3.3", "3.4", "3.6", "3.8", "4.1", "4.2", "4.4", "4.9", "4.10"];
+const ENT_MEDIUM = ["1.3", "1.5", "1.6", "1.7", "1.11", "2.2", "2.3", "2.7", "2.8", "3.1", "3.5", "3.7", "3.9", "3.10", "3.11", "3.12", "4.3", "4.5", "4.6", "4.7", "4.8", "4.11", "4.12", "4.13", "4.14"];
+
+const entConfig: SubjectConfig = {
+  summaries: entSummaries as Record<string, string[]>,
+  hints: {
+    ...(entHints as Record<string, string>),
+    ...(entHintsMore as Record<string, string>),
+    ...(entHintsPlus as Record<string, string>),
+  },
+  diagrams: entDiagramData as Diagram[],
+  study: entStudyData as Record<string, DiagramStudy>,
+  hotTopics: new Set<string>(),
+  core: /\b(entrepreneur|venture|business plan|feasibility|pest|swot|msme|small scale|family business|enterprise|opportunit\w*)\b/i,
+  importance: (kind, topic) => {
+    if (ENT_HIGH.includes(topic)) return "high";
+    if (ENT_MEDIUM.includes(topic)) return "medium";
     return kind === "short" ? "medium" : undefined;
   },
 };
@@ -140,14 +198,28 @@ const maths: Subject = {
   icon: "sigma",
   art: "math",
   units: [
-    withExtra(mathsUnit1 as Unit, mathsExtra1 as Extra, mathsConfig),
-    withExtra(mathsUnit2 as Unit, mathsExtra2 as Extra, mathsConfig),
-    withExtra(mathsUnit3 as Unit, mathsExtra3 as Extra, mathsConfig),
-    withExtra(mathsUnit4 as Unit, mathsExtra4 as Extra, mathsConfig),
+    withExtra(mathsUnit1 as Unit, mergeExtra(mathsExtra1 as Extra, mathsPlus1), mathsConfig),
+    withExtra(mathsUnit2 as Unit, mergeExtra(mathsExtra2 as Extra, mathsPlus2), mathsConfig),
+    withExtra(mathsUnit3 as Unit, mergeExtra(mathsExtra3 as Extra, mathsPlus3), mathsConfig),
+    withExtra(mathsUnit4 as Unit, mergeExtra(mathsExtra4 as Extra, mathsPlus4), mathsConfig),
   ],
 };
 
-export const subjects: Subject[] = [aoc, maths];
+const entrepreneurship: Subject = {
+  id: "entrepreneurship",
+  name: "Entrepreneurship",
+  subtitle: "Entrepreneurship, new ventures, small business and its management · 4 units",
+  icon: "briefcase",
+  art: "biz",
+  units: [
+    withExtra(entUnit1 as Unit, mergeExtra(entExtra1 as Extra, entMore1, entPlus1), entConfig),
+    withExtra(entUnit2 as Unit, mergeExtra(entExtra2 as Extra, entMore2, entPlus2), entConfig),
+    withExtra(entUnit3 as Unit, mergeExtra(entExtra3 as Extra, entMore3, entPlus3), entConfig),
+    withExtra(entUnit4 as Unit, mergeExtra(entExtra4 as Extra, entMore4, entPlus4), entConfig),
+  ],
+};
+
+export const subjects: Subject[] = [aoc, maths, entrepreneurship];
 
 export function getSubject(id: string): Subject | undefined {
   return subjects.find((s) => s.id === id);

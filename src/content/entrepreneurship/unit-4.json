@@ -1,0 +1,442 @@
+{
+  "id": "unit-4",
+  "title": "Managing Small Business",
+  "topics": [
+    {
+      "id": "4.1",
+      "title": "What is a small business",
+      "notes": [
+        "A small business is a privately owned and operated company that is limited in size because of lower sales volume, fewer employees and/or lower revenue than larger businesses in its industry.",
+        "It can take many legal forms: sole proprietorship, partnership, or corporation.",
+        "US Small Business Administration (SBA) criteria: works within industry-specific standards for employee count and annual revenue; operates to make a profit; has a US-based location or contributes significantly to the US economy; is independently owned and run, without a dominant national market position.",
+        "General rule on slide: a small business has fewer than 500 employees and makes less than $5 million in a given year. Exact numbers vary by industry."
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "Small business management",
+      "notes": [
+        "Small business management means aligning and coordinating all aspects of a small business: managing employees, suppliers, finances and daily processes, while keeping the big-picture business plan in view.",
+        "It covers planning, organizing, leading and controlling. It also includes hiring and training employees, using technology to improve efficiency, and staying adaptable to market changes.",
+        "Subjects linked to it (slide): communication skills, organizational behaviour, finance management, economics, HR management, business communication, computer application, business law and ethics, and taxation."
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "Areas to understand about small business",
+      "notes": [
+        "Understand legal and regulatory requirements.",
+        "Embrace technology and automation.",
+        "Develop a strong online presence.",
+        "Prioritize the customer experience.",
+        "Financial management and budgeting.",
+        "Networking and community involvement."
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "Functional domains and the operations function",
+      "notes": [
+        "An organization is like a human body: different functions are performed and controlled by different parts. Functional sectors group professionals with similar skills who work together on common tasks.",
+        "Five functional areas of business: Operations, Marketing/Sales, Finance, Human Resource, and Information Technology.",
+        "Operations: converts inputs (factors of production) into outputs (goods and services) of the right quality and quantity. It controls the supply chain, including procurement and logistics.",
+        "Key elements of operations: process improvement for efficiency, supply chain management, quality control, inventory management (avoid stockouts or excess), and customer service.",
+        "Corporate hierarchy: the top manager of operations is the Director of Operations. Operations usually reports to the Chief Operating Officer (COO), who reports to the CEO. The COO is often seen as the most important figure after the CEO."
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "Marketing and sales function",
+      "notes": [
+        "Marketing helps identify, create and satisfy customer needs and wants through the promotion of products or services. It builds brand awareness and loyalty, and drives sales and revenue.",
+        "Marketing covers market research, consumer analysis, product design, price and quality, distribution, promotion and customer relationships.",
+        "The Marketing/Sales functional area is managed by the Chief Revenue Officer (CRO), who may have a Sales VP and a Marketing VP.",
+        "It can also include customer service, communications, social media, data, product marketing, advertising and the 4 Ps. Sales aim to close the revenue needed for the company to operate profitably, especially in B2B business."
+      ]
+    },
+    {
+      "id": "4.6",
+      "title": "Finance function",
+      "notes": [
+        "The finance function manages the company's financial resources: budgeting, accounting, financial reporting, cash flow management and investment decisions. Its role is to keep the business financially stable and growing while reducing risk.",
+        "A financial manager asks: How much money does the company need? How and where will it get the money? How and when will it pay it back? Which investments should be made in plant and equipment? How much should be spent on research and development?",
+        "Good financial management is especially important when a company is first formed, because new owners usually need to borrow money to get started."
+      ]
+    },
+    {
+      "id": "4.7",
+      "title": "Human resource (HR) function",
+      "notes": [
+        "HR is about searching for, selecting, training and maintaining workers. HR managers make sure the organization has the skills it needs to run the business.",
+        "HR managers develop staffing plans, recruit and select new employees, monitor performance management, and plan succession for advancement and replacement.",
+        "They set standards for compensation and benefits, help managers with staff issues, and recruit talent that fits organizational goals.",
+        "Main HR areas on slide: training and development of skills; employee motivation through engagement programmes; performance management; compensation and benefits to reward and retain employees."
+      ]
+    },
+    {
+      "id": "4.8",
+      "title": "Information technology (IT) function",
+      "notes": [
+        "IT is the organizational function that understands the information and data needs of the company: obtaining, analysing and protecting information. Information is one of the critical assets of most businesses.",
+        "IT managers build computer and network infrastructure, implement security and privacy protocols, and develop user interfaces and apps for customers.",
+        "IT is closely linked with the website or app and with departments like finance, marketing and operations. Businesses also need interfaces to exchange information with suppliers, logistics and shipping partners.",
+        "Key areas on slide: acquisition of the right tools (efficiency and productivity); maintenance of equipment (prevents breakdowns and delays); software solutions deployment; digital marketing tools (reach more customers); outsourcing technology needs (cost-effective in some situations)."
+      ]
+    },
+    {
+      "id": "4.9",
+      "title": "Challenges faced by small business",
+      "notes": [
+        "1. Lack of funds: insufficient finance, lack of credit, running out of cash when needed, no accurate accounting and bookkeeping.",
+        "2. Difficulty balancing growth and quality: growth brings growing pains; the owner must decide whether to focus on quality or growth, and may not be able to manage client relationships personally.",
+        "3. Ineffective web presence: not enough online presence, not driving sales, no dedicated staff for online presence.",
+        "4. Finding the right customers: customer acquisition is difficult; the chance of closing a sale with a new customer is only 5-20% (slide figure).",
+        "5. Customer delight: satisfaction is good, but delight is better; without dedicated staff and loyalty programmes (which need funds), businesses fail to delight customers.",
+        "6. Trouble finding good employees: need people who can handle multiple tasks; a skilled base needs higher salaries and benefits; less adjustment to new methods.",
+        "7. Higher competition from established marketers: big players capture higher market share."
+      ]
+    },
+    {
+      "id": "4.10",
+      "title": "Fund raising options for small business",
+      "notes": [
+        "Loans from banks and NBFCs: a common way to get funds. Benefits: structured repayment, variety of loans, interest rates and tenure to choose from.",
+        "Angel investors: affluent individuals who invest in emerging enterprises or small firms in exchange for equity ownership. Benefits: negotiation, field knowledge and connections, less financial pressure.",
+        "Venture capitalists: organisations that pool investment funds and provide capital in return for equity and an eventual exit, usually through an IPO or acquisition. Benefits: large amounts of funds, strategic guidance, accelerated growth.",
+        "Crowdfunding: small amounts collected from many individuals, usually through online platforms. Benefits: no repayment or equity loss, market validation, branding.",
+        "Government initiatives and grants (central and state schemes): benefits are no repayment, low competition in niche sectors, and access to resources.",
+        "Revenue-based financing (RBF): instead of giving equity, the entrepreneur gives investors a set percentage of future income or revenue. Benefits: no equity dilution, and no debt for businesses with regular revenue.",
+        "Other sources on the slide: bootstrapping (self-financing), startup incubators, and strategic partnerships."
+      ]
+    },
+    {
+      "id": "4.11",
+      "title": "Traditional and digital marketing of products",
+      "notes": [
+        "Traditional marketing: offline methods used for decades, such as print advertisements in newspapers and magazines, television and radio commercials, billboards and signage, and direct mail campaigns.",
+        "Digital marketing: uses online platforms and technologies to reach audiences. Core components: social media marketing, search engine optimization (SEO), email marketing, pay-per-click (PPC) advertising, and content marketing.",
+        "Today, marketing also builds and manages the company's internet presence (website, blogs and social media campaigns). Social media marketing is one of the fastest growing parts of marketing."
+      ]
+    },
+    {
+      "id": "4.12",
+      "title": "Steps to plan marketing for a small business",
+      "notes": [
+        "Define your goals: specific and numerical goals, such as brand awareness, a new geographic area, or a given percentage increase in online sales. Measurable goals are easier to track.",
+        "Define your target audience: the more specific you are, the easier everything else becomes. Start with your current customers and ask who you enjoy working with and who 'gets it' fastest.",
+        "Determine your Unique Value Proposition (UVP): what sets your products or services apart from competitors and why customers should choose you (for example sustainable materials or excellent customer service).",
+        "Select marketing channels and allocate budgets: channels are the pathways you use to reach customers, such as social media, email, online ads, content marketing and physical stores. Choose the right mix to reach the target audience and build trust.",
+        "Personalization and customer segmentation: segment the audience by behaviour, demographics and preferences; use personalized emails, product recommendations and dynamic web content to raise engagement and conversion rates.",
+        "Embracing AI: AI automates processes, improves personalization, analyses large datasets, predicts customer behaviour, optimizes ad placements and generates dynamic content.",
+        "Social media strategies (2025 focus): short-form video (Instagram Reels, TikTok), collaborations with micro-influencers, and engaging stories and live streams. LinkedIn and Twitter remain important for B2B marketing."
+      ]
+    },
+    {
+      "id": "4.13",
+      "title": "Role of digital technology in the growth of small business",
+      "notes": [
+        "Slide quote: 'Technology is not a cost, it is an investment in the future of your business.' Technology helps small businesses do more with less, so they can focus on growth.",
+        "Increased efficiency and productivity: project management software (for example Trello and Asana) organises tasks; accounting software (for example QuickBooks) simplifies financial management; cloud storage gives easy access to documents.",
+        "Enhanced communication: collaboration tools such as Slack, Microsoft Teams and Zoom help teams work together and meet virtually, which improves decision making.",
+        "Competitive advantage: small businesses that adopt e-commerce platforms (for example Shopify) or AI for customer service can reach a broader customer base and outperform peers.",
+        "Improved customer experience: online ordering and payments, social media engagement and CRM software that tracks customer interactions and preferences.",
+        "Cost savings: automation reduces manual labour costs; online marketing such as social media and email marketing is a cheaper alternative to traditional methods.",
+        "Access to data and analytics: analytics tools track website traffic and social media engagement; data management software helps find trends and patterns that drive growth.",
+        "Historical context (slide table): 1980s introduction of personal computers (productivity and data management); 1990s internet boom (communication and global markets); 2000s mobile revolution (mobility and remote work); 2010s cloud computing (scalable and cost-effective storage); later, artificial intelligence."
+      ]
+    },
+    {
+      "id": "4.14",
+      "title": "Technology platforms, economic impact, challenges and cybersecurity",
+      "notes": [
+        "Three technology platform types (Venn diagram on slide): Digital tools (project management, CRM and social media management tools that enhance productivity); Artificial Intelligence (analyses data, automates customer service and personalises marketing, for example ChatGPT); Online stores (e-commerce solutions such as Shopify that help businesses sell beyond geographic boundaries).",
+        "Economic impact: profit growth, the growth of the digital economy, enhanced customer experience, and data privacy concerns.",
+        "Overcoming challenges of technology adoption: staff training, data migration, and change management.",
+        "Cybersecurity: protecting the business in the digital world is critical and often overlooked by small enterprises. It needs a proactive approach to secure both data and operations.",
+        "Other benefits of technology for small businesses (slide): business security, monitoring of employees, reliable storage, and financial savings."
+      ]
+    }
+  ],
+  "mcq": [
+    {
+      "id": "e4-m01",
+      "topic": "4.1",
+      "q": "SBA ke general rule ke hisaab se small business mein kitne se kam employees hone chahiye?",
+      "options": [
+        "500 se kam",
+        "50 se kam",
+        "5000 se kam",
+        "5 se kam"
+      ],
+      "answer": 0,
+      "explanation": "Slide: a small business generally has fewer than 500 employees and makes less than $5 million a year."
+    },
+    {
+      "id": "e4-m02",
+      "topic": "4.1",
+      "q": "Small business ki definition mein 'privately owned and operated' ka matlab kya hai?",
+      "options": [
+        "Private owner dwara owned aur chalaya jaata hai, government nahi",
+        "Government ki company",
+        "Stock exchange par listed company",
+        "Sirf foreign owned"
+      ],
+      "answer": 0,
+      "explanation": "Privately owned and operated means a private owner runs it, not the government."
+    },
+    {
+      "id": "e4-m03",
+      "topic": "4.2",
+      "q": "Small business management ke four main functions mein se ek kya hai?",
+      "options": [
+        "Controlling",
+        "Ignoring",
+        "Sleeping",
+        "Borrowing only"
+      ],
+      "answer": 0,
+      "explanation": "Planning, organizing, leading and controlling are the four management functions."
+    },
+    {
+      "id": "e4-m04",
+      "topic": "4.2",
+      "q": "Small business management ka main focus kya hai?",
+      "options": [
+        "Business ke sab aspects ko align aur coordinate karna",
+        "Sirf marketing",
+        "Sirf loan lena",
+        "Sirf office cleaning"
+      ],
+      "answer": 0,
+      "explanation": "Management aligns and coordinates all aspects of the business to ensure success and growth."
+    },
+    {
+      "id": "e4-m05",
+      "topic": "4.4",
+      "q": "Organization ko 'human body' se compare karne ka matlab kya hai?",
+      "options": [
+        "Jaise alag organs alag kaam karte hain, waise business ke alag functions alag log control karte hain",
+        "Business ka sach mein body hota hai",
+        "Office mein doctor hota hai",
+        "Sab ek hi kaam karte hain"
+      ],
+      "answer": 0,
+      "explanation": "Different functions in a business are performed and controlled by different parts, just as organs do in the body."
+    },
+    {
+      "id": "e4-m06",
+      "topic": "4.4",
+      "q": "Business ke functional areas mein kaun sa shamil NAHI hai?",
+      "options": [
+        "Operations",
+        "Marketing/Sales",
+        "Finance",
+        "Astrology"
+      ],
+      "answer": 3,
+      "explanation": "The five functional areas are Operations, Marketing/Sales, Finance, HR and IT."
+    },
+    {
+      "id": "e4-m07",
+      "topic": "4.4",
+      "q": "Operations department ka top manager aam taur par kya kehlata hai?",
+      "options": [
+        "Director of Operations",
+        "Chief Music Officer",
+        "Head Chef",
+        "Store Keeper"
+      ],
+      "answer": 0,
+      "explanation": "The top manager of an operations department is usually the Director of Operations."
+    },
+    {
+      "id": "e4-m08",
+      "topic": "4.4",
+      "q": "Operations department aam taur par kis officer ko report karta hai?",
+      "options": [
+        "Chief Operating Officer (COO)",
+        "Chief Marketing Officer",
+        "Chief Accountant",
+        "Chief Peon"
+      ],
+      "answer": 0,
+      "explanation": "Most operations departments report to the COO, who reports to the CEO."
+    },
+    {
+      "id": "e4-m09",
+      "topic": "4.5",
+      "q": "Marketing/Sales functional area kis officer dwara manage hota hai (slide)?",
+      "options": [
+        "Chief Revenue Officer (CRO)",
+        "Chief Happiness Officer",
+        "Chief Security Officer",
+        "Chief Tea Officer"
+      ],
+      "answer": 0,
+      "explanation": "The slide says the Marketing/Sales functional area is managed by the Chief Revenue Officer."
+    },
+    {
+      "id": "e4-m10",
+      "topic": "4.6",
+      "q": "Finance function ka key kaam kya hai?",
+      "options": [
+        "Budgeting, accounting, financial reporting, cash flow aur investment decisions",
+        "Sirf printing",
+        "Sirf cleaning",
+        "Sirf canteen chalana"
+      ],
+      "answer": 0,
+      "explanation": "The finance function covers budgeting, accounting, financial reporting, cash flow management and investment decisions."
+    },
+    {
+      "id": "e4-m11",
+      "topic": "4.7",
+      "q": "HR function ka ek key kaam kya hai?",
+      "options": [
+        "Staff ko search, select, train aur maintain karna",
+        "Sirf bills bharna",
+        "Sirf website banana",
+        "Sirf stock kharidna"
+      ],
+      "answer": 0,
+      "explanation": "HR is about searching for, selecting, training and maintaining workers."
+    },
+    {
+      "id": "e4-m12",
+      "topic": "4.9",
+      "q": "'Lack of funds' challenge ke parts kaun se hain?",
+      "options": [
+        "Insufficient finance, lack of credit, cash ki kami, accurate accounting ki kami",
+        "Bahut zyada customers",
+        "Bahut zyada profit",
+        "Free office"
+      ],
+      "answer": 0,
+      "explanation": "The slide lists insufficient finance, lack of credit, running out of cash, and no accurate accounting."
+    },
+    {
+      "id": "e4-m13",
+      "topic": "4.9",
+      "q": "Slide ke hisaab se naye customers ke saath sale close hone ka chance kitna hai?",
+      "options": [
+        "5-20%",
+        "50-80%",
+        "90-100%",
+        "0%"
+      ],
+      "answer": 0,
+      "explanation": "The slide says the chance of closing a sale with new customers is just 5-20%."
+    },
+    {
+      "id": "e4-m14",
+      "topic": "4.10",
+      "q": "Angel investors kya karte hain (slide ke hisaab se)?",
+      "options": [
+        "Emerging enterprises mein equity ownership ke badle invest karte hain",
+        "Sirf loans dete hain",
+        "Sirf tax lete hain",
+        "Sirf employees hire karte hain"
+      ],
+      "answer": 0,
+      "explanation": "Angel investors invest in emerging enterprises in exchange for equity ownership."
+    },
+    {
+      "id": "e4-m15",
+      "topic": "4.10",
+      "q": "Crowdfunding ka standard tareeka kya hai?",
+      "options": [
+        "Online platforms par bahut se logon se chhote amounts lena",
+        "Bank loan lena",
+        "Government tax bharna",
+        "Sirf IPO laana"
+      ],
+      "answer": 0,
+      "explanation": "Crowdfunding aggregates small amounts from many individuals, usually through online platforms."
+    },
+    {
+      "id": "e4-m16",
+      "topic": "4.11",
+      "q": "Traditional marketing ka example kaun sa hai?",
+      "options": [
+        "Billboards aur TV ya radio commercials",
+        "SEO",
+        "Email marketing",
+        "PPC ads"
+      ],
+      "answer": 0,
+      "explanation": "Billboards and TV or radio commercials are offline traditional methods. SEO, email and PPC are digital."
+    }
+  ],
+  "short": [
+    {
+      "id": "e4-s01",
+      "topic": "4.1",
+      "q": "Small business ki definition likho.",
+      "answer": "A privately owned and operated company that is limited in size, due to lower sales volume, fewer employees and/or lower revenue compared to larger businesses.",
+      "marks": 2
+    },
+    {
+      "id": "e4-s02",
+      "topic": "4.1",
+      "q": "SBA ke criteria ke koi teen points likho.",
+      "answer": "Industry-specific standards for employees and revenue; operates to make a profit; US-based or significant contribution to the US economy; independently owned and run; any legal structure (any three).",
+      "marks": 2
+    },
+    {
+      "id": "e4-s03",
+      "topic": "4.2",
+      "q": "Small business management ke main functions likho.",
+      "answer": "Planning, organizing, leading and controlling; hiring and training employees; using technology to improve efficiency; staying adaptable to market changes.",
+      "marks": 2
+    },
+    {
+      "id": "e4-s04",
+      "topic": "4.3",
+      "q": "Small business ko samajhne ke liye koi chaar areas likho.",
+      "answer": "Legal and regulatory requirements; technology and automation; online presence; customer experience; financial management and budgeting; networking and community involvement (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e4-s05",
+      "topic": "4.4",
+      "q": "Business ke five functional areas likho.",
+      "answer": "Operations, Marketing/Sales, Finance, Human Resource, Information Technology.",
+      "marks": 2
+    },
+    {
+      "id": "e4-s06",
+      "topic": "4.4",
+      "q": "Operations function ki key elements (koi chaar) likho.",
+      "answer": "Process improvement for efficiency, supply chain management, quality control, inventory management, customer service (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e4-s07",
+      "topic": "4.6",
+      "q": "Financial manager ke address karne wale koi do questions likho.",
+      "answer": "How much money does the company need? How and where will it get the money? How and when will it pay it back? Which investments should be made? How much should be spent on R&D? (any two)",
+      "marks": 2
+    },
+    {
+      "id": "e4-s08",
+      "topic": "4.7",
+      "q": "HR function ke koi chaar kaam likho.",
+      "answer": "Training and development, employee motivation, performance management, compensation and benefits, staffing plans and recruitment (any four).",
+      "marks": 2
+    },
+    {
+      "id": "e4-s09",
+      "topic": "4.9",
+      "q": "'Ineffective web presence' challenge samjhao.",
+      "answer": "The business has little online presence, the online presence does not drive sales, and there is no dedicated staff for it.",
+      "marks": 2
+    },
+    {
+      "id": "e4-s10",
+      "topic": "4.10",
+      "q": "Venture capitalists ka main kaam aur exit ka tareeka kya hai?",
+      "answer": "They pool investment funds and give capital in return for equity. The exit usually happens through an IPO or acquisition.",
+      "marks": 2
+    }
+  ]
+}

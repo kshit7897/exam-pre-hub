@@ -1,10 +1,12 @@
 // Subtle background pattern for a subject card or hero. Small repeated symbols, very faint, hidden from screen readers.
-// "circuit" = binary digits and logic symbols (AOC); "math" = set and matrix symbols (Maths).
-export type SubjectArtKind = "circuit" | "math";
+// "circuit" = binary digits and logic symbols (AOC); "math" = set and matrix symbols (Maths);
+// "biz" = money, percent and growth symbols (Entrepreneurship).
+export type SubjectArtKind = "circuit" | "math" | "biz";
 
 const PATTERN: Record<SubjectArtKind, { glyphs: string[]; tile: number }> = {
   circuit: { glyphs: ["1", "0", "⊕", "1", "0", "∧", "∨", "0", "1", "¬"], tile: 44 },
   math: { glyphs: ["Σ", "∪", "∩", "π", "A", "∅", "B", "⊆", "∧", "∨"], tile: 46 },
+  biz: { glyphs: ["₹", "%", "★", "$", "→", "+", "×", "▲", "€", "≈"], tile: 46 },
 };
 
 // tone "light" is used on a coloured hero (symbols in white); default uses the subject colour.
