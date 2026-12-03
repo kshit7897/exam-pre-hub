@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BookOpen, ChevronLeft, ChevronRight, ClipboardCheck, HelpCircle, Layers, ListChecks, PenLine } from "lucide-react";
+import { BookOpen, ChevronLeft, ChevronRight, ClipboardCheck, HelpCircle, Layers, ListChecks, PenLine, ShieldCheck } from "lucide-react";
 import { getSubject, subjects, countQuestions } from "@/lib/subjects";
 import { colorAt, iconAt } from "@/lib/unitStyle";
 import ProgressSummary from "@/components/ProgressSummary";
@@ -34,6 +34,7 @@ async function SubjectLoader({ params }: { params: Promise<{ subject: string }> 
     { href: `/${subject.id}/practice`, title: "Practice", text: "MCQ, hint ke saath", icon: PenLine, c: colorAt(2) },
     { href: `/${subject.id}/practice?type=short`, title: "Short answers", text: "1 line me likho, check karo", icon: ListChecks, c: colorAt(3) },
     { href: `/${subject.id}/mock`, title: "Mock exam", text: "30 MCQ + 20 short, timer ke saath", icon: ClipboardCheck, c: colorAt(4) },
+    { href: `/${subject.id}/proctored`, title: "Proctored mock", text: "Camera, fullscreen, violation count", icon: ShieldCheck, c: colorAt(4) },
     { href: `/${subject.id}/confirm`, title: "Teacher se confirm", text: "Slide ke unclear points", icon: HelpCircle, c: colorAt(5) },
   ];
 
