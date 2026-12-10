@@ -31,6 +31,13 @@ On a phone, open the same network address (for example `http://<your-pc-ip>:3000
 
 To add a new subject: add its JSON files, its slide images, and one entry in `src/lib/subjects.ts`.
 
+### Viva-only subjects
+
+- PP1 (Programming Practices - 1, C programming) has only a viva section: `/viva/pp1`.
+- Questions are in `src/content/viva/pp1.json`: `{ id, q, a, code?, f? (follow-up), imp? (most asked), extra? (not on the slides) }`.
+- Modes: list (tap to see the answer) and rapid fire (one question at a time). "Aata hai / Revise" marks are saved in localStorage.
+- To add another viva subject: add `src/content/viva/<id>.json` and list it in `src/lib/viva.ts`.
+
 ## Where things are
 
 - Practice: `/aoc/practice` (filter by unit and question type)
