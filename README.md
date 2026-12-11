@@ -34,7 +34,8 @@ To add a new subject: add its JSON files, its slide images, and one entry in `sr
 ### Viva-only subjects
 
 - PP1 (Programming Practices - 1, C programming) has only a viva section: `/viva/pp1`.
-- Questions are in `src/content/viva/pp1.json`: `{ id, q, a, code?, f? (follow-up), imp? (most asked), extra? (not on the slides) }`.
+- BWD (Basics of Web Development, C05BC3104: HTML, CSS, JavaScript) has only a viva section: `/viva/bwd`. Made from the unit 1-5 slide PDFs.
+- Questions are in `src/content/viva/<id>.json` (`pp1.json`, `bwd.json`): `{ id, q, a, code?, f? (follow-up), imp? (most asked), extra? (not on the slides) }`.
 - Modes: list (tap to see the answer) and rapid fire (one question at a time). "Aata hai / Revise" marks are saved in localStorage.
 - To add another viva subject: add `src/content/viva/<id>.json` and list it in `src/lib/viva.ts`.
 

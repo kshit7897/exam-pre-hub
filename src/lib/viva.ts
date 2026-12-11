@@ -1,4 +1,5 @@
 import pp1 from "@/content/viva/pp1.json";
+import bwd from "@/content/viva/bwd.json";
 
 // One viva question: a short spoken answer, not a written one.
 export type VivaQuestion = {
@@ -7,7 +8,7 @@ export type VivaQuestion = {
   a: string; // 1-3 lines; "\n" starts a new line
   code?: string; // small code snippet to explain the logic
   f?: string; // likely follow-up question from the examiner
-  imp?: boolean; // asked often in BCA sem 1 C viva (my estimate)
+  imp?: boolean; // asked often in BCA sem 1 viva (my estimate)
   extra?: boolean; // not on the slides, but commonly asked
 };
 
@@ -24,7 +25,7 @@ export type VivaSubject = {
 };
 
 // Add a new viva subject: create src/content/viva/<id>.json and list it here.
-export const vivaSubjects: VivaSubject[] = [pp1 as VivaSubject];
+export const vivaSubjects: VivaSubject[] = [pp1 as VivaSubject, bwd as VivaSubject];
 
 export function getViva(id: string): VivaSubject | undefined {
   return vivaSubjects.find((s) => s.id === id);

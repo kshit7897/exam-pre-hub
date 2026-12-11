@@ -1,0 +1,1451 @@
+{
+ "id": "bwd",
+ "name": "BWD",
+ "fullName": "Basics of Web Development",
+ "code": "C05BC3104",
+ "subtitle": "HTML, CSS, JavaScript viva · 5 units",
+ "units": [
+  {
+   "id": "unit-1",
+   "title": "Internet & WWW",
+   "questions": [
+    {
+     "id": "bwd-u1-01",
+     "imp": true,
+     "q": "What is the Internet?",
+     "a": "A worldwide network of computer networks, so it is called a \"network of networks\". Billions of computers and devices are connected to share information and communicate."
+    },
+    {
+     "id": "bwd-u1-02",
+     "imp": true,
+     "q": "What is WWW? Is it the same as the Internet?",
+     "a": "WWW (World Wide Web) is the collection of websites and web pages that we open through the Internet using a browser.\nThe Internet is the network itself. WWW is one service that runs on it, like email is another.",
+     "f": "Who invented the WWW?"
+    },
+    {
+     "id": "bwd-u1-03",
+     "q": "Who invented the WWW?",
+     "a": "Tim Berners-Lee, in 1989 at CERN. He also made the first web page and the first browser."
+    },
+    {
+     "id": "bwd-u1-04",
+     "q": "How did the Internet start?",
+     "a": "It started as ARPANET in 1969, made by ARPA of the US Department of Defense, so that government researchers could share information and communicate in case of war. The first message was sent on 29 October 1969.",
+     "f": "What is ARPANET?"
+    },
+    {
+     "id": "bwd-u1-05",
+     "q": "What is ARPANET?",
+     "a": "Advanced Research Projects Agency Network. It was the first network of the US Department of Defense and the starting point of today's Internet."
+    },
+    {
+     "id": "bwd-u1-06",
+     "q": "Who developed TCP/IP and when was it adopted?",
+     "a": "Vint Cerf and Bob Kahn. Researchers adopted TCP/IP in the 1980s, and it became the base of the Internet."
+    },
+    {
+     "id": "bwd-u1-07",
+     "q": "Give some uses of the Internet.",
+     "a": "Email, online shopping, online banking and payments, education and research, social networking, job search, entertainment, file transfer, navigation (maps) and real-time news."
+    },
+    {
+     "id": "bwd-u1-08",
+     "q": "Who owns the Internet?",
+     "a": "Nobody and everybody. No single company or government owns it. Some organisations decide its rules and structure, but they don't own it."
+    },
+    {
+     "id": "bwd-u1-09",
+     "imp": true,
+     "q": "What is an Intranet?",
+     "a": "A private network inside an organisation. Only its employees can use it and it cannot be opened from outside. Example: a college's internal portal.",
+     "f": "What is an Extranet?"
+    },
+    {
+     "id": "bwd-u1-10",
+     "q": "What is an Extranet?",
+     "a": "A part of a company's intranet that is opened to approved outside users, such as suppliers, partners and customers, with limited access."
+    },
+    {
+     "id": "bwd-u1-11",
+     "imp": true,
+     "q": "Difference between Internet, Intranet and Extranet?",
+     "a": "Internet: public, anyone can use it.\nIntranet: private, only the organisation's employees.\nExtranet: employees plus some approved outside people like vendors and partners."
+    },
+    {
+     "id": "bwd-u1-12",
+     "q": "What is an Internet application? Give examples.",
+     "a": "Software that runs over the Internet and does most of its work on remote servers, so the user's PC needs little processing.\nExamples: Gmail, Zoom, WhatsApp, Amazon, IRCTC, Google Pay, LinkedIn."
+    },
+    {
+     "id": "bwd-u1-13",
+     "q": "What are Internet tools? Name the types.",
+     "a": "Software that helps us use the Internet for a purpose.\nTypes: communication (Gmail, Zoom), information access (Google, Wikipedia), file transfer and storage (Google Drive, FileZilla), collaboration (Google Docs, GitHub), multimedia (YouTube, Spotify), e-commerce and payment (Amazon, UPI), security (antivirus, VPN) and educational (NPTEL, Google Classroom)."
+    },
+    {
+     "id": "bwd-u1-14",
+     "imp": true,
+     "q": "What is a protocol?",
+     "a": "A set of rules for sending and receiving data on a network. The sender and receiver must follow the same protocol, just like two people need a common language to talk."
+    },
+    {
+     "id": "bwd-u1-15",
+     "imp": true,
+     "q": "What is an IP address?",
+     "a": "A unique number that identifies a device on the Internet or a local network.\nIPv4 is 32-bit: four 8-bit parts separated by dots, like 192.168.10.101. It has a network part and a host part.",
+     "f": "What is the difference between IPv4 and IPv6?"
+    },
+    {
+     "id": "bwd-u1-16",
+     "q": "What is the difference between IPv4 and IPv6?",
+     "a": "IPv4: 32-bit, written in decimal with dots, like 192.168.1.1.\nIPv6: 128-bit, written in hexadecimal with colons. It was made because IPv4 addresses were running out.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u1-17",
+     "q": "Name the main Internet protocols.",
+     "a": "TCP/IP, FTP, TELNET, SMTP, HTTP and HTTPS."
+    },
+    {
+     "id": "bwd-u1-18",
+     "imp": true,
+     "q": "What is TCP/IP?",
+     "a": "Transmission Control Protocol / Internet Protocol, the basic set of rules for communication on the Internet.\nTCP breaks data into packets and makes sure all of them arrive correctly. IP gives the address and sends each packet to the right computer."
+    },
+    {
+     "id": "bwd-u1-19",
+     "q": "What is FTP?",
+     "a": "File Transfer Protocol. It is used to upload and download files between a computer and a server, for example to upload website files to the server. Example tool: FileZilla."
+    },
+    {
+     "id": "bwd-u1-20",
+     "q": "What is TELNET?",
+     "a": "TErminal NETwork. It lets a user log in to a remote computer and use it as if sitting in front of it (virtual terminal). It is a client/server program.",
+     "f": "Is TELNET secure?"
+    },
+    {
+     "id": "bwd-u1-21",
+     "q": "Is TELNET secure?",
+     "a": "No. It sends data, including passwords, as plain text. That is why SSH is used today for remote login.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u1-22",
+     "imp": true,
+     "q": "What is SMTP?",
+     "a": "Simple Mail Transfer Protocol. It is used to send email from the sender to the mail server. It is a push protocol. If the address is wrong, the server sends back an error.",
+     "f": "Which protocols are used to receive email?"
+    },
+    {
+     "id": "bwd-u1-23",
+     "q": "Which protocols are used to receive email?",
+     "a": "POP3 and IMAP.\nPOP3 downloads the mail to one device. IMAP keeps the mail on the server, so it stays the same on phone and laptop.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u1-24",
+     "imp": true,
+     "q": "What is HTTP?",
+     "a": "HyperText Transfer Protocol. The browser (client) sends an HTTP request and the web server sends back an HTTP response with the page. Default port is 80.",
+     "f": "HTTP is stateless. What does that mean?"
+    },
+    {
+     "id": "bwd-u1-25",
+     "q": "HTTP is stateless. What does that mean?",
+     "a": "The server does not remember earlier requests. Every request is treated as a new one. Cookies and sessions are used to remember the user."
+    },
+    {
+     "id": "bwd-u1-26",
+     "imp": true,
+     "q": "What happens when you type a URL in the browser?",
+     "a": "1. The browser asks DNS for the IP address of the domain.\n2. It sends an HTTP request to that web server.\n3. The server sends back the HTML page (HTTP response).\n4. The browser shows the page."
+    },
+    {
+     "id": "bwd-u1-27",
+     "imp": true,
+     "q": "What is HTTPS? How is it different from HTTP?",
+     "a": "HTTPS is the secure version of HTTP. It encrypts data using SSL/TLS.\nHTTP: port 80, not encrypted, no certificate needed.\nHTTPS: port 443, encrypted, needs an SSL certificate. Used for login, banking and payments."
+    },
+    {
+     "id": "bwd-u1-28",
+     "imp": true,
+     "q": "What is a URL?",
+     "a": "Uniform Resource Locator: the address of a web page or file on the Internet. Example: https://www.marwadiuniversity.ac.in. A URL is a type of URI.",
+     "f": "What are the parts of a URL?"
+    },
+    {
+     "id": "bwd-u1-29",
+     "q": "What are the parts of a URL?",
+     "a": "scheme://prefix.domain:port/path/filename\nExample: https://www.example.com:443/notes/unit1.html\nScheme is https, domain is example.com, path is /notes, file is unit1.html."
+    },
+    {
+     "id": "bwd-u1-30",
+     "imp": true,
+     "q": "What is DNS?",
+     "a": "Domain Name System. It converts a domain name like google.com into its IP address, so we don't need to remember numbers. It works like the phonebook of the Internet.",
+     "f": "What is a DNS server?"
+    },
+    {
+     "id": "bwd-u1-31",
+     "q": "What is a DNS server?",
+     "a": "A computer that keeps a database of domain names and their IP addresses. When we type a website name, it finds the correct IP address for the browser."
+    },
+    {
+     "id": "bwd-u1-32",
+     "q": "What is a domain name? Why do we use it?",
+     "a": "An easy name for an IP address, like google.com. Names are easier to remember and type than long numbers."
+    },
+    {
+     "id": "bwd-u1-33",
+     "q": "Name some top-level domains.",
+     "a": ".com commercial, .org non-profit, .net network providers, .edu education, .gov government, .mil military.\nCountry domains: .in India, .uk United Kingdom, .us USA, .de Germany."
+    },
+    {
+     "id": "bwd-u1-34",
+     "q": "What is a web server?",
+     "a": "A computer that stores websites and sends the web page to the browser when it asks. Every web server has an IP address and a domain name.",
+     "f": "Name some web server software."
+    },
+    {
+     "id": "bwd-u1-35",
+     "q": "Name some web server software.",
+     "a": "Apache, Nginx and Microsoft IIS.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u1-36",
+     "q": "What is a web browser? Give examples.",
+     "a": "Software used to open and view web pages. It sends a request to the web server and shows the page it gets back.\nExamples: Chrome, Firefox, Edge, Safari, Opera."
+    },
+    {
+     "id": "bwd-u1-37",
+     "q": "Which was the first web browser?",
+     "a": "WorldWideWeb (later renamed Nexus) by Tim Berners-Lee in 1990. Lynx (1992) was text-based. NCSA Mosaic (1993) was the first popular graphical browser."
+    },
+    {
+     "id": "bwd-u1-38",
+     "q": "What is the difference between a website and a web page?",
+     "a": "A web page is a single document. A website is a collection of linked web pages under one domain name.\nLike a book: the website is the book and a web page is one page of it."
+    },
+    {
+     "id": "bwd-u1-39",
+     "imp": true,
+     "q": "Static vs dynamic web page?",
+     "a": "Static: same content for every user, made with HTML, CSS and JS, no database, loads fast, cheap.\nDynamic: content changes per user or request, uses a server-side language like PHP or Node.js and a database. Example: Facebook feed."
+    },
+    {
+     "id": "bwd-u1-40",
+     "imp": true,
+     "q": "Client-side vs server-side scripting?",
+     "a": "Client-side: runs in the browser, like JavaScript. Used for validation and interactivity. It cannot access the server's database.\nServer-side: runs on the web server, like PHP or Node.js. It makes dynamic pages and can use the database and files."
+    },
+    {
+     "id": "bwd-u1-41",
+     "q": "What is a search engine? Give examples.",
+     "a": "Software that collects information about web pages, arranges (indexes) it and shows matching results for what the user searches.\nExamples: Google, Bing, Yahoo, DuckDuckGo."
+    },
+    {
+     "id": "bwd-u1-42",
+     "q": "What is video conferencing?",
+     "a": "A live audio and video meeting over the Internet between people at different places.\nExamples: Google Meet, Zoom, Microsoft Teams, Skype, WebEx."
+    },
+    {
+     "id": "bwd-u1-43",
+     "q": "What are To, CC and BCC in email?",
+     "a": "To: main people the mail is for.\nCC (Carbon Copy): people who should know about it. Everyone can see their address.\nBCC (Blind Carbon Copy): people who get a copy secretly. Others cannot see them."
+    },
+    {
+     "id": "bwd-u1-44",
+     "q": "What are the subject, body and attachment of an email?",
+     "a": "Subject: one line that tells what the mail is about.\nBody: the actual message.\nAttachment: files sent with the mail, like a PDF or photo."
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Introducing HTML5",
+   "questions": [
+    {
+     "id": "bwd-u2-01",
+     "imp": true,
+     "q": "What is HTML?",
+     "a": "HyperText Markup Language. It is the standard language used to create the structure of web pages using tags.",
+     "f": "Is HTML a programming language?"
+    },
+    {
+     "id": "bwd-u2-02",
+     "q": "Is HTML a programming language?",
+     "a": "No, it is a markup language. It only describes the structure of the page. It has no logic like conditions or loops.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-03",
+     "q": "Who is the father of HTML?",
+     "a": "Tim Berners-Lee. He described HTML in the document \"HTML Tags\" in 1991. The idea of tags came from SGML."
+    },
+    {
+     "id": "bwd-u2-04",
+     "q": "What is hypertext?",
+     "a": "Text that contains a link to another page. When we click a link and go to a new page, we clicked hypertext."
+    },
+    {
+     "id": "bwd-u2-05",
+     "q": "What is a markup language?",
+     "a": "A language that uses tags to mark text and tell how it should be shown, like headings, tables, links and images. Examples: HTML, XML."
+    },
+    {
+     "id": "bwd-u2-06",
+     "q": "What is SGML?",
+     "a": "Standard Generalized Markup Language. It is the older language from which HTML took the idea of tags in angle brackets."
+    },
+    {
+     "id": "bwd-u2-07",
+     "q": "Name the versions of HTML.",
+     "a": "HTML (1991), HTML 2.0 (1995), HTML 3.2 (1997), HTML 4.01 (1999), XHTML 1.0 (2000), HTML5 (W3C recommendation 2014), HTML 5.1 (2016), HTML 5.2 (2017)."
+    },
+    {
+     "id": "bwd-u2-08",
+     "imp": true,
+     "q": "What is HTML5?",
+     "a": "The latest version of HTML. It added audio, video, canvas, SVG, semantic tags, new input types, web storage and geolocation. It does not need a Flash plugin and works well on mobiles."
+    },
+    {
+     "id": "bwd-u2-09",
+     "imp": true,
+     "q": "Difference between HTML4 and HTML5?",
+     "a": "HTML5 has:\n1. audio and video tags, no Flash needed\n2. canvas and SVG for graphics\n3. semantic tags like header, nav, footer\n4. web storage, drag and drop, geolocation\n5. a short doctype and better mobile support"
+    },
+    {
+     "id": "bwd-u2-10",
+     "imp": true,
+     "q": "Difference between HTML and XHTML?",
+     "a": "XHTML is a strict, XML-based version of HTML.\nIn XHTML: tags must be lowercase, every tag must be closed, attribute values must be in quotes and the doctype is compulsory.\nHTML is not case-sensitive and is less strict. Extensions: .html/.htm vs .xhtml/.xht."
+    },
+    {
+     "id": "bwd-u2-11",
+     "imp": true,
+     "q": "What is the basic structure of an HTML document?",
+     "a": "Doctype, then html, inside it head (with title) and body.",
+     "code": "<!DOCTYPE html>\n<html>\n<head>\n  <title>My Page</title>\n</head>\n<body>\n  <h1>Hello</h1>\n</body>\n</html>"
+    },
+    {
+     "id": "bwd-u2-12",
+     "q": "What is <!DOCTYPE html>?",
+     "a": "The document type declaration. It tells the browser that the page is written in HTML5. It is not a tag and it is not case-sensitive."
+    },
+    {
+     "id": "bwd-u2-13",
+     "q": "What is the <html> tag?",
+     "a": "The root element of the page. All other elements are written inside it."
+    },
+    {
+     "id": "bwd-u2-14",
+     "imp": true,
+     "q": "What is the difference between <head> and <body>?",
+     "a": "head: information about the page like title, meta tags, CSS and JS links. It is not shown on the page.\nbody: all the visible content of the page, like text, images and links."
+    },
+    {
+     "id": "bwd-u2-15",
+     "q": "What is the use of the <title> tag?",
+     "a": "It gives the title of the page, which shows on the browser tab. It is written inside head. Search engines and bookmarks also use it."
+    },
+    {
+     "id": "bwd-u2-16",
+     "imp": true,
+     "q": "What is a tag and what is an element?",
+     "a": "Tag: a keyword in angle brackets, like <p>.\nElement: opening tag + content + closing tag, like <p>Hello</p>."
+    },
+    {
+     "id": "bwd-u2-17",
+     "imp": true,
+     "q": "What is an attribute?",
+     "a": "Extra information about an element, written inside the opening tag as name=\"value\".",
+     "code": "<img src=\"photo.jpg\" alt=\"My photo\">"
+    },
+    {
+     "id": "bwd-u2-18",
+     "q": "What are paired tags and empty tags?",
+     "a": "Paired (container) tags have an opening and a closing tag, like <p></p>.\nEmpty tags have no closing tag, like <br>, <hr>, <img>, <input>.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-19",
+     "q": "How do you write a comment in HTML?",
+     "a": "Between <!-- and -->. The browser ignores it. It is only for the person reading the code.",
+     "code": "<!-- This is a comment -->"
+    },
+    {
+     "id": "bwd-u2-20",
+     "q": "How do you create and run an HTML page?",
+     "a": "Write the code in a text editor like Notepad or VS Code, save it with .html or .htm extension, then open the file in a browser."
+    },
+    {
+     "id": "bwd-u2-21",
+     "imp": true,
+     "q": "Physical tags vs logical tags?",
+     "a": "Physical tags only change the look: <b> bold, <i> italic.\nLogical tags also give meaning: <strong> means important, <em> means emphasis. Screen readers and search engines understand logical tags."
+    },
+    {
+     "id": "bwd-u2-22",
+     "q": "Name some text formatting tags.",
+     "a": "<b>, <i>, <u>, <strong>, <em>, <mark>, <small>, <del>, <ins>, <sub>, <sup>, <pre>."
+    },
+    {
+     "id": "bwd-u2-23",
+     "q": "What are <sub> and <sup>?",
+     "a": "sub: subscript, text a little below the line, like H2O.\nsup: superscript, text a little above the line, like x².",
+     "code": "H<sub>2</sub>O\nx<sup>2</sup>"
+    },
+    {
+     "id": "bwd-u2-24",
+     "q": "What are <ins> and <del>?",
+     "a": "ins shows text that was added (underlined). del shows text that was deleted (with a line through it)."
+    },
+    {
+     "id": "bwd-u2-25",
+     "q": "What are <mark>, <small> and <big>?",
+     "a": "mark highlights text with a yellow background.\nsmall makes text one size smaller.\nbig makes text one size bigger, but big is not supported in HTML5."
+    },
+    {
+     "id": "bwd-u2-26",
+     "q": "Which old formatting tags are not supported in HTML5?",
+     "a": "<strike>, <tt>, <big>, <center> and <font>. In HTML5 we use CSS for these styles."
+    },
+    {
+     "id": "bwd-u2-27",
+     "q": "What is the <pre> tag?",
+     "a": "Preformatted text. It shows text exactly as written in the code, with all spaces and line breaks, in a fixed-width font."
+    },
+    {
+     "id": "bwd-u2-28",
+     "q": "What are heading tags?",
+     "a": "<h1> to <h6>. h1 is the biggest and most important heading, h6 is the smallest."
+    },
+    {
+     "id": "bwd-u2-29",
+     "q": "What is the <abbr> tag?",
+     "a": "It marks an abbreviation. The full form is given in the title attribute and shows when the mouse is over it.",
+     "code": "<abbr title=\"World Wide Web\">WWW</abbr>"
+    },
+    {
+     "id": "bwd-u2-30",
+     "q": "Difference between <p> and <br>?",
+     "a": "<p> makes a paragraph and the browser adds space before and after it.\n<br> only breaks the line. It is an empty tag.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-31",
+     "imp": true,
+     "q": "What are the types of lists in HTML?",
+     "a": "1. Ordered list <ol>: numbered\n2. Unordered list <ul>: bullets\n3. Description list <dl>: term and its description\nEach item in ol and ul is written in <li>.",
+     "code": "<ol>\n  <li>HTML</li>\n  <li>CSS</li>\n</ol>",
+     "f": "How do you change the numbering of an ordered list?"
+    },
+    {
+     "id": "bwd-u2-32",
+     "q": "How do you change the numbering of an ordered list?",
+     "a": "With the type attribute: 1, A, a, I or i. The start attribute sets the starting number.",
+     "code": "<ol type=\"A\" start=\"3\">",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-33",
+     "q": "Which tags make a description list?",
+     "a": "<dl> starts the list, <dt> gives the term and <dd> gives its description.",
+     "code": "<dl>\n  <dt>HTML</dt>\n  <dd>Markup language</dd>\n</dl>"
+    },
+    {
+     "id": "bwd-u2-34",
+     "q": "How do you add a background colour or image to a page?",
+     "a": "Old way: bgcolor attribute for colour (name like red or hex like #ff0000) and background attribute for an image, in the body tag.\nIn HTML5 we use CSS: background-color and background-image.",
+     "code": "<body bgcolor=\"#ffffcc\">"
+    },
+    {
+     "id": "bwd-u2-35",
+     "q": "What are special characters (entities) in HTML? Why are they needed?",
+     "a": "Some characters like < and > have a special meaning in HTML, so we write them as entities.\n&lt; for <, &gt; for >, &amp; for &, &quot; for \", &apos; for '. &nbsp; gives an extra space."
+    },
+    {
+     "id": "bwd-u2-36",
+     "imp": true,
+     "q": "What is the <img> tag? Name its attributes.",
+     "a": "It shows an image on the page. It is an empty tag.\nAttributes: src (path of image), alt (alternate text), width, height, border.",
+     "code": "<img src=\"logo.png\" alt=\"College logo\" width=\"200\">",
+     "f": "Why is the alt attribute important?"
+    },
+    {
+     "id": "bwd-u2-37",
+     "q": "Why is the alt attribute important?",
+     "a": "If the image does not load, the alt text is shown. Screen readers read it for blind users, and search engines use it."
+    },
+    {
+     "id": "bwd-u2-38",
+     "q": "Which image formats can the <img> tag show?",
+     "a": "jpg/jpeg, png, gif, svg, webp, bmp, ico, apng and tiff."
+    },
+    {
+     "id": "bwd-u2-39",
+     "q": "What is an image map?",
+     "a": "One image with many clickable areas, each linking to a different page. It uses three tags: <img> with usemap, <map> with name, and <area>.",
+     "code": "<img src=\"india.jpg\" usemap=\"#states\">\n<map name=\"states\">\n  <area shape=\"rect\" coords=\"34,44,270,350\" href=\"gujarat.html\">\n</map>",
+     "f": "What shapes can the <area> tag have?"
+    },
+    {
+     "id": "bwd-u2-40",
+     "q": "What shapes can the <area> tag have?",
+     "a": "rect: x1,y1,x2,y2 (top-left and bottom-right corners)\ncircle: x,y,r (centre and radius)\npoly: points of a polygon\ndefault: the whole image\nThe attribute is written as coords."
+    },
+    {
+     "id": "bwd-u2-41",
+     "imp": true,
+     "q": "What is the anchor tag?",
+     "a": "<a> creates a hyperlink to another page or to a part of the same page. The href attribute gives the link address.",
+     "code": "<a href=\"https://www.google.com\">Google</a>"
+    },
+    {
+     "id": "bwd-u2-42",
+     "q": "How do you open a link in a new tab?",
+     "a": "Add target=\"_blank\" to the anchor tag.",
+     "code": "<a href=\"page.html\" target=\"_blank\">Open</a>"
+    },
+    {
+     "id": "bwd-u2-43",
+     "q": "Absolute URL vs relative URL?",
+     "a": "Absolute: the full address, like https://www.example.com/about.html.\nRelative: a path from the current page, like about.html. Used for pages of the same website."
+    },
+    {
+     "id": "bwd-u2-44",
+     "q": "How do you link to a section of the same page?",
+     "a": "Give the section an id, then use # with that id in href.",
+     "code": "<h2 id=\"contact\">Contact</h2>\n<a href=\"#contact\">Go to contact</a>"
+    },
+    {
+     "id": "bwd-u2-45",
+     "q": "How do you make an image a link?",
+     "a": "Put the <img> tag inside the <a> tag.",
+     "code": "<a href=\"home.html\"><img src=\"logo.png\" alt=\"Home\"></a>"
+    },
+    {
+     "id": "bwd-u2-46",
+     "q": "What are the types of links?",
+     "a": "Internal link (page of the same site), external link (another website), image link, link that opens in a new tab, link to the same page (#id) and email link (mailto:)."
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Tables, Frames, Forms, Media & Semantic HTML",
+   "questions": [
+    {
+     "id": "bwd-u3-01",
+     "imp": true,
+     "q": "How do you make a table in HTML?",
+     "a": "With <table>. <tr> makes a row, <th> a heading cell and <td> a data cell.",
+     "code": "<table border=\"1\">\n  <tr><th>Name</th><th>Marks</th></tr>\n  <tr><td>Ravi</td><td>80</td></tr>\n</table>"
+    },
+    {
+     "id": "bwd-u3-02",
+     "q": "Difference between <th> and <td>?",
+     "a": "th is a header cell: its text is bold and centred by default.\ntd is a normal data cell."
+    },
+    {
+     "id": "bwd-u3-03",
+     "q": "Name the attributes of the table tag.",
+     "a": "border, bordercolor, bgcolor, background, align, cellspacing, cellpadding, width. rowspan and colspan are used on cells."
+    },
+    {
+     "id": "bwd-u3-04",
+     "imp": true,
+     "q": "Cellspacing vs cellpadding?",
+     "a": "cellspacing: space between two cells.\ncellpadding: space between the cell's content and its border."
+    },
+    {
+     "id": "bwd-u3-05",
+     "imp": true,
+     "q": "What are rowspan and colspan?",
+     "a": "colspan joins cells side by side, so one cell covers many columns.\nrowspan joins cells top to bottom, so one cell covers many rows.",
+     "code": "<td colspan=\"2\">Total</td>\n<td rowspan=\"3\">BCA</td>"
+    },
+    {
+     "id": "bwd-u3-06",
+     "q": "What are <caption>, <thead>, <tbody> and <tfoot>?",
+     "a": "caption gives a title to the table. thead, tbody and tfoot group the header rows, body rows and footer rows.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u3-07",
+     "q": "What are frames?",
+     "a": "Frames divide the browser window into parts, and each part loads a separate HTML page. We use <frameset> in place of <body>, and <frame> for each part."
+    },
+    {
+     "id": "bwd-u3-08",
+     "q": "What are the attributes of <frameset>?",
+     "a": "rows and cols: number and size of frames, in pixels, % or *. Example: cols=\"10%,80%,10%\".\nborder, frameborder (1 or 0) and framespacing."
+    },
+    {
+     "id": "bwd-u3-09",
+     "q": "What are the attributes of <frame>?",
+     "a": "src (page to load), name, marginwidth, marginheight, scrolling (yes, no or auto), noresize and longdesc."
+    },
+    {
+     "id": "bwd-u3-10",
+     "q": "Are frames supported in HTML5?",
+     "a": "No. <frameset> and <frame> are removed in HTML5. We use <iframe> instead.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u3-11",
+     "imp": true,
+     "q": "What is an iframe?",
+     "a": "Inline frame: it shows another web page inside the current page, like a YouTube video or a Google map.\nDefault size is 300 x 150 pixels.",
+     "code": "<iframe src=\"https://www.example.com\" width=\"600\" height=\"400\"></iframe>",
+     "f": "Frame vs iframe?"
+    },
+    {
+     "id": "bwd-u3-12",
+     "q": "Frame vs iframe?",
+     "a": "frame needs a frameset that replaces the body, and it is removed in HTML5.\niframe sits inside the body like any other element and is supported in HTML5."
+    },
+    {
+     "id": "bwd-u3-13",
+     "q": "Name the attributes of iframe. What is sandbox?",
+     "a": "src, width, height, name, frameborder, allowfullscreen, scrolling and sandbox.\nsandbox puts limits on the inner page. Values like allow-forms, allow-scripts and allow-popups give back only what we allow."
+    },
+    {
+     "id": "bwd-u3-14",
+     "imp": true,
+     "q": "What is an HTML form?",
+     "a": "A part of the page that collects user input, like name, email and password, and sends it to the server.",
+     "code": "<form action=\"save.php\" method=\"post\">\n  <input type=\"text\" name=\"uname\">\n  <input type=\"submit\" value=\"Send\">\n</form>",
+     "f": "What is the difference between GET and POST?"
+    },
+    {
+     "id": "bwd-u3-15",
+     "imp": true,
+     "q": "What is the difference between GET and POST?",
+     "a": "GET: data is added to the URL, so it is visible. Limited length. Used for search.\nPOST: data goes in the request body, not in the URL. No size limit. Used for passwords and big data."
+    },
+    {
+     "id": "bwd-u3-16",
+     "q": "What is the action attribute of a form?",
+     "a": "It gives the URL of the page or script that will receive and process the form data."
+    },
+    {
+     "id": "bwd-u3-17",
+     "q": "Name the attributes of the form tag.",
+     "a": "action, method, name, target, autocomplete (on/off), novalidate, enctype and accept-charset."
+    },
+    {
+     "id": "bwd-u3-18",
+     "q": "What does novalidate do?",
+     "a": "If novalidate is written on the form, the browser does not check the fields (like required or email format) when the form is submitted."
+    },
+    {
+     "id": "bwd-u3-19",
+     "q": "What is enctype?",
+     "a": "It tells how the form data is encoded when sent with method post. For file upload it must be multipart/form-data."
+    },
+    {
+     "id": "bwd-u3-20",
+     "q": "What values can target take?",
+     "a": "_blank: new tab or window\n_self: same frame (default)\n_parent: parent frame\n_top: full window"
+    },
+    {
+     "id": "bwd-u3-21",
+     "imp": true,
+     "q": "Name the input types.",
+     "a": "text, password, email, number, radio, checkbox, date, file, submit, reset, button, color, range and hidden."
+    },
+    {
+     "id": "bwd-u3-22",
+     "imp": true,
+     "q": "Radio button vs checkbox?",
+     "a": "Radio: user can pick only one option from a group. All radios in a group have the same name.\nCheckbox: user can pick zero, one or many options.",
+     "code": "<input type=\"radio\" name=\"gender\" value=\"M\"> Male\n<input type=\"radio\" name=\"gender\" value=\"F\"> Female"
+    },
+    {
+     "id": "bwd-u3-23",
+     "q": "Submit button vs reset button?",
+     "a": "submit sends the form data to the action URL.\nreset clears the form back to its starting values."
+    },
+    {
+     "id": "bwd-u3-24",
+     "q": "Name some attributes of the input tag.",
+     "a": "name, value, placeholder, required, disabled, readonly, maxlength, min, max, size, autofocus, checked and autocomplete."
+    },
+    {
+     "id": "bwd-u3-25",
+     "q": "Placeholder vs value?",
+     "a": "placeholder is a grey hint that disappears when the user types. It is not sent.\nvalue is the actual starting value, and it is sent with the form."
+    },
+    {
+     "id": "bwd-u3-26",
+     "q": "What does the required attribute do?",
+     "a": "The field must be filled before the form can be submitted. Otherwise the browser shows a message."
+    },
+    {
+     "id": "bwd-u3-27",
+     "q": "Disabled vs readonly?",
+     "a": "disabled: user cannot edit it and its value is not sent.\nreadonly: user cannot edit it, but its value is sent.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u3-28",
+     "q": "What is the <textarea> tag?",
+     "a": "A multi-line text box for comments, reviews or addresses. rows and cols set its size.",
+     "code": "<textarea name=\"address\" rows=\"4\" cols=\"30\"></textarea>"
+    },
+    {
+     "id": "bwd-u3-29",
+     "q": "What is the <label> tag?",
+     "a": "It gives a caption to an input. Its for attribute matches the input's id, so clicking the label puts the cursor in the input.",
+     "code": "<label for=\"em\">Email</label>\n<input type=\"email\" id=\"em\">",
+     "extra": true
+    },
+    {
+     "id": "bwd-u3-30",
+     "q": "What are <fieldset> and <legend>?",
+     "a": "fieldset groups related form fields and draws a box around them. legend gives a caption to that group and is its first child. The disabled attribute on fieldset turns off all fields inside it."
+    },
+    {
+     "id": "bwd-u3-31",
+     "q": "How do you make a drop-down list?",
+     "a": "With <select>, and each choice is an <option>.\nAttributes: name, multiple (pick many), size (how many are visible), required, disabled and autofocus. selected on an option makes it the default.",
+     "code": "<select name=\"city\">\n  <option>Rajkot</option>\n  <option selected>Pune</option>\n</select>"
+    },
+    {
+     "id": "bwd-u3-32",
+     "imp": true,
+     "q": "What is the <audio> tag?",
+     "a": "It plays sound on the page. Formats: MP3, WAV, OGG.\nAttributes: controls, autoplay, loop, muted, preload, src.",
+     "code": "<audio controls>\n  <source src=\"song.mp3\" type=\"audio/mpeg\">\n</audio>"
+    },
+    {
+     "id": "bwd-u3-33",
+     "q": "What is the <video> tag?",
+     "a": "It plays a video on the page. Formats: MP4, WebM, OGG.\nAttributes: controls, autoplay, loop, muted, width, height, poster.",
+     "code": "<video controls width=\"400\">\n  <source src=\"intro.mp4\" type=\"video/mp4\">\n</video>"
+    },
+    {
+     "id": "bwd-u3-34",
+     "q": "Why do we use <source> inside audio and video?",
+     "a": "To give the same file in more than one format. The browser plays the first one it supports. The text between the tags shows only in old browsers."
+    },
+    {
+     "id": "bwd-u3-35",
+     "imp": true,
+     "q": "What is the <canvas> tag?",
+     "a": "A rectangle area where we draw graphics using JavaScript, like shapes, text and images. It is bitmap (pixel) based and empty by default.",
+     "code": "<canvas id=\"c\" width=\"200\" height=\"100\"></canvas>\n<script>\n  var ctx = document.getElementById(\"c\").getContext(\"2d\");\n  ctx.fillRect(10, 10, 80, 50);\n</script>"
+    },
+    {
+     "id": "bwd-u3-36",
+     "imp": true,
+     "q": "What is SVG?",
+     "a": "Scalable Vector Graphics. Images are described in XML, so they don't lose quality when zoomed. Used for logos, charts and icons.",
+     "code": "<svg width=\"100\" height=\"100\">\n  <circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"red\" />\n</svg>"
+    },
+    {
+     "id": "bwd-u3-37",
+     "imp": true,
+     "q": "Canvas vs SVG?",
+     "a": "Canvas: bitmap, drawn with JavaScript, blurs when zoomed, no events on single shapes. Good for games.\nSVG: vector, written in XML, sharp at any size, supports event handlers. Good for charts, logos and maps."
+    },
+    {
+     "id": "bwd-u3-38",
+     "q": "What is drag and drop in HTML5?",
+     "a": "HTML5 has a built-in Drag and Drop API, so we can move an element with the mouse without jQuery. We set draggable=\"true\" on the element.\nEvents: dragstart (drag begins), drag, dragenter, dragover, dragleave, drop (element is dropped) and dragend."
+    },
+    {
+     "id": "bwd-u3-39",
+     "q": "What is the Geolocation API?",
+     "a": "An HTML5 API that gets the user's latitude and longitude. It asks the user's permission first, for privacy.",
+     "code": "navigator.geolocation.getCurrentPosition(function (p) {\n  alert(p.coords.latitude + \", \" + p.coords.longitude);\n});"
+    },
+    {
+     "id": "bwd-u3-40",
+     "q": "What are the common URL schemes?",
+     "a": "http: normal web pages, not encrypted\nhttps: secure web pages, encrypted\nftp: uploading and downloading files\nfile: a file on your own computer"
+    },
+    {
+     "id": "bwd-u3-41",
+     "q": "What is URL encoding?",
+     "a": "A URL can only have ASCII characters. Other characters are changed to % followed by a hex number. A space is not allowed, so it becomes %20 or +.",
+     "f": "Which characters need URL encoding?"
+    },
+    {
+     "id": "bwd-u3-42",
+     "q": "Which characters need URL encoding?",
+     "a": "1. ASCII control characters (0-31 and 127)\n2. Non-ASCII characters (128-255)\n3. Reserved characters like & / ? : = that have a special meaning in a URL\n4. Unsafe characters like space, \" < > # %"
+    },
+    {
+     "id": "bwd-u3-43",
+     "imp": true,
+     "q": "What are semantic elements?",
+     "a": "Tags whose name tells the meaning of their content, like <header>, <nav>, <section>, <article>, <aside>, <footer>, <main> and <figure>.\n<div> and <span> are non-semantic because the name tells nothing.",
+     "f": "Why should we use semantic tags?"
+    },
+    {
+     "id": "bwd-u3-44",
+     "q": "Why should we use semantic tags?",
+     "a": "The code becomes easy to read, search engines understand the page better (SEO), and screen readers work better for disabled users."
+    },
+    {
+     "id": "bwd-u3-45",
+     "imp": true,
+     "q": "Div vs span?",
+     "a": "div is a block-level container: it starts on a new line and takes full width.\nspan is an inline container: it stays in the same line. Used to style a few words."
+    },
+    {
+     "id": "bwd-u3-46",
+     "q": "What are <header>, <nav> and <footer>?",
+     "a": "header: top part with logo, heading or intro.\nnav: a block of main navigation links.\nfooter: bottom part with copyright, contact and links."
+    },
+    {
+     "id": "bwd-u3-47",
+     "imp": true,
+     "q": "Section vs article?",
+     "a": "section: a group of related content, usually with a heading, like a chapter.\narticle: independent content that makes sense on its own, like a blog post or news item. Each can be used inside the other."
+    },
+    {
+     "id": "bwd-u3-48",
+     "q": "What is the <aside> tag?",
+     "a": "Content that is only indirectly related to the main content, usually shown as a sidebar."
+    },
+    {
+     "id": "bwd-u3-49",
+     "q": "What is the <main> tag?",
+     "a": "It holds the main content of the page. There should be only one main, and it cannot be inside header, footer, nav, article or aside."
+    },
+    {
+     "id": "bwd-u3-50",
+     "q": "What are <details> and <summary>?",
+     "a": "details holds extra content that the user can show or hide. summary is the visible heading and must be its first child.",
+     "code": "<details>\n  <summary>Answer</summary>\n  HTML is a markup language.\n</details>"
+    },
+    {
+     "id": "bwd-u3-51",
+     "q": "What are <figure> and <figcaption>?",
+     "a": "figure holds an image (or code, chart), and figcaption gives it a caption. Only one figcaption per figure.",
+     "code": "<figure>\n  <img src=\"campus.jpg\" alt=\"Campus\">\n  <figcaption>Our campus</figcaption>\n</figure>"
+    },
+    {
+     "id": "bwd-u3-52",
+     "q": "What is the <time> tag?",
+     "a": "It marks a date or time in a machine-readable form, which helps search engines and calendars.",
+     "code": "<time datetime=\"2026-12-13\">13 Dec</time>"
+    },
+    {
+     "id": "bwd-u3-53",
+     "q": "What is application cache?",
+     "a": "HTML5 feature to make a web app work offline using a manifest file. Benefits: offline use, faster loading and less server load.\nNote: new browsers no longer support it.",
+     "code": "<html manifest=\"demo.appcache\">"
+    },
+    {
+     "id": "bwd-u3-54",
+     "q": "What are Server-Sent Events (SSE)?",
+     "a": "The server automatically sends updates to the browser over HTTP, in one direction. Example: live cricket score or news feed."
+    },
+    {
+     "id": "bwd-u3-55",
+     "q": "What is web storage?",
+     "a": "HTML5 lets the browser store data as key-value pairs.\nlocalStorage: stays even after the browser is closed.\nsessionStorage: removed when the tab is closed.",
+     "extra": true
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "HTML with CSS & Bootstrap",
+   "questions": [
+    {
+     "id": "bwd-u4-01",
+     "imp": true,
+     "q": "What is CSS?",
+     "a": "Cascading Style Sheets. It is used to style HTML pages: colours, fonts, spacing and layout. One CSS file can style many pages."
+    },
+    {
+     "id": "bwd-u4-02",
+     "q": "Why do we use CSS?",
+     "a": "1. Saves time: write once, use on many pages\n2. Easy maintenance: change one file, all pages update\n3. Many more style options than HTML\n4. Pages load faster and code is clean, which also helps search engines"
+    },
+    {
+     "id": "bwd-u4-03",
+     "q": "Who created CSS?",
+     "a": "Håkon Wium Lie proposed it in 1994 and made it with Bert Bos. CSS1 came in December 1996, CSS2 in 1998."
+    },
+    {
+     "id": "bwd-u4-04",
+     "q": "What does \"cascading\" mean in CSS?",
+     "a": "When many rules apply to the same element, the browser follows an order to pick one: inline style first, then the more specific selector, then the rule written later.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-05",
+     "imp": true,
+     "q": "What is the syntax of CSS?",
+     "a": "selector { property: value; }\nThe selector picks the element. Inside the braces are declarations, each property: value, ending with a semicolon.",
+     "code": "h1 {\n  color: blue;\n  font-size: 12px;\n}"
+    },
+    {
+     "id": "bwd-u4-06",
+     "q": "What happens if a CSS value is wrong?",
+     "a": "The browser ignores that declaration and applies the rest."
+    },
+    {
+     "id": "bwd-u4-07",
+     "imp": true,
+     "q": "What are the types of CSS?",
+     "a": "1. Inline: style attribute on one element\n2. Internal (embedded): <style> tag inside head\n3. External: separate .css file linked with <link>",
+     "code": "<p style=\"color:red\">Inline</p>\n\n<style> p { color: blue; } </style>\n\n<link rel=\"stylesheet\" href=\"style.css\">",
+     "f": "Which type of CSS has the highest priority?"
+    },
+    {
+     "id": "bwd-u4-08",
+     "q": "Which type of CSS has the highest priority?",
+     "a": "Inline CSS. Between internal and external, the one written later in the page wins.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-09",
+     "q": "Why is external CSS the best for a big website?",
+     "a": "One .css file styles all pages. Change it once and every page changes. The browser also caches it, so pages load faster."
+    },
+    {
+     "id": "bwd-u4-10",
+     "imp": true,
+     "q": "What are CSS selectors? Name the types.",
+     "a": "Selectors pick which HTML elements to style.\nUniversal *, element (p), id (#top), class (.box), grouping (h1, h2), descendant (div p) and attribute selector ([type=\"text\"])."
+    },
+    {
+     "id": "bwd-u4-11",
+     "imp": true,
+     "q": "Id selector vs class selector?",
+     "a": "id is unique, used for one element, written with #.\nclass can be used on many elements, written with a dot. One element can have more than one class.",
+     "code": "#header { color: red; }\n.note { color: gray; }"
+    },
+    {
+     "id": "bwd-u4-12",
+     "q": "What is grouping in CSS?",
+     "a": "Giving the same style to many selectors at once, separated by commas. It reduces code.",
+     "code": "h1, h2, p {\n  color: navy;\n}"
+    },
+    {
+     "id": "bwd-u4-13",
+     "q": "What is nesting (descendant selector)?",
+     "a": "Writing a selector inside another, so the style applies only to elements inside the parent.",
+     "code": "div p { color: green; }  /* only p inside div */"
+    },
+    {
+     "id": "bwd-u4-14",
+     "imp": true,
+     "q": "What is the CSS box model?",
+     "a": "Every element is a box with four parts, from inside to outside: content, padding, border, margin.",
+     "f": "Padding vs margin?"
+    },
+    {
+     "id": "bwd-u4-15",
+     "imp": true,
+     "q": "Padding vs margin?",
+     "a": "Padding: space inside the border, between content and border. It shows the background colour.\nMargin: space outside the border, between two elements. It is transparent."
+    },
+    {
+     "id": "bwd-u4-16",
+     "q": "What is text-overflow?",
+     "a": "It decides how hidden overflowing text is shown: clip (cut), ellipsis (...) or a custom string. It works only with overflow: hidden and white-space: nowrap.",
+     "code": "p {\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n}"
+    },
+    {
+     "id": "bwd-u4-17",
+     "imp": true,
+     "q": "Pseudo-class vs pseudo-element?",
+     "a": "Pseudo-class styles a state of the element, like :hover or :first-child.\nPseudo-element styles a part of the element, like ::first-letter, ::first-line, ::before, ::after. It uses a double colon.",
+     "code": "a:hover { color: red; }\np::first-letter { font-size: 30px; }"
+    },
+    {
+     "id": "bwd-u4-18",
+     "q": "What is a navigation bar?",
+     "a": "A set of links to the main sections of a website, usually at the top. It can be horizontal or vertical, and is mostly made with a ul list styled with CSS."
+    },
+    {
+     "id": "bwd-u4-19",
+     "q": "What are attribute selectors?",
+     "a": "They select elements by an attribute or its value.\n[target] has the attribute, [target=\"_blank\"] exact value, [title~=\"india\"] contains the word, [href^=\"https\"] starts with, [href$=\".pdf\"] ends with, [href*=\"in\"] contains the text."
+    },
+    {
+     "id": "bwd-u4-20",
+     "q": "What are the CSS border properties?",
+     "a": "border-style (none, dotted, dashed, solid, double, groove, ridge, inset, outset), border-color, border-width (thin, medium, thick or px) and border-radius for round corners.",
+     "code": "div {\n  border: 2px solid red;\n  border-radius: 10px;\n}"
+    },
+    {
+     "id": "bwd-u4-21",
+     "q": "In how many ways can we give a colour in CSS?",
+     "a": "By name (red), HEX (#ff0000), RGB (rgb(255,0,0)) and HSL (hsl(0,100%,50%))."
+    },
+    {
+     "id": "bwd-u4-22",
+     "q": "What is a CSS gradient?",
+     "a": "A smooth change from one colour to another. Types: linear, radial and conic.\nBenefit: no image is needed, so less download, and it looks sharp when zoomed.",
+     "code": "background: linear-gradient(to right, red, yellow);",
+     "f": "Linear vs radial vs conic gradient?"
+    },
+    {
+     "id": "bwd-u4-23",
+     "q": "Linear vs radial vs conic gradient?",
+     "a": "Linear: colours change in a straight line (up, down, left, right or diagonal).\nRadial: colours spread out from a centre point, ellipse shape by default.\nConic: colours rotate around a centre point, like a pie chart."
+    },
+    {
+     "id": "bwd-u4-24",
+     "q": "Name some CSS text effects.",
+     "a": "text-overflow, word-wrap, word-break and writing-mode."
+    },
+    {
+     "id": "bwd-u4-25",
+     "q": "What is word-break?",
+     "a": "It decides where a long word breaks at the end of a line.\nnormal: default rules, break-all: can break between any letters, keep-all: don't break words."
+    },
+    {
+     "id": "bwd-u4-26",
+     "q": "What is word-wrap?",
+     "a": "It lets a very long word break and go to the next line so it does not come out of its box. Value: word-wrap: break-word;",
+     "code": "p { width: 100px; word-wrap: break-word; }"
+    },
+    {
+     "id": "bwd-u4-27",
+     "q": "What is writing-mode?",
+     "a": "It sets the direction of text.\nhorizontal-tb: left to right, top to bottom (default)\nvertical-rl: vertical, right to left\nvertical-lr: vertical, left to right"
+    },
+    {
+     "id": "bwd-u4-28",
+     "imp": true,
+     "q": "What is CSS animation? What is @keyframes?",
+     "a": "CSS animation changes an element's style smoothly over time.\n@keyframes defines the steps: from (0%) to (100%), and optional steps like 50%.",
+     "code": "@keyframes move {\n  from { left: 0px; }\n  to   { left: 200px; }\n}\ndiv {\n  position: relative;\n  animation-name: move;\n  animation-duration: 2s;\n}"
+    },
+    {
+     "id": "bwd-u4-29",
+     "q": "Name the animation properties.",
+     "a": "animation-name, animation-duration, animation-timing-function, animation-delay, animation-iteration-count, animation-direction, animation-fill-mode, animation-play-state. The shorthand is animation."
+    },
+    {
+     "id": "bwd-u4-30",
+     "q": "What is the default animation-duration?",
+     "a": "0s, so no animation happens unless we give a duration."
+    },
+    {
+     "id": "bwd-u4-31",
+     "q": "What are the timing functions?",
+     "a": "They set the speed curve: linear, ease (default), ease-in, ease-out, ease-in-out, steps() and cubic-bezier()."
+    },
+    {
+     "id": "bwd-u4-32",
+     "q": "What are the values of animation-direction?",
+     "a": "normal (forward), reverse (backward), alternate (forward then backward) and alternate-reverse."
+    },
+    {
+     "id": "bwd-u4-33",
+     "q": "What are animation-iteration-count and animation-play-state?",
+     "a": "iteration-count: how many times the animation plays, a number or infinite.\nplay-state: running or paused.",
+     "code": "animation-iteration-count: infinite;\nanimation-play-state: paused;"
+    },
+    {
+     "id": "bwd-u4-34",
+     "q": "What is animation-fill-mode?",
+     "a": "It sets the style before or after the animation runs.\nnone: default, forwards: keeps the last keyframe style, backwards: uses the first keyframe during the delay, both: both rules."
+    },
+    {
+     "id": "bwd-u4-35",
+     "q": "What does a negative animation-delay do?",
+     "a": "The animation starts at once, as if it had already been playing for that much time."
+    },
+    {
+     "id": "bwd-u4-36",
+     "imp": true,
+     "q": "What is Bootstrap?",
+     "a": "A free, open-source front-end framework of HTML, CSS and JavaScript for making responsive, mobile-first websites. It gives ready classes for grid, buttons, forms, navbars, modals and carousels."
+    },
+    {
+     "id": "bwd-u4-37",
+     "q": "Who created Bootstrap?",
+     "a": "Mark Otto and Jacob Thornton at Twitter. It was released on GitHub as open source in August 2011, and by June 2014 it was the number one project on GitHub."
+    },
+    {
+     "id": "bwd-u4-38",
+     "q": "Why use Bootstrap?",
+     "a": "Easy to use with basic HTML and CSS, responsive on phone, tablet and desktop, mobile-first, works in all modern browsers, and saves time."
+    },
+    {
+     "id": "bwd-u4-39",
+     "q": "What does the Bootstrap package include?",
+     "a": "Scaffolding (grid and basic structure), CSS (global styles), components (dropdowns, navbar, alerts, popovers), JavaScript plugins and customisation."
+    },
+    {
+     "id": "bwd-u4-40",
+     "q": "How can we add Bootstrap to a page?",
+     "a": "1. Offline: download it from getbootstrap.com and link the local css and js files.\n2. Online: link the files from a CDN.",
+     "code": "<link rel=\"stylesheet\" href=\"css/bootstrap.min.css\">\n<script src=\"js/bootstrap.bundle.min.js\"></script>",
+     "f": "What is a CDN?"
+    },
+    {
+     "id": "bwd-u4-41",
+     "q": "What is a CDN?",
+     "a": "Content Delivery Network: servers in many places that deliver files fast. With a CDN we don't need to download or host Bootstrap ourselves."
+    },
+    {
+     "id": "bwd-u4-42",
+     "imp": true,
+     "q": "What is the Bootstrap grid system?",
+     "a": "It divides a row into 12 columns. The layout is container > row > columns, and the column sizes in a row should add up to 12.",
+     "code": "<div class=\"container\">\n  <div class=\"row\">\n    <div class=\"col-md-4\">Left</div>\n    <div class=\"col-md-8\">Right</div>\n  </div>\n</div>"
+    },
+    {
+     "id": "bwd-u4-43",
+     "q": "What are the grid breakpoint classes?",
+     "a": "xs: below 576px (phones)\nsm: 576px and up\nmd: 768px and up (tablets)\nlg: 992px and up (laptops)\nxl: 1200px and up\nxxl: 1400px and up"
+    },
+    {
+     "id": "bwd-u4-44",
+     "imp": true,
+     "q": "Container vs container-fluid?",
+     "a": ".container has a fixed width that changes at each breakpoint.\n.container-fluid is always 100% of the screen width."
+    },
+    {
+     "id": "bwd-u4-45",
+     "q": "What is .container-{breakpoint}, like .container-md?",
+     "a": "It is 100% wide until that breakpoint, and after that it gets a fixed width like a normal container."
+    },
+    {
+     "id": "bwd-u4-46",
+     "q": "What is a responsive, mobile-first website?",
+     "a": "Responsive: the layout adjusts to the screen size.\nMobile-first: we design for small screens first and then add styles for bigger screens.",
+     "f": "Why do we add the viewport meta tag?"
+    },
+    {
+     "id": "bwd-u4-47",
+     "q": "Why do we add the viewport meta tag?",
+     "a": "So the page width follows the device width and the starting zoom is 1. Without it, mobiles show a zoomed-out desktop page.",
+     "code": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+    },
+    {
+     "id": "bwd-u4-48",
+     "q": "What is a Bootstrap theme?",
+     "a": "A ready-made design built with Bootstrap. We can download it and change it to fit our project."
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "JavaScript & Publishing a Website",
+   "questions": [
+    {
+     "id": "bwd-u5-01",
+     "imp": true,
+     "q": "What is JavaScript?",
+     "a": "A lightweight, cross-platform, object-based scripting language used to make web pages interactive. It runs inside the browser."
+    },
+    {
+     "id": "bwd-u5-02",
+     "q": "Is JavaScript compiled or interpreted?",
+     "a": "Interpreted. The browser has a built-in JavaScript engine that reads and runs the code line by line. No separate compiling is needed."
+    },
+    {
+     "id": "bwd-u5-03",
+     "q": "Are Java and JavaScript the same?",
+     "a": "No, they are different languages with similar names. Java is a full programming language used to make apps and is compiled. JavaScript is a scripting language that runs inside the browser.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-04",
+     "q": "What are the uses of JavaScript?",
+     "a": "Form validation, drop-down menus, showing date and time, clocks, pop-up and dialog boxes, animations and changing page content without reloading."
+    },
+    {
+     "id": "bwd-u5-05",
+     "imp": true,
+     "q": "Where can we write JavaScript in a page?",
+     "a": "1. Inside <body> in a <script> tag\n2. Inside <head> in a <script> tag\n3. In an external .js file linked with src",
+     "code": "<script type=\"text/javascript\">\n  document.write(\"Welcome to MU\");\n</script>\n\n<script src=\"message.js\"></script>",
+     "f": "What is the benefit of an external JS file?"
+    },
+    {
+     "id": "bwd-u5-06",
+     "q": "What is the benefit of an external JS file?",
+     "a": "The same file can be used in many pages (code reuse), HTML stays clean, and the browser caches it so pages load faster."
+    },
+    {
+     "id": "bwd-u5-07",
+     "q": "What does document.write() do?",
+     "a": "It writes text or HTML directly on the page. For testing we also use console.log(), which prints in the browser console."
+    },
+    {
+     "id": "bwd-u5-08",
+     "q": "How do you write comments in JavaScript?",
+     "a": "// for a single line\n/* ... */ for many lines"
+    },
+    {
+     "id": "bwd-u5-09",
+     "q": "What is a variable? What are the naming rules?",
+     "a": "A variable is the name of a storage location.\nRules: start with a letter, _ or $; digits can come after; no spaces or keywords; names are case-sensitive (x and X are different).",
+     "code": "var x = 10;      // valid\nvar _value = \"BCA\"; // valid\nvar 123 = 30;    // invalid"
+    },
+    {
+     "id": "bwd-u5-10",
+     "imp": true,
+     "q": "var vs let vs const?",
+     "a": "All three make variables. Our slides use var.\nvar: the old way, works in the whole function.\nlet: works only inside its { } block, value can change.\nconst: value cannot be changed once given.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-11",
+     "imp": true,
+     "q": "Local vs global variable?",
+     "a": "Local: declared inside a function or block, used only there.\nGlobal: declared outside all functions, any function can use it.",
+     "code": "var data = 200;      // global\nfunction a() {\n  var x = 10;        // local\n  document.write(data);\n}"
+    },
+    {
+     "id": "bwd-u5-12",
+     "imp": true,
+     "q": "What are the data types in JavaScript?",
+     "a": "Primitive: String, Number, Boolean, Undefined, Null.\nNon-primitive (reference): Object, Array, RegExp.",
+     "f": "What is the difference between undefined and null?"
+    },
+    {
+     "id": "bwd-u5-13",
+     "q": "What is the difference between undefined and null?",
+     "a": "undefined: variable is declared but no value is given.\nnull: we set it to empty on purpose.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-14",
+     "q": "JavaScript is dynamically typed. What does that mean?",
+     "a": "We don't write the data type. The same variable can hold a number now and a string later.",
+     "code": "var a = 40;      // number\na = \"Rahul\";     // now string"
+    },
+    {
+     "id": "bwd-u5-15",
+     "q": "Name the types of operators in JavaScript.",
+     "a": "Arithmetic (+ - * / % ++ --), assignment (= += -=), comparison (== === != > <) and logical (&& || !)."
+    },
+    {
+     "id": "bwd-u5-16",
+     "q": "What does the % operator do?",
+     "a": "Modulus: it gives the remainder of a division. 10 % 3 is 1. It is used to check even or odd: n % 2 == 0 means even."
+    },
+    {
+     "id": "bwd-u5-17",
+     "imp": true,
+     "q": "What is the difference between == and ===?",
+     "a": "== checks only the value, after converting the type: 10 == \"10\" is true.\n=== checks value and type both: 10 === \"10\" is false."
+    },
+    {
+     "id": "bwd-u5-18",
+     "q": "What are the logical operators?",
+     "a": "&& (AND): true if both are true.\n|| (OR): true if any one is true.\n! (NOT): reverses the result."
+    },
+    {
+     "id": "bwd-u5-19",
+     "q": "What are the forms of the if statement?",
+     "a": "1. if\n2. if...else\n3. if...else if...else",
+     "code": "var a = 20;\nif (a > 10) {\n  document.write(\"Yes\");\n} else {\n  document.write(\"No\");\n}"
+    },
+    {
+     "id": "bwd-u5-20",
+     "q": "What is a switch statement?",
+     "a": "It runs one block out of many, based on the value of an expression. break stops it from running the next case, and default runs when no case matches.",
+     "code": "switch (grade) {\n  case 'A': result = \"A Grade\"; break;\n  case 'B': result = \"B Grade\"; break;\n  default:  result = \"No Grade\";\n}"
+    },
+    {
+     "id": "bwd-u5-21",
+     "imp": true,
+     "q": "What are the loops in JavaScript?",
+     "a": "for, while, do-while and for-in.\nUse for when the number of times is known, while when it is not known.",
+     "code": "for (i = 1; i <= 5; i++) {\n  document.write(i + \"<br>\");\n}"
+    },
+    {
+     "id": "bwd-u5-22",
+     "q": "While vs do-while?",
+     "a": "while checks the condition first, so it may not run even once.\ndo-while checks at the end, so it runs at least once.",
+     "code": "var i = 21;\ndo {\n  document.write(i + \"<br>\");\n  i++;\n} while (i <= 25);"
+    },
+    {
+     "id": "bwd-u5-23",
+     "q": "What is the for-in loop?",
+     "a": "It loops through the properties (keys) of an object, or the indexes of an array.",
+     "code": "for (key in student) {\n  document.write(key);\n}"
+    },
+    {
+     "id": "bwd-u5-24",
+     "imp": true,
+     "q": "Break vs continue?",
+     "a": "break stops the loop completely.\ncontinue skips only the current round and goes to the next one.",
+     "code": "for (i = 0; i < 10; i++) {\n  if (i == 3) continue; // skips 3\n}"
+    },
+    {
+     "id": "bwd-u5-25",
+     "imp": true,
+     "q": "What are the dialog boxes in JavaScript?",
+     "a": "1. alert(msg): shows a message with an OK button\n2. confirm(msg): OK and Cancel, returns true or false\n3. prompt(msg, default): takes input, returns the text, or null on Cancel"
+    },
+    {
+     "id": "bwd-u5-26",
+     "imp": true,
+     "q": "What is an array? How can we create one?",
+     "a": "An object that stores many values in one variable.\n1. Array literal: var a = [\"html\", \"css\"];\n2. new Array() and then add values\n3. new Array(\"Jay\", \"Raj\")\nThe length property gives the number of items.",
+     "code": "var sub = [\"html\", \"c prog\", \"coa\"];\nfor (i = 0; i < sub.length; i++) {\n  document.write(sub[i] + \"<br>\");\n}"
+    },
+    {
+     "id": "bwd-u5-27",
+     "q": "Name some array methods.",
+     "a": "push (add at end), pop (remove last), unshift (add at start), concat, join, slice, splice, sort, reverse, indexOf, includes, forEach, map, find."
+    },
+    {
+     "id": "bwd-u5-28",
+     "q": "Slice vs splice?",
+     "a": "slice copies a part of the array into a new array. The original does not change.\nsplice adds or removes items in the original array itself."
+    },
+    {
+     "id": "bwd-u5-29",
+     "q": "Name some string methods.",
+     "a": "charAt, concat, includes, indexOf, slice, substring, split, replace, toUpperCase, toLowerCase, trim."
+    },
+    {
+     "id": "bwd-u5-30",
+     "q": "Name some Math methods.",
+     "a": "Math.abs, ceil, floor, round, max, min, pow, sqrt, random, trunc.\nExample: Math.ceil(4.2) is 5, Math.floor(4.8) is 4.",
+     "f": "What does Math.random() return?"
+    },
+    {
+     "id": "bwd-u5-31",
+     "q": "What does Math.random() return?",
+     "a": "A random decimal number from 0 up to (but not including) 1."
+    },
+    {
+     "id": "bwd-u5-32",
+     "q": "What are the global functions?",
+     "a": "eval(), isFinite(), isNaN(), parseInt() and parseFloat(). Example: parseInt(\"25\") gives the number 25.",
+     "f": "What is NaN?"
+    },
+    {
+     "id": "bwd-u5-33",
+     "q": "What is NaN?",
+     "a": "Not a Number. We get it when a math operation fails, like \"abc\" * 2. isNaN() checks for it."
+    },
+    {
+     "id": "bwd-u5-34",
+     "q": "What does toFixed() do?",
+     "a": "It converts a number to a string with the given number of decimals: (3.14159).toFixed(2) gives \"3.14\"."
+    },
+    {
+     "id": "bwd-u5-35",
+     "q": "Name some Date methods.",
+     "a": "We make a date with new Date().\nget methods: getDate() day of month, getDay() weekday (0 = Sunday), getMonth() (0 = January), getFullYear(), getHours(), getMinutes().\nset methods: setDate(), setMonth(), setHours(), setMinutes().",
+     "code": "var d = new Date();\ndocument.write(d.getFullYear());",
+     "f": "Why does getMonth() give 11 for December?"
+    },
+    {
+     "id": "bwd-u5-36",
+     "q": "Why does getMonth() give 11 for December?",
+     "a": "Months are counted from 0. January is 0, so December is 11. We add 1 when we show it."
+    },
+    {
+     "id": "bwd-u5-37",
+     "imp": true,
+     "q": "What is a function? Why do we use it?",
+     "a": "A block of code that does a specific task. We write it once and call it many times by its name, so the code doesn't repeat.",
+     "code": "function getcube(n) {\n  return n * n * n;\n}\ndocument.write(getcube(4)); // 64"
+    },
+    {
+     "id": "bwd-u5-38",
+     "q": "Parameterized vs non-parameterized function?",
+     "a": "Non-parameterized: takes no input, like function show().\nParameterized: takes inputs in the brackets, like function add(a, b)."
+    },
+    {
+     "id": "bwd-u5-39",
+     "q": "Parameter vs argument?",
+     "a": "Parameter: the name in the function definition, like a in function f(a).\nArgument: the actual value passed when calling, like 5 in f(5).",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-40",
+     "imp": true,
+     "q": "What is an event? Name some events.",
+     "a": "An action that happens in the browser, by the user or the system, like a click. JavaScript responds with an event handler.\nonclick, ondblclick, onmouseover, onmouseout, onkeyup, onfocus, onblur, onchange, onsubmit, onload.",
+     "code": "<button onclick=\"alert('Button clicked!')\">Click Me</button>"
+    },
+    {
+     "id": "bwd-u5-41",
+     "q": "onfocus vs onblur?",
+     "a": "onfocus runs when an element gets the cursor (user clicks in a text box).\nonblur runs when it loses the cursor (user leaves the box)."
+    },
+    {
+     "id": "bwd-u5-42",
+     "q": "What is onload?",
+     "a": "It runs when the page has finished loading.",
+     "code": "<body onload=\"alert('Page loaded!')\">"
+    },
+    {
+     "id": "bwd-u5-43",
+     "imp": true,
+     "q": "What is form validation in JavaScript?",
+     "a": "Checking the form data in the browser before sending it to the server.\n1. Basic validation: all required fields are filled.\n2. Data format validation: data is in the correct form, like a proper email or a 10-digit phone number.\nIt saves time and server load.",
+     "code": "function check() {\n  var n = document.forms[\"f\"][\"uname\"].value;\n  if (n == \"\") {\n    alert(\"Name is required\");\n    return false;\n  }\n}",
+     "f": "Is client-side validation enough?"
+    },
+    {
+     "id": "bwd-u5-44",
+     "q": "Is client-side validation enough?",
+     "a": "No. The user can turn off JavaScript, so the server must also check the data.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-45",
+     "imp": true,
+     "q": "What is a cookie?",
+     "a": "A small piece of data that the browser stores as name=value pairs, separated by semicolons. It remembers the user, like login or preferences, across pages. In JS we use document.cookie.",
+     "code": "document.cookie = \"username=Hello BWD\";\nalert(document.cookie);",
+     "f": "How does a cookie work?"
+    },
+    {
+     "id": "bwd-u5-46",
+     "q": "How does a cookie work?",
+     "a": "1. We open a website.\n2. The server sends a cookie and the browser saves it on our computer.\n3. When we open the site again, the browser sends the cookie back.\n4. The site reads it and remembers us, for example keeps us logged in."
+    },
+    {
+     "id": "bwd-u5-47",
+     "q": "What is the DOM?",
+     "a": "Document Object Model: the browser's tree of all elements of the page. JavaScript uses it to find and change elements, for example with document.getElementById().",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-48",
+     "imp": true,
+     "q": "What are the steps to publish a website?",
+     "a": "1. Choose a domain name\n2. Check that it is available\n3. Register it with a domain registrar (yearly fee)\n4. Buy web hosting (web space on a server)\n5. Upload the files using FTP or the control panel\n6. Apply a theme and test the site"
+    },
+    {
+     "id": "bwd-u5-49",
+     "q": "What is web hosting?",
+     "a": "Space on a web server where the website's files are kept so that people can open the site on the Internet. Hosting companies give this space."
+    },
+    {
+     "id": "bwd-u5-50",
+     "q": "What is a domain registrar?",
+     "a": "A company that registers domain names for us, like GoDaddy or Hostinger. After registering, we get a control panel to manage the site."
+    },
+    {
+     "id": "bwd-u5-51",
+     "q": "What can we do in the hosting control panel?",
+     "a": "Check bandwidth and disk space, manage files and folders, and upload or download files through FTP."
+    }
+   ]
+  }
+ ],
+ "tips": [
+  "Pehle 1 line mein definition bolo, phir 1 chhota example do. Lamba mat kheencho.",
+  "Tag ka sawaal aaye to: tag ka naam + kya karta hai + ek example. Jaise \"<a href> link banata hai\".",
+  "Difference wale sawaal (HTTP/HTTPS, GET/POST, id/class, Canvas/SVG) mein dono ke 2 point bolo.",
+  "Full forms pakke rakho: HTML, CSS, URL, DNS, HTTP, FTP, SMTP, TCP/IP, SVG, CDN, DOM.",
+  "Practical file ka program poochhe to poora code nahi, steps bolo: \"form banaya, input type email, required lagaya\".",
+  "Nahi aata to seedha bolo \"Sir, yeh yaad nahi aa raha\". Galat guess se behtar hai."
+ ]
+}
