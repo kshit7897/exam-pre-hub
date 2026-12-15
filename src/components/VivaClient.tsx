@@ -73,46 +73,51 @@ export default function VivaClient({ subject }: { subject: VivaSubject }) {
           </div>
         </div>
 
-        <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1">
-          <FilterChip active={unit === "all"} onClick={() => setUnit("all")}>
-            Sab units
-          </FilterChip>
-          {subject.units.map((u, i) => (
-            <FilterChip key={u.id} active={unit === i} onClick={() => setUnit(i)} color={colorAt(i)}>
-              Unit {i + 1}
-            </FilterChip>
-          ))}
-        </div>
+        {/* The voice viva picks its units and questions on its own setup screen. */}
+        {mode !== "exam" && (
+          <>
+            <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1">
+              <FilterChip active={unit === "all"} onClick={() => setUnit("all")}>
+                Sab units
+              </FilterChip>
+              {subject.units.map((u, i) => (
+                <FilterChip key={u.id} active={unit === i} onClick={() => setUnit(i)} color={colorAt(i)}>
+                  Unit {i + 1}
+                </FilterChip>
+              ))}
+            </div>
 
-        <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1">
-          <FilterChip active={only === "all"} onClick={() => setOnly("all")}>
-            Sab
-          </FilterChip>
-          <FilterChip active={only === "imp"} onClick={() => setOnly("imp")}>
-            <Flame size={12} aria-hidden /> Most asked
-          </FilterChip>
-          <FilterChip active={only === "todo"} onClick={() => setOnly("todo")}>
-            Abhi nahi aata
-          </FilterChip>
-          <FilterChip active={only === "revise"} onClick={() => setOnly("revise")}>
-            <RotateCcw size={12} aria-hidden /> Revise wale
-          </FilterChip>
-        </div>
+            <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1">
+              <FilterChip active={only === "all"} onClick={() => setOnly("all")}>
+                Sab
+              </FilterChip>
+              <FilterChip active={only === "imp"} onClick={() => setOnly("imp")}>
+                <Flame size={12} aria-hidden /> Most asked
+              </FilterChip>
+              <FilterChip active={only === "todo"} onClick={() => setOnly("todo")}>
+                Abhi nahi aata
+              </FilterChip>
+              <FilterChip active={only === "revise"} onClick={() => setOnly("revise")}>
+                <RotateCcw size={12} aria-hidden /> Revise wale
+              </FilterChip>
+            </div>
+          </>
+        )}
       </div>
 
-      {shown.length === 0 ? (
+      {mode === "exam" ? (
+        <VivaExam subject={subject} all={all} marks={marks} />
+      ) : shown.length === 0 ? (
         <div className="card p-8 text-center text-sm text-[var(--muted)]">
           {only === "revise" ? "Revise ke liye koi sawaal mark nahi kiya hai." : "Is filter mein koi sawaal nahi bacha. Badhiya!"}
         </div>
       ) : mode === "list" ? (
         <ListMode subject={subject} items={shown} marks={marks} grouped={unit === "all"} />
-      ) : mode === "rapid" ? (
-        <RapidMode key={`${unit}-${only}`} items={shown} marks={marks} />
       ) : (
-        <VivaExam key={`${unit}-${only}`} subject={subject} pool={shown} all={all} />
+        <RapidMode key={`${unit}-${only}`} items={shown} marks={marks} />
       )}
 
-      {known + revise > 0 && (
+      {mode !== "exam" && known + revise > 0 && (
         <div className="text-center">
           <button
             type="button"

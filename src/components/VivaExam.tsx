@@ -39,7 +39,7 @@ import {
   type MicProblem,
 } from "@/lib/speech";
 import { countFillers, countWords, gradeAnswer, isPass, saysDone, similar, stripDone, words } from "@/lib/vivaScore";
-import { getAttempts, putMark, saveAttempt, type VivaAttempt } from "@/lib/vivaStore";
+import { getAttempts, putMark, saveAttempt, type VivaAttempt, type VivaMarks } from "@/lib/vivaStore";
 import ExaminerAvatar, { lookForVoice, type ExaminerMood, type ExaminerState } from "@/components/ExaminerAvatar";
 import VivaAnswer from "@/components/VivaAnswer";
 
@@ -65,18 +65,21 @@ type Phase = "setup" | "run" | "report";
 // typing is only for questions that ask to write code or syntax; every other answer is spoken.
 type Step = "intro" | "asking" | "listening" | "typing" | "checking" | "feedback" | "mic-error" | "outro";
 type Pace = "quick" | "normal" | "relaxed";
-type Settings = { count: number; pace: Pace; voice: string; camera: boolean };
+type From = "all" | "imp" | "revise";
+// units: chosen unit numbers per subject; none chosen means all units. count ALL means every question.
+type Settings = { count: number; pace: Pace; voice: string; camera: boolean; from: From; units: Record<string, number[]> };
 
 const PACES: { id: Pace; label: string; ms: number }[] = [
   { id: "quick", label: "Jaldi (2s)", ms: 2000 },
   { id: "normal", label: "Normal (3s)", ms: 3000 },
   { id: "relaxed", label: "Aaram se (5s)", ms: 5000 },
 ];
-const COUNTS = [5, 10, 15, 20];
+const COUNTS = [5, 10, 15, 20, 25];
+const ALL = 9999;
 const WAIT_MS = 15000; // nothing said for this long: no answer
 
 const SETTINGS_KEY = "studyhub:viva-exam-settings:v1";
-const DEFAULTS: Settings = { count: 10, pace: "normal", voice: "", camera: true };
+const DEFAULTS: Settings = { count: 10, pace: "normal", voice: "", camera: true, from: "all", units: {} };
 
 function loadSettings(): Settings {
   try {
@@ -246,7 +249,7 @@ function band(r: ExamResult) {
   return { label: "Kamzor", color: "var(--bad)", soft: "var(--bad-soft)" };
 }
 
-export default function VivaExam({ subject, pool, all }: { subject: VivaSubject; pool: Tagged[]; all: Tagged[] }) {
+export default function VivaExam({ subject, all, marks }: { subject: VivaSubject; all: Tagged[]; marks: VivaMarks }) {
   const [phase, setPhase] = useState<Phase>("setup");
   const [settings, setSettings] = useState<Settings>(loadSettings);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
@@ -277,7 +280,17 @@ export default function VivaExam({ subject, pool, all }: { subject: VivaSubject;
 
   const voice = voices.find((v) => v.voiceURI === settings.voice) ?? voices[0] ?? null;
   const look = lookForVoice(voice);
+  const units = settings.units[subject.id] ?? [];
+  const pool = all.filter(
+    (q) =>
+      (!units.length || units.includes(q.unitIndex)) &&
+      (settings.from === "imp" ? !!q.imp : settings.from === "revise" ? marks[q.id] === "revise" : true),
+  );
   const count = Math.min(settings.count, pool.length);
+  const toggleUnit = (i: number | "all") => {
+    const next = i === "all" ? [] : units.includes(i) ? units.filter((u) => u !== i) : [...units, i].sort((a, b) => a - b);
+    change({ units: { ...settings.units, [subject.id]: next.length === subject.units.length ? [] : next } });
+  };
 
   useEffect(() => {
     let on = true;
@@ -484,6 +497,9 @@ export default function VivaExam({ subject, pool, all }: { subject: VivaSubject;
         <Setup
           subject={subject}
           poolSize={pool.length}
+          units={units}
+          onToggleUnit={toggleUnit}
+          reviseCount={all.filter((q) => (!units.length || units.includes(q.unitIndex)) && marks[q.id] === "revise").length}
           count={count}
           settings={settings}
           voices={voices}
@@ -796,6 +812,9 @@ function SelfView({ on, speaking, className = "" }: { on: boolean; speaking: boo
 function Setup(props: {
   subject: VivaSubject;
   poolSize: number;
+  units: number[];
+  onToggleUnit: (i: number | "all") => void;
+  reviseCount: number;
   count: number;
   settings: Settings;
   voices: SpeechSynthesisVoice[];
@@ -810,7 +829,7 @@ function Setup(props: {
   onTest: () => void;
   onStart: () => void;
 }) {
-  const { poolSize, count, settings, voices, voice, look, talking, word, starting, micProblem, history, onChange, onTest, onStart } = props;
+  const { subject, poolSize, units, onToggleUnit, reviseCount, count, settings, voices, voice, look, talking, word, starting, micProblem, history, onChange, onTest, onStart } = props;
   const [micOk] = useState(canListen);
   const indian = voices.filter(isIndianVoice);
   const voiceHint = !voices.length
@@ -820,7 +839,7 @@ function Setup(props: {
       : indian.length
         ? "Indian accent ke liye Hindi (India) awaaz English padhegi. Sabse saaf Indian awaaz Microsoft Edge mein hai (Neerja, Prabhat)"
         : "Indian awaaz ke liye Microsoft Edge kholo (Neerja ya Prabhat voice)";
-  const counts = COUNTS.filter((n) => n < poolSize);
+  const unitLabel = !units.length ? "sab units" : units.length === 1 ? `Unit ${units[0] + 1}` : `Unit ${units.map((u) => u + 1).join(", ")}`;
 
   return (
     <div className="mx-auto max-w-3xl space-y-4">
@@ -852,18 +871,59 @@ function Setup(props: {
       )}
 
       <div className="card space-y-5 p-4 sm:p-5">
-        <Field label="Kitne sawaal" hint={`Is filter mein ${poolSize} sawaal hain`}>
+        <Field label="Kaunse unit se" hint="Ek unit chuno, ya kai units ek saath. Sab units = poore subject ka viva">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+            <UnitButton active={!units.length} onClick={() => onToggleUnit("all")} title="Sab units" sub={`${subject.units.length} units ek saath`} />
+            {subject.units.map((u, i) => (
+              <UnitButton
+                key={u.id}
+                active={units.includes(i)}
+                onClick={() => onToggleUnit(i)}
+                title={`Unit ${i + 1}`}
+                sub={u.title}
+                color={colorAt(i)}
+              />
+            ))}
+          </div>
+        </Field>
+
+        <Field label="Kaunse sawaal">
+          <div className="seg flex-wrap" role="group" aria-label="Kaunse sawaal">
+            <button type="button" aria-pressed={settings.from === "all"} onClick={() => onChange({ from: "all" })}>
+              Sab sawaal
+            </button>
+            <button type="button" aria-pressed={settings.from === "imp"} onClick={() => onChange({ from: "imp" })}>
+              <Flame size={13} aria-hidden /> Most asked
+            </button>
+            <button type="button" aria-pressed={settings.from === "revise"} onClick={() => onChange({ from: "revise" })}>
+              <RotateCcw size={13} aria-hidden /> Revise wale ({reviseCount})
+            </button>
+          </div>
+        </Field>
+
+        <Field label="Kitne sawaal" hint={poolSize ? `${unitLabel} mein ${poolSize} sawaal hain, unme se random` : undefined}>
           <div className="seg flex-wrap" role="group" aria-label="Kitne sawaal">
-            {counts.map((n) => (
-              <button key={n} type="button" aria-pressed={count === n} onClick={() => onChange({ count: n })}>
+            {COUNTS.map((n) => (
+              <button
+                key={n}
+                type="button"
+                aria-pressed={settings.count === n && n <= poolSize}
+                disabled={n > poolSize}
+                onClick={() => onChange({ count: n })}
+              >
                 {n}
               </button>
             ))}
-            <button type="button" aria-pressed={count === poolSize} onClick={() => onChange({ count: poolSize })}>
+            <button type="button" aria-pressed={settings.count >= poolSize && poolSize > 0} onClick={() => onChange({ count: ALL })}>
               Sab ({poolSize})
             </button>
           </div>
         </Field>
+        {!poolSize && (
+          <p className="text-sm text-[var(--warn)]">
+            {settings.from === "revise" ? "Is unit mein koi sawaal Revise mein mark nahi hai." : "Is chunaav mein koi sawaal nahi hai."}
+          </p>
+        )}
 
         <Field label="Answer ke baad kitna rukein" hint="Itni der chup rahoge to answer khatam maana jayega">
           <div className="seg flex-wrap" role="group" aria-label="Rukne ka time">
@@ -913,7 +973,7 @@ function Setup(props: {
       </div>
 
       <button type="button" className="btn btn-primary focus-ring w-full !py-3.5 text-base" onClick={onStart} disabled={starting || !count || !micOk}>
-        <Play size={18} aria-hidden /> {starting ? "Mic check ho raha hai…" : micProblem ? "Dobara try karo" : `Viva shuru karo · ${count} sawaal`}
+        <Play size={18} aria-hidden /> {starting ? "Mic check ho raha hai…" : micProblem ? "Dobara try karo" : `Viva shuru karo · ${count} sawaal · ${unitLabel}`}
       </button>
 
       {history.length > 0 && (
@@ -922,6 +982,28 @@ function Setup(props: {
         </p>
       )}
     </div>
+  );
+}
+
+function UnitButton({ active, onClick, title, sub, color }: { active: boolean; onClick: () => void; title: string; sub: string; color?: string }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={active}
+      onClick={onClick}
+      className="focus-ring rounded-xl border px-3 py-2 text-left transition-colors"
+      style={
+        active
+          ? { borderColor: color ?? "var(--accent)", background: `color-mix(in srgb, ${color ?? "var(--accent)"} 20%, var(--card))`, boxShadow: `inset 0 0 0 1px ${color ?? "var(--accent)"}` }
+          : { borderColor: "var(--border)", background: "var(--card-2)" }
+      }
+    >
+      <span className="flex items-center justify-between gap-2 text-sm font-bold">
+        {title}
+        {active && <Check size={14} style={{ color: color ?? "var(--accent)" }} aria-hidden />}
+      </span>
+      <span className="block truncate text-[11px] text-[var(--muted)]">{sub}</span>
+    </button>
   );
 }
 
