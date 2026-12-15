@@ -2,14 +2,16 @@
 
 import { useMemo, useState, useSyncExternalStore } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, Check, ChevronDown, CornerDownRight, Eye, Flame, Lightbulb, List, RotateCcw, Shuffle, Zap } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, Eye, Flame, Lightbulb, List, Mic, RotateCcw, Shuffle, Zap } from "lucide-react";
 import type { VivaQuestion, VivaSubject } from "@/lib/viva";
 import { colorAt } from "@/lib/unitStyle";
 import { shuffle } from "@/lib/storage";
 import { clearMarks, getMarks, getServerMarks, setMark, subscribe, type VivaMark, type VivaMarks } from "@/lib/vivaStore";
+import Answer from "@/components/VivaAnswer";
+import VivaExam from "@/components/VivaExam";
 
-type Tagged = VivaQuestion & { unitIndex: number; unitTitle: string; n: number };
-type Mode = "list" | "rapid";
+export type Tagged = VivaQuestion & { unitIndex: number; unitTitle: string; n: number };
+type Mode = "list" | "rapid" | "exam";
 type Only = "all" | "imp" | "revise" | "todo";
 
 export default function VivaClient({ subject }: { subject: VivaSubject }) {
@@ -53,6 +55,9 @@ export default function VivaClient({ subject }: { subject: VivaSubject }) {
             </button>
             <button type="button" aria-pressed={mode === "rapid"} onClick={() => setMode("rapid")}>
               <Zap size={14} aria-hidden /> Rapid fire
+            </button>
+            <button type="button" aria-pressed={mode === "exam"} onClick={() => setMode("exam")}>
+              <Mic size={14} aria-hidden /> Viva do
             </button>
           </div>
           <div className="min-w-[180px] flex-1 sm:max-w-xs">
@@ -101,8 +106,10 @@ export default function VivaClient({ subject }: { subject: VivaSubject }) {
         </div>
       ) : mode === "list" ? (
         <ListMode subject={subject} items={shown} marks={marks} grouped={unit === "all"} />
-      ) : (
+      ) : mode === "rapid" ? (
         <RapidMode key={`${unit}-${only}`} items={shown} marks={marks} />
+      ) : (
+        <VivaExam key={`${unit}-${only}`} subject={subject} pool={shown} all={all} />
       )}
 
       {known + revise > 0 && (
@@ -344,30 +351,6 @@ function RapidMode({ items, marks }: { items: Tagged[]; marks: VivaMarks }) {
 }
 
 /* ---------------- Shared pieces ---------------- */
-
-function Answer({ q }: { q: VivaQuestion }) {
-  return (
-    <>
-      <div className="rounded-xl border-l-4 border-[var(--good)] bg-[var(--good-soft)] p-4">
-        <div className="mb-1 text-xs font-bold uppercase tracking-wide text-[var(--good)]">Answer</div>
-        <p className="whitespace-pre-line text-[15px] leading-relaxed">{q.a}</p>
-      </div>
-      {q.code && (
-        <pre className="overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--card-2)] p-3.5 text-[13px] leading-relaxed">
-          <code className="font-mono">{q.code}</code>
-        </pre>
-      )}
-      {q.f && (
-        <p className="flex items-start gap-2 text-sm text-[var(--hint)]">
-          <CornerDownRight size={16} className="mt-0.5 shrink-0" aria-hidden />
-          <span>
-            <span className="font-semibold">Agla sawaal ho sakta hai:</span> {q.f}
-          </span>
-        </p>
-      )}
-    </>
-  );
-}
 
 function MarkRow({ id, mark }: { id: string; mark?: VivaMark }) {
   return (

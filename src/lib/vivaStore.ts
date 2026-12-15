@@ -47,6 +47,43 @@ export function setMark(id: string, mark: VivaMark) {
   write(next);
 }
 
+// Sets the mark without the toggle: the voice viva uses it to put weak answers in "revise".
+export function putMark(ids: string[], mark: VivaMark) {
+  const cur = read();
+  if (ids.every((id) => cur[id] === mark)) return;
+  const next = { ...cur };
+  ids.forEach((id) => (next[id] = mark));
+  write(next);
+}
+
+/* ---------------- Voice viva history ---------------- */
+
+export type VivaAttempt = { at: number; pct: number; asked: number; ids?: string[] };
+const HISTORY_KEY = "studyhub:viva-exam:v1";
+
+function readHistory(): Record<string, VivaAttempt[]> {
+  try {
+    return JSON.parse(window.localStorage.getItem(HISTORY_KEY) ?? "{}") as Record<string, VivaAttempt[]>;
+  } catch {
+    return {};
+  }
+}
+
+/** Latest first. */
+export function getAttempts(subjectId: string): VivaAttempt[] {
+  return readHistory()[subjectId] ?? [];
+}
+
+export function saveAttempt(subjectId: string, attempt: VivaAttempt) {
+  const all = readHistory();
+  all[subjectId] = [attempt, ...(all[subjectId] ?? [])].slice(0, 10);
+  try {
+    window.localStorage.setItem(HISTORY_KEY, JSON.stringify(all));
+  } catch {
+    // storage blocked: history is not kept
+  }
+}
+
 export function clearMarks(ids: string[]) {
   const next = { ...read() };
   ids.forEach((id) => delete next[id]);

@@ -322,6 +322,7 @@
     },
     {
      "id": "bwd-u2-11",
+     "write": true,
      "imp": true,
      "q": "What is the basic structure of an HTML document?",
      "a": "Doctype, then html, inside it head (with title) and body.",
@@ -369,6 +370,7 @@
     },
     {
      "id": "bwd-u2-19",
+     "write": true,
      "q": "How do you write a comment in HTML?",
      "a": "Between <!-- and -->. The browser ignores it. It is only for the person reading the code.",
      "code": "<!-- This is a comment -->"
@@ -881,6 +883,7 @@
     },
     {
      "id": "bwd-u4-05",
+     "write": true,
      "imp": true,
      "q": "What is the syntax of CSS?",
      "a": "selector { property: value; }\nThe selector picks the element. Inside the braces are declarations, each property: value, ending with a semicolon.",

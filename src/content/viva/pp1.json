@@ -56,6 +56,7 @@
     },
     {
       "id": "unit-2",
+      "weight": 2.5,
       "title": "Fundamentals of C Program",
       "questions": [
         { "id": "pp1-u2-01", "q": "What is C?", "a": "C is a general-purpose, structured, procedural programming language. It is called a middle-level language. It is used for system software (like operating systems) and for application programs." },
@@ -74,7 +75,7 @@
         { "id": "pp1-u2-14", "imp": true, "q": "What is stdio.h and conio.h?", "a": "stdio.h: Standard Input Output header. It has printf(), scanf(), getchar(), putchar().\nconio.h: Console Input Output header (Turbo C). It has clrscr() and getch()." },
         { "id": "pp1-u2-15", "q": "What is a header file?", "a": "A file with extension .h that contains declarations of library functions and macros. We add it with #include, like #include<stdio.h>." },
         { "id": "pp1-u2-16", "q": "What do clrscr() and getch() do?", "a": "clrscr() clears the output screen.\ngetch() waits for a key press, so the output stays on the screen. Both are in conio.h." },
-        { "id": "pp1-u2-17", "q": "Write your first C program.", "a": "A program that prints a welcome message.", "code": "#include<stdio.h>\n#include<conio.h>\nvoid main()\n{\n    clrscr();\n    printf(\"Welcome to the world of C\");\n    getch();\n}" },
+        { "id": "pp1-u2-17", "write": true, "q": "Write your first C program.", "a": "A program that prints a welcome message.", "code": "#include<stdio.h>\n#include<conio.h>\nvoid main()\n{\n    clrscr();\n    printf(\"Welcome to the world of C\");\n    getch();\n}" },
         { "id": "pp1-u2-18", "imp": true, "q": "What are the steps to compile, link and run a C program?", "a": "Source code (.c) → Preprocessor (adds header files, removes comments, replaces macros) → Compiler (makes assembly code) → Assembler (makes object code .obj) → Linker (joins library code, makes .exe) → Loader (loads .exe into memory) → Run." },
         { "id": "pp1-u2-19", "q": "What does the preprocessor do?", "a": "Before compiling, it adds the header file code, removes comments and replaces symbolic constants and macros with their values." },
         { "id": "pp1-u2-20", "q": "What is the work of the linker and the loader?", "a": "Linker: joins the object code of our program with the object code of library files and makes the executable (.exe) file.\nLoader: loads the .exe file into memory to run it." },
@@ -118,6 +119,7 @@
     },
     {
       "id": "unit-3",
+      "weight": 2,
       "title": "Operators and IO Statements",
       "questions": [
         { "id": "pp1-u3-01", "imp": true, "q": "What is an operator and an operand?", "a": "Operator: a symbol that performs an operation, like + or *.\nOperand: the value or variable it works on.\nIn a + b, + is the operator, a and b are operands." },
@@ -170,6 +172,7 @@
     },
     {
       "id": "unit-4",
+      "weight": 1.5,
       "title": "Control Structures",
       "questions": [
         { "id": "pp1-u4-01", "q": "What are control structures (control statements)?", "a": "Statements that change the normal top-to-bottom flow of a program. They are decision statements (if, switch), loops (for, while, do-while) and jump statements (break, continue, goto)." },
@@ -188,7 +191,7 @@
         { "id": "pp1-u4-14", "imp": true, "q": "What is the difference between if-else and switch?", "a": "if-else: can check any condition: ranges, &&, ||, float values.\nswitch: checks only equality with constant int or char values. It is cleaner when there are many fixed choices, like a menu." },
         { "id": "pp1-u4-15", "q": "What is a loop? Name the loops in C.", "a": "A loop repeats a block of statements while a condition is true. C has three loops: for, while and do-while." },
         { "id": "pp1-u4-16", "imp": true, "q": "What is the difference between an entry-controlled and an exit-controlled loop?", "a": "Entry-controlled (pre-test): the condition is checked first, then the body runs. Examples: for, while.\nExit-controlled (post-test): the body runs first, then the condition is checked, so it runs at least once. Example: do-while." },
-        { "id": "pp1-u4-17", "imp": true, "q": "What is the syntax of the for loop? Name its three parts.", "a": "for (initialization; condition; increment/decrement) { body }\n1. Initialization: sets the counter once at the start.\n2. Condition: checked before every round.\n3. Increment/decrement: updates the counter after every round.", "code": "for (i = 1; i <= 10; i++)\n    printf(\"%d \", i);" },
+        { "id": "pp1-u4-17", "write": true, "imp": true, "q": "What is the syntax of the for loop? Name its three parts.", "a": "for (initialization; condition; increment/decrement) { body }\n1. Initialization: sets the counter once at the start.\n2. Condition: checked before every round.\n3. Increment/decrement: updates the counter after every round.", "code": "for (i = 1; i <= 10; i++)\n    printf(\"%d \", i);" },
         { "id": "pp1-u4-18", "imp": true, "q": "What is the difference between while and do-while?", "a": "while: checks the condition first, so the body may run zero times.\ndo-while: runs the body first, then checks, so it runs at least once. do-while ends with a semicolon: while (condition);" },
         { "id": "pp1-u4-19", "q": "When do you use a for loop and when a while loop?", "a": "for: when the number of repetitions is known, like printing 1 to 10.\nwhile: when it is not known, like reading input until the user enters 0." },
         { "id": "pp1-u4-20", "q": "What is an infinite loop?", "a": "A loop whose condition never becomes false, so it never stops. Examples: for(;;) and while(1). We stop it with break." },
@@ -231,7 +234,7 @@
         { "id": "pp1-u5-16", "q": "What does void as a return type mean?", "a": "The function does not return any value. Example: void display();" },
         { "id": "pp1-u5-17", "q": "What is call by value?", "a": "A copy of the argument's value is passed to the function. Changes made inside the function do not change the original variable. This is how normal arguments are passed in C.", "extra": true },
         { "id": "pp1-u5-18", "imp": true, "q": "What is recursion?", "a": "When a function calls itself. Each call solves a smaller part of the problem until a stopping (base) condition is reached.", "f": "What happens if there is no base condition?" },
-        { "id": "pp1-u5-19", "imp": true, "q": "Write the recursive logic for factorial.", "a": "n! = n × (n-1)!, and 1! = 1 is the base condition.", "code": "int fact(int n)\n{\n    if (n <= 1)\n        return 1;\n    return n * fact(n - 1);\n}" },
+        { "id": "pp1-u5-19", "write": true, "imp": true, "q": "Write the recursive logic for factorial.", "a": "n! = n × (n-1)!, and 1! = 1 is the base condition.", "code": "int fact(int n)\n{\n    if (n <= 1)\n        return 1;\n    return n * fact(n - 1);\n}" },
         { "id": "pp1-u5-20", "q": "What happens if a recursive function has no base condition?", "a": "It keeps calling itself forever, memory (the stack) runs out and the program crashes (stack overflow)." },
         { "id": "pp1-u5-21", "q": "What are the advantages and disadvantages of recursion?", "a": "Advantages: short and simple code, matches the formula, uses divide and conquer.\nDisadvantages: uses more memory and time, harder to understand and debug." },
         { "id": "pp1-u5-22", "q": "What is the difference between recursion and a loop (iteration)?", "a": "Recursion: a function calls itself; it needs a base condition and uses more memory.\nLoop: statements repeat with for/while; it needs a loop condition and is usually faster." },

@@ -10,9 +10,11 @@ export type VivaQuestion = {
   f?: string; // likely follow-up question from the examiner
   imp?: boolean; // asked often in BCA sem 1 viva (my estimate)
   extra?: boolean; // not on the slides, but commonly asked
+  write?: boolean; // the examiner asks to write it (syntax, a program): answered by typing, checked against `code`
 };
 
-export type VivaUnit = { id: string; title: string; questions: VivaQuestion[] };
+// weight: how often the voice viva picks from this unit (default 1). PP1 leans on the C basics.
+export type VivaUnit = { id: string; title: string; weight?: number; questions: VivaQuestion[] };
 
 export type VivaSubject = {
   id: string;
