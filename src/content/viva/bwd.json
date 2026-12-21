@@ -8,6 +8,7 @@
   {
    "id": "unit-1",
    "title": "Internet & WWW",
+   "weight": 0.5,
    "questions": [
     {
      "id": "bwd-u1-01",
@@ -530,6 +531,92 @@
      "id": "bwd-u2-46",
      "q": "What are the types of links?",
      "a": "Internal link (page of the same site), external link (another website), image link, link that opens in a new tab, link to the same page (#id) and email link (mailto:)."
+    },
+    {
+     "id": "bwd-u2-47",
+     "imp": true,
+     "q": "What are block-level and inline elements?",
+     "a": "Block elements start on a new line and take the full width: <div>, <p>, <h1> to <h6>, <ul>, <table>, <form>.\nInline elements stay in the same line and take only the width they need: <span>, <a>, <img>, <b>, <i>, <input>.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-48",
+     "q": "What is the <meta> tag?",
+     "a": "It gives information about the page to the browser and search engines; it is not shown on the page. It goes inside <head> and is an empty tag.\nUses: charset, viewport, description, keywords and author.",
+     "code": "<meta charset=\"UTF-8\">\n<meta name=\"description\" content=\"College website\">",
+     "f": "What does charset=\"UTF-8\" mean?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-49",
+     "q": "What does charset=\"UTF-8\" mean?",
+     "a": "It tells the browser which character encoding the page uses. UTF-8 covers almost every language and symbol, Hindi too, so the text shows correctly.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-50",
+     "q": "What is the extension of an HTML file? What is index.html?",
+     "a": ".html or .htm. index.html is the default page: when you open a website or a folder without a file name, the server shows index.html.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-51",
+     "q": "Is HTML case-sensitive?",
+     "a": "No. <P> and <p> are the same. But writing tags in lowercase is the standard practice, and XHTML needs lowercase.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-52",
+     "q": "What is nesting of tags? What is the rule?",
+     "a": "Putting one tag inside another. The tag opened last must be closed first.",
+     "code": "<p>This is <b>bold</b> text</p>   <!-- correct -->\n<p>This is <b>bold</p></b>       <!-- wrong -->",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-53",
+     "q": "What are global attributes?",
+     "a": "Attributes that work on every HTML element: id, class, style, title, lang, hidden and dir.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-54",
+     "q": "What is the title attribute?",
+     "a": "It gives extra information about an element. The browser shows it as a tooltip when the mouse is over the element.",
+     "code": "<p title=\"This is a tooltip\">Hover on me</p>",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-55",
+     "q": "What is the <hr> tag?",
+     "a": "It draws a horizontal line to separate sections of a page. It is an empty tag, so it has no closing tag.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-56",
+     "q": "How do you make an email link or a phone link?",
+     "a": "Write mailto: or tel: in href. Clicking it opens the mail app or the phone dialer.",
+     "code": "<a href=\"mailto:abc@gmail.com\">Mail us</a>\n<a href=\"tel:+919876543210\">Call us</a>",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-57",
+     "q": "What does the download attribute of <a> do?",
+     "a": "It downloads the linked file instead of opening it in the browser.",
+     "code": "<a href=\"notes.pdf\" download>Download notes</a>",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-58",
+     "q": "What is a favicon? How do you add one?",
+     "a": "The small icon shown in the browser tab next to the page title. Add it inside <head> with a <link> tag.",
+     "code": "<link rel=\"icon\" href=\"logo.png\">",
+     "extra": true
+    },
+    {
+     "id": "bwd-u2-59",
+     "q": "What is W3C?",
+     "a": "World Wide Web Consortium. It makes the standards of the web, like HTML and CSS. Tim Berners-Lee started it in 1994.",
+     "extra": true
     }
    ]
   },
@@ -680,6 +767,27 @@
      "a": "placeholder is a grey hint that disappears when the user types. It is not sent.\nvalue is the actual starting value, and it is sent with the form."
     },
     {
+     "id": "bwd-u3-56",
+     "imp": true,
+     "q": "Why is the name attribute needed in a form input?",
+     "a": "It gives the field a name. When the form is submitted, the data goes as name=value pairs. A field without a name is not sent to the server.",
+     "code": "<input type=\"text\" name=\"username\">",
+     "f": "id vs name in a form input?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u3-57",
+     "q": "id vs name in a form input?",
+     "a": "id is unique in the page and is used by CSS, JavaScript and <label for>.\nname is used to send the field's data to the server. All radio buttons of one group have the same name.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u3-58",
+     "q": "<button> vs <input type=\"submit\">?",
+     "a": "Both can submit a form. <input type=\"submit\"> is an empty tag and shows only the text in value.\n<button> has a closing tag, so it can hold text, an icon or an image. Inside a form, its default type is submit.",
+     "extra": true
+    },
+    {
      "id": "bwd-u3-26",
      "q": "What does the required attribute do?",
      "a": "The field must be filled before the form can be submitted. Otherwise the browser shows a message."
@@ -713,6 +821,13 @@
      "q": "How do you make a drop-down list?",
      "a": "With <select>, and each choice is an <option>.\nAttributes: name, multiple (pick many), size (how many are visible), required, disabled and autofocus. selected on an option makes it the default.",
      "code": "<select name=\"city\">\n  <option>Rajkot</option>\n  <option selected>Pune</option>\n</select>"
+    },
+    {
+     "id": "bwd-u3-59",
+     "q": "How do you select many options in a drop-down, or one by default?",
+     "a": "Add the multiple attribute to <select>; the user holds Ctrl to pick more than one. Add selected to an <option> to choose it by default.",
+     "code": "<select name=\"city\" multiple>\n  <option selected>Surat</option>\n  <option>Pune</option>\n</select>",
+     "extra": true
     },
     {
      "id": "bwd-u3-32",
@@ -1060,6 +1175,288 @@
      "id": "bwd-u4-35",
      "q": "What does a negative animation-delay do?",
      "a": "The animation starts at once, as if it had already been playing for that much time."
+    },
+    {
+     "id": "bwd-u4-49",
+     "q": "What is the extension of a CSS file?",
+     "a": ".css. An external CSS file is linked inside <head> with the <link> tag.",
+     "code": "<link rel=\"stylesheet\" href=\"style.css\">",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-50",
+     "write": true,
+     "q": "How do you write a comment in CSS? Write one.",
+     "a": "Between /* and */. It can be on one line or many lines. CSS has no // comment.",
+     "code": "/* This is a comment */",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-51",
+     "q": "What is the universal selector?",
+     "a": "* selects every element on the page. It is used to reset margin and padding.",
+     "code": "* {\n  margin: 0;\n  padding: 0;\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-52",
+     "imp": true,
+     "q": "What is specificity in CSS?",
+     "a": "It decides which rule wins when two rules style the same element.\nStrongest first: inline style > id selector > class, attribute and pseudo-class > element selector.\nIf both are equal, the rule written later wins.",
+     "f": "What does !important do?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-53",
+     "q": "What does !important do?",
+     "a": "It makes a declaration win over all normal rules, even inline style. Use it rarely, because it makes the CSS hard to change.",
+     "code": "p { color: red !important; }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-54",
+     "imp": true,
+     "q": "What is the display property? Name its values.",
+     "a": "It decides how an element is shown in the layout.\n1. block: full width, starts on a new line\n2. inline: only as wide as its content, stays in the line; width and height do not work\n3. inline-block: stays in the line, but width and height work\n4. none: hides the element and removes its space\n5. flex and grid: for layouts",
+     "f": "display: none vs visibility: hidden?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-55",
+     "imp": true,
+     "q": "display: none vs visibility: hidden?",
+     "a": "display: none hides the element and removes its space, so the elements after it move up.\nvisibility: hidden hides the element, but its space stays empty.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-56",
+     "imp": true,
+     "q": "What is the position property? Name its values.",
+     "a": "1. static: the default, normal flow\n2. relative: moved from its normal place with top or left; its old space stays\n3. absolute: placed inside the nearest positioned parent and taken out of the flow\n4. fixed: stays at the same place on the screen while scrolling\n5. sticky: normal until you scroll to a point, then it sticks",
+     "f": "Relative vs absolute position?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-57",
+     "q": "Relative vs absolute position?",
+     "a": "relative moves the element from where it would normally be, and the space it left stays.\nabsolute takes the element out of the flow and places it inside the nearest parent that has a position (relative, absolute or fixed). If there is none, it uses the page.",
+     "code": ".card { position: relative; }\n.badge { position: absolute; top: 0; right: 0; }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-58",
+     "q": "What is z-index?",
+     "a": "It decides which element comes on top when elements overlap. A higher value comes in front. It works only on positioned elements, not on static ones.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-59",
+     "q": "What is float? What does clear do?",
+     "a": "float: left or right pushes an element to that side, and text wraps around it, like an image in a newspaper.\nclear: both stops an element from sitting next to floated elements, so it starts below them.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-60",
+     "imp": true,
+     "q": "What is Flexbox?",
+     "a": "A CSS layout that arranges items in one row or one column. Write display: flex on the parent, and its children become flex items.\nMain properties: flex-direction, justify-content, align-items, flex-wrap and gap.",
+     "code": ".row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}",
+     "f": "justify-content vs align-items?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-61",
+     "q": "justify-content vs align-items?",
+     "a": "justify-content aligns items on the main axis (left to right in a row): flex-start, center, flex-end, space-between, space-around.\nalign-items aligns them on the cross axis (top to bottom in a row): stretch, center, flex-start, flex-end.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-62",
+     "q": "What is CSS Grid?",
+     "a": "A two-dimensional layout: rows and columns together. Write display: grid on the parent and set the columns with grid-template-columns.",
+     "code": ".gallery {\n  display: grid;\n  grid-template-columns: 1fr 1fr 1fr;\n  gap: 10px;\n}",
+     "f": "Flexbox vs Grid?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-63",
+     "q": "Flexbox vs Grid?",
+     "a": "Flexbox is one-dimensional: one row or one column, like a navbar.\nGrid is two-dimensional: rows and columns together, like a photo gallery or a full page layout.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-64",
+     "imp": true,
+     "q": "What are the units in CSS?",
+     "a": "Absolute: px, pt, cm, mm, in. px is used the most.\nRelative: % (of the parent), em (of the parent's font size), rem (of the root <html> font size), vw and vh (1% of the screen width and height).",
+     "f": "em vs rem?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-65",
+     "q": "em vs rem?",
+     "a": "em is relative to the parent's font size, so it keeps growing when elements are nested.\nrem is relative to the root <html> font size, so it is the same everywhere. The default root size is 16px, so 1rem = 16px.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-66",
+     "write": true,
+     "imp": true,
+     "q": "What is a media query? Write one.",
+     "a": "It applies CSS only when a condition is true, mostly the screen width. It is used to make a page responsive for mobile.",
+     "code": "@media (max-width: 600px) {\n  body { font-size: 14px; }\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-67",
+     "q": "What is the overflow property?",
+     "a": "It says what happens when the content is bigger than its box.\nvisible (default): spills out\nhidden: cut off\nscroll: always shows scrollbars\nauto: shows scrollbars only when needed",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-68",
+     "q": "Name the font properties in CSS.",
+     "a": "font-family: the font name, like Arial\nfont-size: like 16px\nfont-weight: thickness, like bold or 700\nfont-style: normal or italic\nfont: shorthand for all of them",
+     "code": "p { font: italic bold 16px Arial, sans-serif; }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-69",
+     "q": "Name some text properties in CSS.",
+     "a": "color, text-align (left, right, center, justify), text-decoration (underline, none), text-transform (uppercase, lowercase, capitalize), line-height, letter-spacing, word-spacing and text-indent.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-70",
+     "write": true,
+     "q": "How do you remove the underline from a link? Write it.",
+     "a": "Use text-decoration: none on the a tag.",
+     "code": "a {\n  text-decoration: none;\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-71",
+     "q": "What are the link pseudo-classes?",
+     "a": ":link (not visited yet), :visited, :hover (mouse over it) and :active (while clicking). Write them in this order (LVHA), or some of them will not work.",
+     "code": "a:link { color: blue; }\na:visited { color: purple; }\na:hover { color: red; }\na:active { color: green; }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-72",
+     "q": "Name the background properties.",
+     "a": "background-color, background-image, background-repeat (repeat, no-repeat, repeat-x, repeat-y), background-position, background-size and background-attachment (fixed stops it from scrolling). background is the shorthand.",
+     "code": "body {\n  background: url(\"bg.jpg\") no-repeat center / cover;\n}",
+     "f": "background-size: cover vs contain?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-73",
+     "q": "background-size: cover vs contain?",
+     "a": "cover fills the whole box; part of the image may be cut off.\ncontain shows the whole image inside the box; some empty space may be left.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-74",
+     "q": "What is box-sizing: border-box?",
+     "a": "By default (content-box), width is only the content, so padding and border make the box bigger.\nWith border-box, width includes padding and border, so the box stays the size you gave.",
+     "code": "* { box-sizing: border-box; }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-75",
+     "q": "What is border-radius? How do you make a circle?",
+     "a": "It rounds the corners of a box. For a circle, give equal width and height and border-radius: 50%.",
+     "code": ".circle {\n  width: 100px;\n  height: 100px;\n  border-radius: 50%;\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-76",
+     "q": "What is the opacity property?",
+     "a": "It sets how see-through an element is, from 0 (invisible) to 1 (solid). It affects the children too. To make only the background see-through, use an rgba colour.",
+     "code": ".box { opacity: 0.5; }\n.bg { background: rgba(0, 0, 0, 0.5); }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-77",
+     "imp": true,
+     "q": "What is a CSS transition?",
+     "a": "It changes a property smoothly over time instead of all at once, usually on :hover.\nYou give the property, the duration, the timing function and the delay.",
+     "code": "button {\n  transition: background-color 0.3s ease;\n}\nbutton:hover {\n  background-color: green;\n}",
+     "f": "Transition vs animation?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-78",
+     "q": "Transition vs animation?",
+     "a": "A transition needs a trigger like hover and goes from one state to one other state.\nAn animation uses @keyframes, can have many steps, can start by itself and can repeat.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-79",
+     "q": "What is the transform property?",
+     "a": "It moves, rotates, scales or skews an element without disturbing the layout around it.\nFunctions: translate(x, y), rotate(45deg), scale(1.5), skew(10deg).",
+     "code": ".card:hover { transform: scale(1.1); }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-80",
+     "imp": true,
+     "q": "How do you center a div?",
+     "a": "1. Horizontally: give it a width and margin: 0 auto\n2. Both ways: on the parent, display: flex; justify-content: center; align-items: center\n3. Text inside a box: text-align: center",
+     "code": ".parent {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 100vh;\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-81",
+     "imp": true,
+     "q": "What is the order of values in the margin shorthand?",
+     "a": "Clockwise from the top: top, right, bottom, left.\nmargin: 10px; sets all four sides.\nmargin: 10px 20px; sets top and bottom to 10, left and right to 20.\npadding uses the same order.",
+     "code": "margin: 10px 20px 30px 40px;\n/* top right bottom left */",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-82",
+     "q": "What is inheritance in CSS?",
+     "a": "Some properties set on a parent pass down to its children, like color, font and text-align. Others do not, like margin, padding, border and width. The value inherit makes a property take the parent's value.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-83",
+     "q": "What are CSS variables?",
+     "a": "Custom properties that store a value once so it can be used many times. Declare one with -- and use it with var().",
+     "code": ":root {\n  --main-color: #0066cc;\n}\nh1 {\n  color: var(--main-color);\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-84",
+     "q": "How do you style a table with CSS?",
+     "a": "Give a border to table, th and td, and use border-collapse: collapse to join the double borders into one. Add padding to the cells, and use tr:nth-child(even) for striped rows.",
+     "code": "table, th, td {\n  border: 1px solid black;\n  border-collapse: collapse;\n}\ntr:nth-child(even) { background: #eee; }",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-85",
+     "q": "Outline vs border?",
+     "a": "A border is part of the box model and takes space.\nAn outline is drawn outside the border, takes no space, and cannot be set for each side separately. Browsers show an outline on a focused input.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-86",
+     "q": "What is the list-style-type property?",
+     "a": "It sets the bullet or number of a list: disc, circle or square for ul; decimal, lower-alpha or upper-roman for ol. none removes them, which is done for navbars.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-87",
+     "q": "What is the cursor property?",
+     "a": "It changes the mouse pointer over an element: pointer (hand), default, text, move, not-allowed and wait.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u4-88",
+     "q": "width vs max-width?",
+     "a": "width fixes the size, so on a small screen the box can overflow.\nmax-width sets the largest size, but the box can shrink on small screens. That is why images get max-width: 100%.",
+     "extra": true
     },
     {
      "id": "bwd-u4-36",
@@ -1420,6 +1817,154 @@
      "extra": true
     },
     {
+     "id": "bwd-u5-52",
+     "imp": true,
+     "q": "What is console.log()?",
+     "a": "It prints a message or value in the browser console (open it with F12). It is used for testing and finding bugs; the user does not see it on the page.",
+     "f": "document.write() vs alert() vs console.log()?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-53",
+     "q": "document.write() vs alert() vs console.log()?",
+     "a": "document.write() writes into the page itself.\nalert() shows a popup box with an OK button.\nconsole.log() prints in the console, for the developer.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-54",
+     "write": true,
+     "imp": true,
+     "q": "What is getElementById()? Write an example.",
+     "a": "A DOM method that finds an element by its id, so JavaScript can read or change it.",
+     "code": "let h = document.getElementById(\"title\");\nh.innerHTML = \"Welcome\";",
+     "f": "innerHTML vs innerText?",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-55",
+     "imp": true,
+     "q": "innerHTML vs innerText?",
+     "a": "innerHTML reads or sets the content with HTML tags, so the tags work.\ninnerText reads or sets only the text; tags are shown as plain text.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-56",
+     "q": "What is querySelector()?",
+     "a": "It finds the first element that matches a CSS selector, like #id, .class or p. querySelectorAll() returns all the matching elements.",
+     "code": "document.querySelector(\".box\");\ndocument.querySelectorAll(\"li\");",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-57",
+     "q": "How do you change CSS with JavaScript?",
+     "a": "Use element.style with the property name in camelCase, or add a class with classList.",
+     "code": "let box = document.getElementById(\"box\");\nbox.style.backgroundColor = \"red\";\nbox.classList.add(\"active\");",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-58",
+     "imp": true,
+     "q": "How do you get the value of a text box in JavaScript?",
+     "a": "Read the value property of the input element.",
+     "code": "let name = document.getElementById(\"name\").value;",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-59",
+     "q": "What is an object in JavaScript?",
+     "a": "A collection of key: value pairs written in curly braces. A value is read with a dot.",
+     "code": "let student = { name: \"Ravi\", age: 18 };\ndocument.write(student.name);",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-60",
+     "q": "What does typeof do?",
+     "a": "It gives the data type of a value as a string: typeof 10 is \"number\", typeof \"hi\" is \"string\", typeof true is \"boolean\". typeof null gives \"object\", which is an old bug in JavaScript.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-61",
+     "q": "What is a template literal?",
+     "a": "A string written in backticks. Variables go inside ${ }, and the string can be on many lines.",
+     "code": "let name = \"Ravi\";\nconsole.log(`Hello ${name}`);",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-62",
+     "imp": true,
+     "q": "What is the ternary operator?",
+     "a": "A short if-else in one line: condition ? value if true : value if false.",
+     "code": "let result = marks >= 35 ? \"Pass\" : \"Fail\";",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-63",
+     "q": "i++ vs ++i?",
+     "a": "Both add 1. i++ (post-increment) gives the old value first, then adds 1.\n++i (pre-increment) adds 1 first, then gives the new value.",
+     "code": "let i = 5;\nlet a = i++; // a = 5, i = 6\nlet b = ++i; // b = 7, i = 7",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-64",
+     "q": "What is the return statement?",
+     "a": "It sends a value back from a function to the place where it was called, and stops the function.",
+     "code": "function add(a, b) {\n  return a + b;\n}\nlet sum = add(2, 3); // 5",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-65",
+     "q": "What is an arrow function?",
+     "a": "A shorter way to write a function, with =>. If the body is one expression, its value is returned without writing return.",
+     "code": "const square = (n) => n * n;",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-66",
+     "q": "What is addEventListener()?",
+     "a": "It attaches a function to an event of an element, without writing onclick in the HTML. One element can have many listeners.",
+     "code": "btn.addEventListener(\"click\", function () {\n  alert(\"Clicked\");\n});",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-67",
+     "q": "setTimeout vs setInterval?",
+     "a": "setTimeout runs a function once, after the given milliseconds.\nsetInterval runs it again and again after every interval, until clearInterval stops it.",
+     "code": "setTimeout(show, 2000);  // once, after 2 s\nsetInterval(show, 1000); // every 1 s",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-68",
+     "q": "What are truthy and falsy values?",
+     "a": "In an if condition, every value counts as true or false. Falsy values: false, 0, \"\" (empty string), null, undefined and NaN. Everything else is truthy.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-69",
+     "q": "What is hoisting?",
+     "a": "Before running, JavaScript moves declarations to the top. So a var can be used before its line (it gives undefined), and a function declaration can be called before it is written. let and const cannot be used before their line.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-70",
+     "q": "How do you stop a form from submitting when the data is wrong?",
+     "a": "Return false from the validation function in onsubmit, or call event.preventDefault().",
+     "code": "<form onsubmit=\"return validate()\">\n\nfunction validate() {\n  if (document.getElementById(\"name\").value == \"\") {\n    alert(\"Enter name\");\n    return false;\n  }\n  return true;\n}",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-71",
+     "q": "What is JSON?",
+     "a": "JavaScript Object Notation. A text format to store and send data as key-value pairs. JSON.stringify() turns an object into text, and JSON.parse() turns the text back into an object.",
+     "extra": true
+    },
+    {
+     "id": "bwd-u5-72",
+     "q": "What is the length property?",
+     "a": "It gives the number of items in an array, or the number of characters in a string.",
+     "code": "\"Hello\".length        // 5\n[10, 20, 30].length   // 3",
+     "extra": true
+    },
+    {
      "id": "bwd-u5-48",
      "imp": true,
      "q": "What are the steps to publish a website?",
@@ -1447,6 +1992,7 @@
   "Pehle 1 line mein definition bolo, phir 1 chhota example do. Lamba mat kheencho.",
   "Tag ka sawaal aaye to: tag ka naam + kya karta hai + ek example. Jaise \"<a href> link banata hai\".",
   "Difference wale sawaal (HTTP/HTTPS, GET/POST, id/class, Canvas/SVG) mein dono ke 2 point bolo.",
+  "CSS ke sawaal mein property ka naam + uski 2-3 values bolo, jaise \"position: relative, absolute, fixed\".",
   "Full forms pakke rakho: HTML, CSS, URL, DNS, HTTP, FTP, SMTP, TCP/IP, SVG, CDN, DOM.",
   "Practical file ka program poochhe to poora code nahi, steps bolo: \"form banaya, input type email, required lagaya\".",
   "Nahi aata to seedha bolo \"Sir, yeh yaad nahi aa raha\". Galat guess se behtar hai."
