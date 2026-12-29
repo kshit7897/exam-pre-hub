@@ -1,6 +1,5 @@
 export type SearchItem = {
   id: string;
-  topic: string;
   q: string;
   options: string[];
   answer: number;
@@ -33,13 +32,30 @@ function has(text: string, word: string) {
   return word.length >= 4 && (text.includes(word) || text.replace(/ /g, "").includes(word));
 }
 
-// Searches the question text only (not options or explanation). Every word must match. If nothing matches fully (e.g. a pasted, reworded question), closest matches are returned.
+// Words that count in a query (filler words are dropped unless there is nothing else).
+function searchWords(query: string): string[] {
+  const all = normalize(query).trim().split(" ").filter(Boolean);
+  const useful = all.filter((w) => !STOP.has(w));
+  return [...new Set(useful.length ? useful : all)];
+}
+
+// Regex (one capture group) that finds the query words in the original question, for highlighting.
+export function highlightPattern(query: string): RegExp | null {
+  const words = searchWords(query).sort((a, b) => b.length - a.length);
+  if (!words.length) return null;
+  const parts = words.map((w) => {
+    const chars = [...w].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return w.length >= 4 ? chars.join("[\\s\\-–—_/]*") : `(?<![\\p{L}\\p{N}])${chars.join("")}`;
+  });
+  return new RegExp(`(${parts.join("|")})`, "giu");
+}
+
+// Searches the question text only (not options or explanation). Exact phrase matches come first,
+// the rest stay in list order. If no question has every word (e.g. a reworded paste), the closest are returned.
 export function searchMcq(index: IndexedItem[], query: string): { items: IndexedItem[]; partial: boolean } {
   const phrase = normalize(query).trim();
-  if (!phrase) return { items: index, partial: false };
-  const all = phrase.split(" ");
-  const useful = all.filter((w) => !STOP.has(w));
-  const words = [...new Set(useful.length ? useful : all)];
+  if (!phrase) return { items: [], partial: false };
+  const words = searchWords(query);
 
   const scored = index.map((item) => {
     let hits = 0;

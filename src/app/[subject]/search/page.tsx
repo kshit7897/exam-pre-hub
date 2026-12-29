@@ -24,7 +24,6 @@ async function SearchLoader({ params }: { params: Promise<{ subject: string }> }
   const items = subject.units.flatMap((u) =>
     u.mcq.map((q) => ({
       id: q.id,
-      topic: u.topics.find((t) => t.id === q.topic)?.title ?? "",
       q: q.q,
       options: q.options,
       answer: q.answer,
