@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BookOpen, ChevronLeft, ChevronRight, ClipboardCheck, HelpCircle, Layers, ListChecks, PenLine, ShieldCheck } from "lucide-react";
+import { BookOpen, ChevronLeft, ChevronRight, ClipboardCheck, HelpCircle, Layers, ListChecks, PenLine, Search, ShieldCheck } from "lucide-react";
 import { getSubject, subjects, countQuestions } from "@/lib/subjects";
 import { colorAt, iconAt } from "@/lib/unitStyle";
 import ProgressSummary from "@/components/ProgressSummary";
@@ -29,6 +29,7 @@ async function SubjectLoader({ params }: { params: Promise<{ subject: string }> 
 
   // Everything a student does for this subject, in one place.
   const options = [
+    { href: `/${subject.id}/search`, title: "MCQ search", text: `${totals.mcq} MCQ, answer ke saath`, icon: Search, c: colorAt(2) },
     { href: "#units", title: "Notes padho", text: `${subject.units.length} units, poore notes`, icon: BookOpen, c: colorAt(0) },
     { href: `/${subject.id}/revision`, title: "Quick revision", text: "Har topic ke summary points", icon: Layers, c: colorAt(1) },
     { href: `/${subject.id}/practice`, title: "Practice", text: "MCQ, hint ke saath", icon: PenLine, c: colorAt(2) },
