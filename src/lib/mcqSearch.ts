@@ -7,7 +7,7 @@ export type SearchItem = {
   explanation: string;
 };
 
-export type IndexedItem = SearchItem & { qText: string; answerText: string; allText: string };
+export type IndexedItem = SearchItem & { qText: string };
 
 const STOP = new Set("a an the is are was of in on to for and or by with which what who how does do as at it its be from that this ka ki ke kya hai".split(" "));
 
@@ -24,12 +24,7 @@ function normalize(s: string) {
 }
 
 export function buildIndex(items: SearchItem[]): IndexedItem[] {
-  return items.map((it) => ({
-    ...it,
-    qText: normalize(it.q),
-    answerText: normalize(it.options[it.answer]),
-    allText: normalize([it.q, ...it.options, it.topic, it.explanation].join(" ")),
-  }));
+  return items.map((it) => ({ ...it, qText: normalize(it.q) }));
 }
 
 // Short words must start a word ("ram" should not match "program"); long ones match anywhere, even across spaces ("flipflop").
@@ -38,7 +33,7 @@ function has(text: string, word: string) {
   return word.length >= 4 && (text.includes(word) || text.replace(/ /g, "").includes(word));
 }
 
-// Every word must match. If nothing matches fully (e.g. a pasted, reworded question), closest matches are returned.
+// Searches the question text only (not options or explanation). Every word must match. If nothing matches fully (e.g. a pasted, reworded question), closest matches are returned.
 export function searchMcq(index: IndexedItem[], query: string): { items: IndexedItem[]; partial: boolean } {
   const phrase = normalize(query).trim();
   if (!phrase) return { items: index, partial: false };
@@ -48,11 +43,9 @@ export function searchMcq(index: IndexedItem[], query: string): { items: Indexed
 
   const scored = index.map((item) => {
     let hits = 0;
-    let score = item.qText.includes(` ${phrase}`) ? 100 : 0;
+    const score = item.qText.includes(` ${phrase}`) ? 100 : 0;
     for (const w of words) {
-      if (!has(item.allText, w)) continue;
-      hits++;
-      score += has(item.qText, w) ? 5 : has(item.answerText, w) ? 3 : 1;
+      if (has(item.qText, w)) hits++;
     }
     return { item, hits, score };
   });
