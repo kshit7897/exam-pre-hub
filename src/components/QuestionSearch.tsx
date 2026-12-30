@@ -2,18 +2,18 @@
 
 import { memo, useMemo, useRef, useState } from "react";
 import { Check, ChevronDown, ChevronUp, Search, X } from "lucide-react";
-import { buildIndex, highlightPattern, searchMcq, type SearchItem } from "@/lib/mcqSearch";
+import { buildIndex, highlightPattern, searchQuestions, type McqItem, type SearchItem } from "@/lib/questionSearch";
 
-// Full MCQ list with a find box that works like Ctrl+F: the list never changes,
+// Full question list (MCQ or short answers) with a find box that works like Ctrl+F: the list never changes,
 // Enter jumps to the next matching question and Shift+Enter to the previous one.
-export default function McqSearch({ items }: { items: SearchItem[] }) {
+export default function QuestionSearch({ items, unit }: { items: SearchItem[]; unit: string }) {
   const [query, setQuery] = useState("");
   const [current, setCurrent] = useState(-1); // position in the matches, -1 = not jumped yet
   const input = useRef<HTMLInputElement>(null);
   const list = useRef<HTMLOListElement>(null);
 
   const index = useMemo(() => buildIndex(items), [items]);
-  const { items: matches, partial } = useMemo(() => searchMcq(index, query), [index, query]);
+  const { items: matches, partial } = useMemo(() => searchQuestions(index, query), [index, query]);
   const matchIds = useMemo(() => new Set(matches.map((m) => m.id)), [matches]);
   const pattern = useMemo(() => highlightPattern(query), [query]);
   const activeId = matches[current]?.id;
@@ -32,7 +32,7 @@ export default function McqSearch({ items }: { items: SearchItem[] }) {
   }
 
   const status = !query.trim()
-    ? `${items.length} MCQ`
+    ? `${items.length} ${unit}`
     : !matches.length
       ? "Kuch nahi mila"
       : current >= 0
@@ -114,9 +114,18 @@ const Row = memo(function Row({
       aria-current={active || undefined}
       className={`card scroll-mt-44 p-4 ${active ? "!border-[var(--accent)] outline outline-1 outline-[var(--accent)]" : ""}`}
     >
+      {"tag" in item && item.tag && <span className="chip chip-accent mb-2">{item.tag}</span>}
       <p className="font-bold leading-snug">
         {number}. {pattern ? <Highlighted text={item.q} pattern={pattern} /> : item.q}
       </p>
+      {"options" in item ? <McqAnswer item={item} /> : <p className="mt-3 whitespace-pre-line leading-relaxed">{item.text}</p>}
+    </li>
+  );
+});
+
+function McqAnswer({ item }: { item: McqItem }) {
+  return (
+    <>
       <ul className="mt-3 grid gap-1.5 sm:grid-cols-2">
         {item.options.map((o, n) => (
           <li
@@ -132,9 +141,9 @@ const Row = memo(function Row({
         ))}
       </ul>
       {item.explanation && <p className="mt-2 text-sm leading-relaxed text-[var(--muted)]">{item.explanation}</p>}
-    </li>
+    </>
   );
-});
+}
 
 // split() with one capture group puts the matched text at odd positions.
 function Highlighted({ text, pattern }: { text: string; pattern: RegExp }) {

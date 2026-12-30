@@ -1,0 +1,267 @@
+[
+  {
+    "id": "aoc-sample-01",
+    "q": "What is meant by a digital computer? Explain its essential components and their functions.",
+    "answer": "A digital computer is an electronic device that accepts data, processes it in binary form (0 and 1) as per instructions, and gives output.\nComponents:\n• Input unit: accepts data and converts it into machine-readable form (keyboard, mouse).\n• CPU: the brain of the computer. ALU does calculations and comparisons, Control Unit directs all operations.\n• Memory unit: stores data, instructions and results (primary and secondary).\n• Output unit: converts results into human-readable form (monitor, printer)."
+  },
+  {
+    "id": "aoc-sample-02",
+    "q": "Name five commonly used input devices and describe how each device operates.",
+    "answer": "• Keyboard: pressing a key sends its character code to the computer.\n• Mouse: senses hand movement and clicks, and moves the pointer on the screen.\n• Scanner: passes light over a paper and converts the image or text into digital form.\n• Barcode reader: reads black and white bars using reflected light and converts them into a code.\n• Microphone: converts sound waves into electrical signals, which are then stored as digital data."
+  },
+  {
+    "id": "aoc-sample-03",
+    "q": "Discuss the responsibilities of the Arithmetic Logic Unit (ALU) in processing data.",
+    "answer": "The ALU is the part of the CPU where actual data processing takes place.\n• Arithmetic operations: addition, subtraction, multiplication, division.\n• Logical operations: AND, OR, NOT.\n• Comparisons: equal to, greater than, less than.\nIt takes data from memory or registers, processes it, and sends the result back to be stored."
+  },
+  {
+    "id": "aoc-sample-04",
+    "q": "Explain how the Memory Unit (MU) supports the functioning of a computer system.",
+    "answer": "The memory unit stores everything the computer needs for processing.\n• Stores data and instructions before processing starts.\n• Stores intermediate results during processing.\n• Stores final results until they are sent to the output unit or saved permanently.\nTypes: primary memory (RAM, ROM), directly accessed by the CPU, and secondary memory (hard disk), used for permanent storage."
+  },
+  {
+    "id": "aoc-sample-05",
+    "q": "Convert the decimal value 195 into its binary equivalent.",
+    "answer": "Divide by 2 and note the remainders:\n195 ÷ 2 = 97, remainder 1\n97 ÷ 2 = 48, remainder 1\n48 ÷ 2 = 24, remainder 0\n24 ÷ 2 = 12, remainder 0\n12 ÷ 2 = 6, remainder 0\n6 ÷ 2 = 3, remainder 0\n3 ÷ 2 = 1, remainder 1\n1 ÷ 2 = 0, remainder 1\nRead from bottom to top: (195)₁₀ = (11000011)₂"
+  },
+  {
+    "id": "aoc-sample-06",
+    "q": "Find the decimal equivalent of the binary number 111010111.",
+    "answer": "Place values: 256 128 64 32 16 8 4 2 1\nBits: 1 1 1 0 1 0 1 1 1\n= 256 + 128 + 64 + 16 + 4 + 2 + 1\n= 471\n(111010111)₂ = (471)₁₀"
+  },
+  {
+    "id": "aoc-sample-07",
+    "q": "Perform the multiplication of the binary numbers 10110 and 111.",
+    "answer": "10110 × 1 = 10110\n10110 × 1 (shift 1) = 101100\n10110 × 1 (shift 2) = 1011000\nAdd: 10110 + 101100 + 1011000 = 10011010\nAnswer: (10011010)₂. Check: 22 × 7 = 154."
+  },
+  {
+    "id": "aoc-sample-08",
+    "q": "Divide the binary number 1101011 by 100 and determine the quotient.",
+    "answer": "Dividing by 100 (4) shifts the number right by 2 bits: 11010 | 11\nQuotient = 11010, Remainder = 11\nWith binary point: 11010.11\nCheck: 107 ÷ 4 = 26, remainder 3."
+  },
+  {
+    "id": "aoc-sample-09",
+    "q": "What roles do sign bits and parity bits perform in binary data representation?",
+    "answer": "Sign bit: the leftmost bit (MSB) of a signed number. It shows whether the number is positive (0) or negative (1).\nParity bit: an extra bit added to data to make the total number of 1s even or odd. It is used to detect errors during transmission."
+  },
+  {
+    "id": "aoc-sample-10",
+    "q": "Explain the terms mantissa and exponent with reference to floating-point representation.",
+    "answer": "A floating-point number is written as: Number = m × r^e\n• Mantissa (m): the part that holds the significant digits of the number.\n• Exponent (e): the power of the radix (r). It tells the position of the point.\nExample: 1,200,000 = 0.12 × 10^7. Here mantissa = 0.12, radix = 10, exponent = 7."
+  },
+  {
+    "id": "aoc-sample-11",
+    "q": "Explain the functional differences between the Control Unit (CU) and Memory Unit (MU).",
+    "answer": "Control Unit:\n• Directs and controls all operations of the computer.\n• Decodes instructions and sends control signals.\n• It is a part of the CPU and does not store user data.\nMemory Unit:\n• Stores data, instructions, intermediate results and final results.\n• Supplies data and instructions to the CPU when needed.\n• Measured in bytes, KB, MB, GB (e.g. RAM, ROM, hard disk)."
+  },
+  {
+    "id": "aoc-sample-12",
+    "q": "Calculate the result of subtracting 11110001 from 1010100 using binary subtraction.",
+    "answer": "1010100 − 11110001 (84 − 241), so the answer is negative.\nSubtract the smaller number from the larger one:\n11110001 − 01010100 = 10011101\nPut the minus sign: Answer = −(10011101)₂ = −157"
+  },
+  {
+    "id": "aoc-sample-13",
+    "q": "Find the sum of the binary numbers 1001011 and 1110011.",
+    "answer": "  1001011 (75)\n+ 1110011 (115)\n= 10111110 (190)\nAnswer: (10111110)₂"
+  },
+  {
+    "id": "aoc-sample-14",
+    "q": "How do even parity and odd parity differ? Explain both concepts.",
+    "answer": "Even parity: the parity bit is chosen so that the total number of 1s is even.\nExample: 1011 has three 1s, so parity bit = 1, message = 11011.\nOdd parity: the parity bit is chosen so that the total number of 1s is odd.\nExample: 1011 already has three 1s, so parity bit = 0, message = 01011.\nBoth are used to detect single-bit errors in transmission."
+  },
+  {
+    "id": "aoc-sample-15",
+    "q": "Discuss any five major properties that distinguish digital computers.",
+    "answer": "• Speed: performs millions of instructions per second.\n• Accuracy: gives almost 100% correct results if input and instructions are correct.\n• Diligence: never gets tired or bored.\n• Versatility: used in education, business, healthcare, engineering etc.\n• Storage: can store a large amount of data and recall it quickly.\nAlso: works automatically, and has no IQ of its own."
+  },
+  {
+    "id": "aoc-sample-16",
+    "q": "Explain the distinction between hardware and software with relevant examples.",
+    "answer": "Hardware:\n• Physical parts of the computer that can be seen and touched.\n• Wears out with time.\n• Examples: keyboard, monitor, CPU, hard disk.\nSoftware:\n• Set of programs and instructions that tell the hardware what to do. It cannot be touched.\n• Does not wear out, but can have bugs.\n• Examples: Windows, MS Word, web browser."
+  },
+  {
+    "id": "aoc-sample-17",
+    "q": "Compare fixed-point and floating-point number systems based on their representation methods.",
+    "answer": "Fixed-point:\n• The position of the point is fixed, with fixed bits for integer and fraction parts.\n• Format: Sign | Integer | Fraction\n• Limited range, simple hardware, faster.\n• Example: 5.5 = 0101.1000\nFloating-point:\n• The point can move. Number is stored as m × r^e.\n• Format: Sign | Mantissa | Exponent\n• Very large range, needs more bits, slower.\n• Example: 1,200,000 = 0.12 × 10^7"
+  },
+  {
+    "id": "aoc-sample-18",
+    "q": "State any four basic postulates of Boolean algebra.",
+    "answer": "1. Identity: X + 0 = X and X . 1 = X\n2. Complement: X + X' = 1 and X . X' = 0\n3. Commutative: X + Y = Y + X and X . Y = Y . X\n4. Distributive: X . (Y + Z) = XY + XZ and X + YZ = (X + Y)(X + Z)"
+  },
+  {
+    "id": "aoc-sample-19",
+    "q": "Name the different categories of logic gates and explain their functions.",
+    "answer": "Basic gates:\n• AND: output 1 only when all inputs are 1 (Y = A.B)\n• OR: output 1 when any input is 1 (Y = A + B)\n• NOT: gives the complement of the input (Y = A')\nUniversal gates (any circuit can be made from them):\n• NAND: complement of AND, Y = (A.B)'\n• NOR: complement of OR, Y = (A + B)'\nSpecial gates:\n• EX-OR: output 1 when the inputs are different\n• EX-NOR: output 1 when the inputs are same"
+  },
+  {
+    "id": "aoc-sample-20",
+    "q": "Apply Boolean algebra principles to reduce the expression C' + BC' + ABC' (C' means C bar).",
+    "answer": "F = C' + BC' + ABC'\n= C'(1 + B + AB)   [take C' common]\n= C' . 1   [1 + X = 1]\n= C'\nAnswer: C' (C bar)"
+  },
+  {
+    "id": "aoc-sample-21",
+    "q": "Explain the logical operation of EX-OR and EX-NOR gates using truth tables and Boolean expressions.",
+    "answer": "EX-OR: output is 1 when the inputs are different. Y = A ⊕ B = A'B + AB'\nEX-NOR: output is 1 when the inputs are same. Y = (A ⊕ B)' = AB + A'B'\nTruth table (A B → EX-OR, EX-NOR):\n0 0 → 0, 1\n0 1 → 1, 0\n1 0 → 1, 0\n1 1 → 0, 1"
+  },
+  {
+    "id": "aoc-sample-22",
+    "q": "How do AND, NAND, and NOT gates differ in their logical behaviour? Illustrate with truth tables.",
+    "answer": "AND: output 1 only when all inputs are 1. Y = A.B\nNAND: output 0 only when all inputs are 1 (opposite of AND). Y = (A.B)'\nTruth table (A B → AND, NAND):\n0 0 → 0, 1\n0 1 → 0, 1\n1 0 → 0, 1\n1 1 → 1, 0\nNOT: has a single input and gives its complement. Y = A'\nTruth table (A → Y): 0 → 1, 1 → 0"
+  },
+  {
+    "id": "aoc-sample-23",
+    "q": "Identify the prohibited input combination of an SR flip-flop and explain why it is invalid.",
+    "answer": "Prohibited input: S = 1 and R = 1.\nReason: S = 1 tries to set the output (Q = 1) and R = 1 tries to reset it (Q = 0) at the same time. Both Q and Q' become equal, which breaks the rule that they must be opposite. When the inputs go back to 0, the next state cannot be predicted. So this state is invalid (forbidden)."
+  },
+  {
+    "id": "aoc-sample-24",
+    "q": "Name the logic gates used for designing a T flip-flop.",
+    "answer": "A T flip-flop uses AND gates and NOR gates: two AND gates at the input and two cross-coupled NOR gates (SR latch).\nIt can also be made using only NAND gates.\nA T flip-flop is also obtained by joining the J and K inputs of a JK flip-flop."
+  },
+  {
+    "id": "aoc-sample-25",
+    "q": "What is an Integrated Circuit (IC)? Explain its important features and various types.",
+    "answer": "An IC (chip) is a small silicon chip, mounted in a ceramic or plastic container, that contains many electronic components such as gates and transistors.\nFeatures: small size, low cost, low power consumption, high speed, high reliability.\nTypes by number of gates:\n• SSI: up to about 10 gates\n• MSI: 10 to 200 gates (decoders, adders, registers)\n• LSI: 200 to 1000 gates (memory chips)\n• VLSI: 1000 to 10,000 or more gates\n• ULSI: more than 1 million transistors"
+  },
+  {
+    "id": "aoc-sample-26",
+    "q": "Differentiate between Multiplexer (MUX) and Demultiplexer (DEMUX) based on their functions.",
+    "answer": "MUX:\n• Many inputs, one output (2^n inputs, n select lines).\n• Selects one input and sends it to the output.\n• Called data selector. Works as parallel to serial converter.\nDEMUX:\n• One input, many outputs (n select lines, 2^n outputs).\n• Sends the single input to one selected output.\n• Called data distributor. Works as serial to parallel converter."
+  },
+  {
+    "id": "aoc-sample-27",
+    "q": "Describe the operation of a 4 × 1 multiplexer and specify its input, output, and selection line requirements.",
+    "answer": "A 4 × 1 MUX sends one of four inputs to a single output, depending on the select lines.\nInputs: 4 (I0, I1, I2, I3). Output: 1 (Y). Select lines: 2 (S1, S0), because 2² = 4.\nTruth table (S1 S0 → Y):\n0 0 → I0\n0 1 → I1\n1 0 → I2\n1 1 → I3\nY = S1'S0'I0 + S1'S0I1 + S1S0'I2 + S1S0I3\nCircuit: 4 AND gates, 2 NOT gates and 1 OR gate."
+  },
+  {
+    "id": "aoc-sample-28",
+    "q": "Explain the internal arrangement and working principle of an 8-to-3 encoder.",
+    "answer": "An 8-to-3 encoder has 8 inputs (D0 to D7) and 3 outputs (X, Y, Z). It gives the binary code of the input that is 1. Only one input is 1 at a time.\nInternal arrangement: three OR gates, with\nX = D4 + D5 + D6 + D7\nY = D2 + D3 + D6 + D7\nZ = D1 + D3 + D5 + D7\nExample: if D5 = 1, output XYZ = 101.\nIt is also called octal to binary encoder."
+  },
+  {
+    "id": "aoc-sample-29",
+    "q": "How does serial data transmission differ from parallel data transmission? Explain the two methods.",
+    "answer": "Serial transmission:\n• Bits are sent one by one over a single line.\n• Slower, but cheap and good for long distance.\n• Example: USB, network cable.\nParallel transmission:\n• Many bits are sent together, each on its own line.\n• Faster, but costly and used for short distance.\n• Example: data bus inside the computer, old printer cable."
+  },
+  {
+    "id": "aoc-sample-30",
+    "q": "Describe the purpose of the OPCODE and OPERAND sections within an instruction.",
+    "answer": "OPCODE (operation code): tells the CPU which operation to perform, such as ADD, SUB, LOAD.\nOPERAND: gives the data, or the address of the data, on which the operation is performed.\nExample: in ADD 547, ADD is the opcode and 547 is the address of the operand."
+  },
+  {
+    "id": "aoc-sample-31",
+    "q": "Explain the function of the Program Counter (PC) and mention its size.",
+    "answer": "The Program Counter holds the address of the next instruction to be fetched from memory. After each fetch it increases by 1 automatically, so instructions run in sequence. For a branch instruction, the new address is loaded into it.\nSize: 12 bits in the basic computer (because memory has 4096 = 2^12 words)."
+  },
+  {
+    "id": "aoc-sample-32",
+    "q": "Explain how direct addressing differs from indirect addressing, using suitable examples.",
+    "answer": "Direct addressing:\n• The address field contains the actual address of the operand.\n• One memory reference is needed to get the operand, so it is faster.\n• Example: ADD 547 adds the content of memory location 547 to AC.\nIndirect addressing:\n• The address field points to a location that contains the address of the operand.\n• Two memory references are needed, so it is slower.\n• Example: ADD 300, where memory[300] = 1350. The operand is at location 1350."
+  },
+  {
+    "id": "aoc-sample-33",
+    "q": "Describe the role of an interface in establishing communication between computer components.",
+    "answer": "An I/O interface connects the CPU and memory with the external I/O devices. It is needed because their speed, data format and working are different.\nRole:\n• Matches the speed of the CPU with slow devices.\n• Selects the correct device using its address.\n• Provides control and timing signals.\n• Stores data temporarily (buffering).\n• Converts data into the required format."
+  },
+  {
+    "id": "aoc-sample-34",
+    "q": "Compare immediate and implied addressing modes based on the way operands are specified.",
+    "answer": "Immediate mode:\n• The operand itself is written in the instruction.\n• Example: ADD #5 (add the value 5 to AC).\n• Used to load constant values.\nImplied mode:\n• The operand is not written. It is understood from the instruction itself.\n• Example: CMA (Complement Accumulator).\n• Zero-address instructions of a stack computer also use it.\nNeither mode needs an operand address in the instruction."
+  },
+  {
+    "id": "aoc-sample-35",
+    "q": "Examine the differences between register stack and memory stack in terms of their organization and execution speed.",
+    "answer": "Register stack:\n• Made from a group of CPU registers.\n• Small, fixed size (e.g. 64 words). Uses SP, DR and the FULL and EMPTY flags.\n• Faster, because no memory access is needed.\nMemory stack:\n• A part of main memory (RAM) is used as the stack, with SP pointing to its top.\n• Large size, which can be changed.\n• Slower, because every PUSH and POP needs a memory access."
+  },
+  {
+    "id": "aoc-sample-36",
+    "q": "Express the arithmetic expression A × B + C in both Prefix Notation (PN) and Reverse Polish Notation (RPN).",
+    "answer": "Multiplication is done first, then addition: (A × B) + C\nPrefix (PN): + × A B C\nPostfix (RPN): A B × C +"
+  },
+  {
+    "id": "aoc-sample-37",
+    "q": "Convert the expression (X + Y) / (A − B) − E / F into Prefix and Reverse Polish Notations.",
+    "answer": "Order: ((X + Y) / (A − B)) − (E / F)\nPrefix (PN):\n(X + Y) = + X Y, (A − B) = − A B, (E / F) = / E F\nAnswer: − / + X Y − A B / E F\nPostfix (RPN):\n(X + Y) = X Y +, (A − B) = A B −, (E / F) = E F /\nAnswer: X Y + A B − / E F / −"
+  },
+  {
+    "id": "aoc-sample-38",
+    "q": "Describe the organization and working principle of a register stack.",
+    "answer": "A register stack is a group of CPU registers used as a LIFO stack. A 64-word register stack has:\n• SP (6 bits): holds the address of the top item.\n• DR: holds the data to be pushed or popped.\n• FULL and EMPTY flags: show if the stack is full or empty.\nPUSH: SP ← SP + 1, M[SP] ← DR. If SP becomes 0, FULL = 1. EMPTY = 0.\nPOP: DR ← M[SP], SP ← SP − 1. If SP becomes 0, EMPTY = 1. FULL = 0."
+  },
+  {
+    "id": "aoc-sample-39",
+    "q": "Explain prefix, infix, and postfix notations and illustrate each with an appropriate example.",
+    "answer": "• Infix: the operator is between the operands. Example: A + B\n• Prefix (Polish Notation): the operator is before the operands. Example: + A B\n• Postfix (Reverse Polish Notation): the operator is after the operands. Example: A B +\nPostfix does not need brackets and is easy to evaluate using a stack.\nExample: (A + B) × C is × + A B C in prefix and A B + C × in postfix."
+  },
+  {
+    "id": "aoc-sample-40",
+    "q": "Describe the working of direct and indirect addressing techniques with suitable examples.",
+    "answer": "Direct addressing: the instruction contains the address of the operand. The CPU goes to that address and gets the data.\nExample: ADD 547 means AC ← AC + M[547].\nIndirect addressing: the instruction contains the address of a location where the operand's address is stored. The CPU first reads the address, then reads the data.\nExample: ADD 300 with M[300] = 1350 means AC ← AC + M[1350].\nDirect needs one memory reference, indirect needs two."
+  },
+  {
+    "id": "aoc-sample-41",
+    "q": "Define a stack and explain the basic operations performed on it.",
+    "answer": "A stack is a storage structure that works on LIFO (Last In, First Out): the item stored last is removed first. The Stack Pointer (SP) holds the address of the top item.\nOperations:\n• PUSH: inserts an item on the top of the stack.\n• POP: removes the item from the top of the stack.\nExample: push 10, 20, 30. The first POP gives 30."
+  },
+  {
+    "id": "aoc-sample-42",
+    "q": "Explain how a memory stack is organized and how it operates during data storage and retrieval.",
+    "answer": "In a memory stack, a part of main memory is used as the stack. Memory is divided into a program segment (PC points to it), a data segment (AR points to it) and a stack segment (SP points to its top).\nThe stack usually grows towards lower addresses.\nPUSH (store): SP ← SP − 1, M[SP] ← DR\nPOP (retrieve): DR ← M[SP], SP ← SP + 1"
+  },
+  {
+    "id": "aoc-sample-43",
+    "q": "Arrange Register, Cache, RAM, Magnetic Disk, and Magnetic Tape according to their access speed, beginning with the fastest memory.",
+    "answer": "Register > Cache > RAM > Magnetic Disk > Magnetic Tape\nRegister is the fastest (inside the CPU) and magnetic tape is the slowest (sequential access). Going down, speed and cost per bit decrease and capacity increases."
+  },
+  {
+    "id": "aoc-sample-44",
+    "q": "What are the drawbacks of using the strobe control technique for data communication over long distances?",
+    "answer": "• There is no acknowledgement. The source does not know whether the destination has received the data.\n• In destination-initiated transfer, the destination does not know whether the source has actually placed the data on the bus.\n• Over long distances, signals are delayed, so the strobe and data may not arrive together and wrong data may be read.\n• Timing must be fixed for the slowest device, so it becomes slow.\nHandshaking solves these problems."
+  },
+  {
+    "id": "aoc-sample-45",
+    "q": "Explain the role of request and acknowledgement signals in ensuring reliable data transfer through handshaking without a common clock.",
+    "answer": "In handshaking, two control signals replace the common clock:\n• Request (data valid): the sender tells that data is ready on the bus.\n• Acknowledge (data accepted): the receiver tells that it has taken the data.\nSteps:\n1. Sender places data and enables data valid.\n2. Receiver reads the data and enables data accepted.\n3. Sender disables data valid.\n4. Receiver disables data accepted, and the next transfer can start.\nEach side waits for the other, so no data is lost even if their speeds differ."
+  },
+  {
+    "id": "aoc-sample-46",
+    "q": "Compare the CPU's working involvement in Programmed I/O and Interrupt-Driven I/O.",
+    "answer": "Programmed I/O:\n• The CPU continuously checks (polls) the device status flag.\n• The CPU stays busy waiting, so its time is wasted.\nInterrupt-driven I/O:\n• The CPU does other work while the device gets ready.\n• The device sends an interrupt when ready. The CPU then does the transfer and returns to its earlier task.\n• CPU time is used better."
+  },
+  {
+    "id": "aoc-sample-47",
+    "q": "How do primary and secondary storage differ in terms of accessibility, capacity, and data retention?",
+    "answer": "Primary storage:\n• Accessibility: directly accessed by the CPU, fast.\n• Capacity: small, and costly.\n• Data retention: mostly volatile, RAM loses data when power is off (ROM does not).\n• Examples: RAM, ROM, cache.\nSecondary storage:\n• Accessibility: not directly accessed by the CPU, slower.\n• Capacity: very large, and cheap.\n• Data retention: non-volatile, keeps data permanently.\n• Examples: hard disk, magnetic tape, pen drive."
+  },
+  {
+    "id": "aoc-sample-48",
+    "q": "Explain the differences between RAM and ROM based on their characteristics and applications.",
+    "answer": "RAM (Random Access Memory):\n• Data can be read and written.\n• Volatile: data is lost when power is off.\n• Stores the programs and data currently in use.\n• Types: SRAM, DRAM.\nROM (Read Only Memory):\n• Data can normally only be read.\n• Non-volatile: data stays when power is off.\n• Stores permanent programs such as the bootstrap loader (firmware).\n• Types: PROM, EPROM, EEPROM."
+  },
+  {
+    "id": "aoc-sample-49",
+    "q": "Write the expanded forms of PROM, EPROM, and EEPROM.",
+    "answer": "• PROM: Programmable Read Only Memory\n• EPROM: Erasable Programmable Read Only Memory\n• EEPROM: Electrically Erasable Programmable Read Only Memory"
+  },
+  {
+    "id": "aoc-sample-50",
+    "q": "Categorize peripheral devices according to their functions and provide suitable examples.",
+    "answer": "Peripheral devices are connected to the computer but are not part of its core.\n• Input devices: send data to the computer. Examples: keyboard, mouse, scanner.\n• Output devices: show the results. Examples: monitor, printer, speaker.\n• Storage devices: store data permanently. Examples: hard disk, pen drive, magnetic tape.\n• Input-output devices: do both. Examples: touch screen, modem."
+  },
+  {
+    "id": "aoc-sample-52",
+    "q": "Differentiate between strobe-based control and handshaking-based data transfer.",
+    "answer": "Strobe control:\n• Uses one control line (strobe).\n• No acknowledgement from the other side.\n• Simple, but less reliable.\nHandshaking:\n• Uses two control lines (data valid and data accepted).\n• The receiver confirms that the data is received.\n• More reliable and works with devices of different speeds, but needs more hardware."
+  },
+  {
+    "id": "aoc-sample-53",
+    "q": "Explain the working mechanism and important characteristics of magnetic tape as a secondary storage medium.",
+    "answer": "Magnetic tape is a plastic strip coated with magnetic material and stored on reels.\nWorking: the tape moves past a read/write head, which records bits as magnetic spots. Usually 7 or 9 bits (with a parity bit) are recorded together to form a character.\nCharacteristics:\n• Sequential access, so it is slow.\n• Large capacity and low cost.\n• Non-volatile and reusable (read, write, erase).\n• Mainly used for backup."
+  },
+  {
+    "id": "aoc-sample-54",
+    "q": "Explain Programmed I/O and Interrupt-Initiated I/O, highlighting their major differences.",
+    "answer": "Programmed I/O: data transfer is done by instructions in the program. The CPU keeps checking the device flag and transfers data when flag = 1.\nInterrupt-initiated I/O: the interface sends an interrupt signal when the device is ready. The CPU stops its current task, completes the transfer, and returns to that task.\nDifferences:\n• Programmed I/O: CPU checks the device again and again. Interrupt: device informs the CPU.\n• Programmed I/O: CPU time is wasted. Interrupt: CPU does other work.\n• Programmed I/O: simple and slow. Interrupt: more efficient, but needs interrupt hardware."
+  }
+]

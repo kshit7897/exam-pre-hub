@@ -30,6 +30,7 @@ async function SubjectLoader({ params }: { params: Promise<{ subject: string }> 
   // Everything a student does for this subject, in one place.
   const options = [
     { href: `/${subject.id}/search`, title: "MCQ search", text: `${totals.mcq} MCQ, answer ke saath`, icon: Search, c: colorAt(2) },
+    { href: `/${subject.id}/search/short`, title: "Short question search", text: "Question aur answer, ek hi list mein", icon: Search, c: colorAt(3) },
     { href: "#units", title: "Notes padho", text: `${subject.units.length} units, poore notes`, icon: BookOpen, c: colorAt(0) },
     { href: `/${subject.id}/revision`, title: "Quick revision", text: "Har topic ke summary points", icon: Layers, c: colorAt(1) },
     { href: `/${subject.id}/practice`, title: "Practice", text: "MCQ, hint ke saath", icon: PenLine, c: colorAt(2) },

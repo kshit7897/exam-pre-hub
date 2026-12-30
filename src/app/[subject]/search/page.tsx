@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getSubject, subjects } from "@/lib/subjects";
 import BackButton from "@/components/BackButton";
-import McqSearch from "@/components/McqSearch";
+import QuestionSearch from "@/components/QuestionSearch";
 
 export function generateStaticParams() {
   return subjects.map((s) => ({ subject: s.id }));
@@ -35,7 +35,7 @@ async function SearchLoader({ params }: { params: Promise<{ subject: string }> }
     <div className="space-y-4">
       <BackButton fallback={`/${subject.id}`} label={subject.name} />
       <h1 className="text-2xl font-bold sm:text-3xl">{subject.name} MCQ list</h1>
-      <McqSearch items={items} />
+      <QuestionSearch items={items} unit="MCQ" />
     </div>
   );
 }

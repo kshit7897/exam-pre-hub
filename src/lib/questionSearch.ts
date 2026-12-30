@@ -1,10 +1,6 @@
-export type SearchItem = {
-  id: string;
-  q: string;
-  options: string[];
-  answer: number;
-  explanation: string;
-};
+export type McqItem = { id: string; q: string; options: string[]; answer: number; explanation: string };
+export type ShortItem = { id: string; q: string; text: string; tag?: string }; // text = the answer
+export type SearchItem = McqItem | ShortItem;
 
 export type IndexedItem = SearchItem & { qText: string };
 
@@ -17,6 +13,7 @@ function normalize(s: string) {
     .replace(/[‘’]/g, "'")
     .replace(/[-–—_/(),?:;"“”]/g, " ")
     .replace(/\.(?!\d)/g, " ")
+    .replace(/(\d)\s*[x×]\s*(?=\d)/g, "$1x") // "4 × 1" and "4x1" are the same
     .replace(/\s+/g, " ")
     .trim();
   return ` ${t} `;
@@ -44,15 +41,15 @@ export function highlightPattern(query: string): RegExp | null {
   const words = searchWords(query).sort((a, b) => b.length - a.length);
   if (!words.length) return null;
   const parts = words.map((w) => {
-    const chars = [...w].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-    return w.length >= 4 ? chars.join("[\\s\\-–—_/]*") : `(?<![\\p{L}\\p{N}])${chars.join("")}`;
+    const chars = [...w].map((c) => (c === "x" ? "[x×]" : c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    return w.length >= 4 || /\dx\d/.test(w) ? chars.join("[\\s\\-–—_/]*") : `(?<![\\p{L}\\p{N}])${chars.join("")}`;
   });
   return new RegExp(`(${parts.join("|")})`, "giu");
 }
 
-// Searches the question text only (not options or explanation). Exact phrase matches come first,
+// Searches the question text only (never the answer). Exact phrase matches come first,
 // the rest stay in list order. If no question has every word (e.g. a reworded paste), the closest are returned.
-export function searchMcq(index: IndexedItem[], query: string): { items: IndexedItem[]; partial: boolean } {
+export function searchQuestions(index: IndexedItem[], query: string): { items: IndexedItem[]; partial: boolean } {
   const phrase = normalize(query).trim();
   if (!phrase) return { items: [], partial: false };
   const words = searchWords(query);
